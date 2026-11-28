@@ -3,19 +3,18 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego que no es GTA 6 (es The Legend of Zelda: Ocarina of Time), por lo que no cumple con la premisa de contenido de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=3 · El clip solo muestra una cinemática de baile dentro de un vehículo sin ninguna interacción, mecánica, detalle oculto o evento concreto del juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de The Legend of Zelda: Ocarina of Time, no es GTA 6.
+[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una mecánica de gimnasio detallada en GTA 6 que permite mejorar atributos físicos del personaje.
+[pipbot] Montado: pip_1837626321.mp4 | MEJORA TUS ATRIBUTOS EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego diferente (The Legend of Zelda), no de GTA 6.
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@33d8528aea72493b2d198f4d8baad5cb5fdc413d/pip_1837626321.mp4
+[pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
+[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
