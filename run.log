@@ -1,17 +1,21 @@
-[pipbot] 26 clips válidos (modo sin claves)
+[pipbot] 24 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=7 · Muestra una mecánica de juego específica de GTA 6 donde el personaje intenta realizar una animación de parkour o salto desde una altura y falla, resultando en una caída fatal, lo cual es relevante para los jugadores.
-[pipbot] Montado: pip_2023460414.mp4 | NO INTENTES ESTE SALTO
+[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego que no es GTA 6 (es The Legend of Zelda: Ocarina of Time), por lo que no cumple con la premisa de contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=True nota=8 · El clip muestra una situación caótica y divertida de la IA policial en GTA 6 tras un error del jugador, lo cual es muy compartible.
-[pipbot] Montado: pip_1208959868.mp4 | LA POLICÍA DE GTA 6 NO PERDONA
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@e8d1480cb5c29f09e6c7b40f11f18f5e336dd12b/pip_1208959868.mp4
-[pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
-[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
-[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
+[pipbot] IA: knekro usable=False nota=0 · El clip es de The Legend of Zelda: Ocarina of Time, no es GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
