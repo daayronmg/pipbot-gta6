@@ -1,29 +1,17 @@
-[pipbot] 19 clips válidos (modo sin claves)
+[pipbot] 27 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=3 · El clip se centra principalmente en la reacción de la streamer y su chat, no en una mecánica o evento relevante dentro del juego GTA 6.
+[pipbot] IA: rubius usable=True nota=8 · Muestra una mecánica interactiva de inmersión en el club de striptease que demuestra la profundidad del mundo de GTA 6.
+[pipbot] Montado: pip_807220864.mp4 | PUEDES LANZAR DINERO A CUALQUIERA
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de la streamer hablando de World of Warcraft y no tiene relación con el juego GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es una opinión política del streamer y no contiene imágenes de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=7 · El clip muestra una interacción curiosa y poco conocida de la IA de los animales en GTA 6 al interactuar con el fuego.
-[pipbot] Montado: pip_2305706657.mp4 | NO TE ACERQUES A ESTO
+[pipbot] IA: zeling usable=True nota=8 · El clip muestra una interacción específica con la IA donde el NPC reacciona al robo de su vehículo de una forma realista y desesperada, lo cual es un detalle técnico interesante de GTA 6.
+[pipbot] Montado: pip_3002949920.mp4 | NO ROBES ESTA CAMIONETA
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@21b288cfdec72561ed55655fb160a7249ae7e70c/pip_3002949920.mp4
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
+[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
