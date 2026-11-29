@@ -1,16 +1,14 @@
-[pipbot] 26 clips válidos (modo sin claves)
+[pipbot] 23 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de The Legend of Zelda: Ocarina of Time, no de GTA 6.
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip transcurre mayoritariamente en el menú de pausa y pantallas de carga para reiniciar un punto de control, además de contener spoilers de la historia.
+[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego que no es GTA 6 (es The Legend of Zelda: Tears of the Kingdom), por lo tanto no cumple con el contexto requerido.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
-[pipbot] IA: thegrefg usable=True nota=8 · La IA de la policía muestra una agresividad inesperada y cómica al atropellar al jugador por la espalda tras una interacción.
-[pipbot] Montado: pip_4105858576.mp4 | CUIDADO AL MOLESTAR AL POLICÍA
+[pipbot] IA: zeling usable=True nota=8 · Muestra una reacción realista y única de la IA de los NPCs en GTA 6 ante un robo de vehículo.
+[pipbot] Montado: pip_1838952053.mp4 | LA IA DE GTA 6 REACCIONA ASÍ
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
