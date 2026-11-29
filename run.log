@@ -1,10 +1,24 @@
 [pipbot] 24 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=True nota=8 · Muestra interacciones detalladas y diálogos específicos de los NPCs en los clubes nocturnos con el personaje de Lucía.
-[pipbot] Montado: pip_933073700.mp4 | REACCIÓN ÚNICA AL ENTRAR CON LUCÍA
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es un clip de Just Chatting donde el streamer habla de política e impuestos.
-[pipbot] IA: zeling usable=False nota=0 · El clip no es de GTA 6, se trata de una reacción a una partida de League of Legends y contenido de Just Chatting.
-[pipbot] IA: zeling usable=True nota=7 · Muestra un detalle técnico de las animaciones de colisión cuando el personaje pasa por un lugar estrecho, además de un encuentro curioso con un NPC.
-[pipbot] Montado: pip_1441559562.mp4 | ¿CÓMO HA PASADO POR AHÍ?
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6; es el streamer reaccionando a resultados electorales en la categoría de Just Chatting.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es una retransmisión de noticias políticas (elecciones) y no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene gameplay de GTA 6, es solo un streamer reaccionando a las elecciones generales de España.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una interacción realista y divertida con la IA de los NPCs en la playa.
+[pipbot] Montado: pip_2216065435.mp4 | NO TE METAS CON LAS TURISTAS
+[pipbot] IA: rubius usable=True nota=7 · Muestra el sistema de físicas de equilibrio y un momento gracioso de Rubius.
+[pipbot] Montado: pip_1299309894.mp4 | CUIDADO AL APOYARSE EN BARANDILLAS
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@a90b72a03f3332212c9cc4e74663a67cd126f14e/pip_2216065435.mp4
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
