@@ -1,24 +1,16 @@
-[pipbot] 24 clips válidos (modo sin claves)
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6; es el streamer reaccionando a resultados electorales en la categoría de Just Chatting.
+[pipbot] 23 clips válidos (modo sin claves)
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6; es un clip de reacción política del streamer elxokas sobre las elecciones generales de España.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es una retransmisión de noticias políticas (elecciones) y no contiene gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un streamer hablando de política, no contiene jugabilidad de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El vídeo no muestra GTA 6, se trata de un directo de Just Chatting sobre las elecciones generales en España.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene gameplay de GTA 6, es solo un streamer reaccionando a las elecciones generales de España.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una interacción realista y divertida con la IA de los NPCs en la playa.
-[pipbot] Montado: pip_2216065435.mp4 | NO TE METAS CON LAS TURISTAS
-[pipbot] IA: rubius usable=True nota=7 · Muestra el sistema de físicas de equilibrio y un momento gracioso de Rubius.
-[pipbot] Montado: pip_1299309894.mp4 | CUIDADO AL APOYARSE EN BARANDILLAS
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@a90b72a03f3332212c9cc4e74663a67cd126f14e/pip_2216065435.mp4
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción de combate intensa y realista, incluyendo el detalle de la IA aliada que se desplaza y reacciona al fuego enemigo.
+[pipbot] Montado: pip_954460967.mp4 | LA IA DE GTA 6 ES OTRO NIVEL
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
-[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
