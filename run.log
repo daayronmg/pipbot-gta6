@@ -1,22 +1,2 @@
-[pipbot] 25 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=2 · El clip es solo el streamer conduciendo y hablando de música; no ocurre ninguna mecánica de juego, bug o detalle relevante de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=8 · Muestra una mecánica de juego inusual y visualmente impactante en GTA 6 que genera curiosidad.
-[pipbot] Montado: pip_2723724568.mp4 | NO TE ACERQUES A ESTOS HUEVOS
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción única y detallada con mecánicas de juego en un club de striptease de GTA 6.
-[pipbot] Montado: pip_1742106082.mp4 | EL BAILE OCULTO DE GTA 6
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@b26eab349217cd3205f54e01c01b493a081b4a38/pip_1742106082.mp4
-[pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
-[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
-[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
+[pipbot] 18 clips válidos (modo sin claves)
+[pipbot] IA: thegrefg usable=False nota=0 · El clip no contiene gameplay de GTA 6; es solo el streamer configurando su directo y hablando a cámara en la categoría de Just Chatting.
