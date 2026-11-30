@@ -1,14 +1,6 @@
-[pipbot] 21 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece a la categoría Just Chatting y solo muestra la cámara del streamer hablando, sin imágenes de gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: zeling usable=True nota=8 · Muestra una interacción física inesperada y graciosa con un NPC en GTA 6.
-[pipbot] Montado: pip_304870148.mp4 | NO EMPUJES A ESTE PESCADOR
+[pipbot] 18 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=True nota=7 · El streamer destaca una mecánica de detalle técnica sobre el desgaste de los neumáticos mientras recorre la autopista con tráfico denso.
+[pipbot] Montado: pip_3475881966.mp4 | LAS RUEDAS SE DESGASTAN ASÍ
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@c90abfa857c0450d42d8fcf5ee78dc509a0ae6f6/pip_3475881966.mp4
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
