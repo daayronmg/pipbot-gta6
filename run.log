@@ -1,21 +1,25 @@
-[pipbot] 24 clips válidos (modo sin claves)
+[pipbot] 21 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es una tertulia política sobre elecciones en España y no contiene ningún contenido relacionado con GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es una tertulia política sobre elecciones en España y no contiene ningún contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene gameplay de GTA 6, es un vídeo de un debate político en televisión.
+[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene gameplay de GTA 6, es una retransmisión de un programa de política española.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es un vídeo de un streamer reaccionando a noticias políticas españolas y no contiene imágenes de GTA 6.
+[pipbot] IA: rubius usable=True nota=8 · El clip muestra una interacción física realista y cómica con un hidroavión en GTA 6, un detalle de jugabilidad emergente.
+[pipbot] Montado: pip_1995394738.mp4 | EL HIDROAVIÓN NO FLOTA ASÍ
+[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6; se trata de contenido sobre las elecciones generales de España en la categoría Just Chatting.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip muestra al streamer navegando por un menú de consola para descargar un archivo, no ocurre ninguna acción de juego real.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip muestra al streamer navegando por menús y descargando un archivo, no contiene jugabilidad real ni un momento destacable del juego.
+[pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
+[pipbot] Programado en youtube para 30/11 01:28 UTC
