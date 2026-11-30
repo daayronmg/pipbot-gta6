@@ -1,29 +1,19 @@
 [pipbot] 28 clips válidos (modo sin claves)
-[pipbot] IA: knekro usable=False nota=0 · El vídeo no es de GTA 6; se trata de un juego de terror o un shooter táctico (posiblemente Ready or Not) y no encaja con la temática de Vice City/Leonida.
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6; se trata de un juego de terror con un jumpscare (posiblemente Phasmophobia).
-[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6; se trata de una reacción en directo a los resultados de las elecciones generales de España en un formato de noticias.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es Just Chatting del streamer hablando sobre política y temas personales.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene imágenes de GTA 6; se trata de una reacción del streamer a un discurso político real (Just Chatting).
-[pipbot] IA: illojuan usable=True nota=9 · Muestra un encuentro aleatorio único en un interior con una reacción de la IA muy detallada y el humor típico de Rockstar.
-[pipbot] Montado: pip_3623642390.mp4 | NO ENTRES EN ESTA HABITACIÓN
-[pipbot] IA: knekro usable=False nota=0 · El juego mostrado no es GTA 6, se trata de un simulador de pastelería o gestión de tienda.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer hablando a cámara, no aparece gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=2 · El clip muestra principalmente al streamer hablando a cámara sobre una anécdota personal y no ocurre ningún evento significativo dentro del gameplay de GTA 6.
-[pipbot] IA: thegrefg usable=False nota=0 · No es GTA 6, es un segmento de Just Chatting sobre política española.
+[pipbot] IA: thegrefg usable=True nota=7 · Muestra un bug visual curioso de la ropa que es fácil de replicar y genera interés.
+[pipbot] Montado: pip_2102168443.mp4 | BUG DE ROPA EN GTA 6
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es contenido político (reacción a elecciones) y no tiene relación con el juego GTA 6.
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
