@@ -1,16 +1,24 @@
-[pipbot] 20 clips válidos (modo sin claves)
+[pipbot] 24 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene gameplay de GTA 6, es una reacción del streamer a un vídeo de política española.
+[pipbot] IA: rubius usable=True nota=8 · El clip muestra una interacción única donde el jugador atropella a peatones con un avión, provocando una reacción específica de la IA y un nivel de búsqueda inmediato.
+[pipbot] Montado: pip_2207932811.mp4 | NO INTENTES ESTO EN LA PLAYA
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El contenido es un clip de noticias políticas y no contiene gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es una reacción política sobre elecciones en España y no contiene contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene gameplay ni contenido relacionado con GTA 6; es una reacción de un streamer a un video político de España.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de una retransmisión política real y no contiene contenido de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El contenido es un clip de noticias políticas de televisión, no tiene relación con el juego GTA 6.
+[pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
+[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
