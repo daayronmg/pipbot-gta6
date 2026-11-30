@@ -1,27 +1,39 @@
-[pipbot] 19 clips válidos (modo sin claves)
+[pipbot] 24 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es una reacción política en Just Chatting y no contiene gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El vídeo es una reacción de un streamer a un noticiero político real, no contiene gameplay ni contenido relacionado con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es una reacción política del streamer en Just Chatting y no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer hablando de política, no hay contenido de GTA 6.
-[pipbot] IA: illojuan usable=True nota=8 · Detalle ambiental gracioso y típico de Rockstar que muestra el realismo del mundo.
-[pipbot] Montado: pip_404491038.mp4 | NO MIRES DENTRO DE ESTA PISCINA
+[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una interacción única de la IA donde los rehenes responden a los comentarios del jugador durante un atraco.
-[pipbot] Montado: pip_1102988211.mp4 | LA IA DE GTA 6 TE CONTESTA
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de una retransmisión de resultados electorales, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: thegrefg usable=True nota=7 · El clip muestra una física de choque realista y el comportamiento del vehículo tras el impacto, algo que interesa a los fans de GTA 6.
+[pipbot] Montado: pip_3649498432.mp4 | LAS FÍSICAS DE GTA 6 SORPRENDEN
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
-[pipbot] Programado en youtube para 30/11 02:05 UTC
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
