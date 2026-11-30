@@ -1,16 +1,17 @@
-[pipbot] 23 clips válidos (modo sin claves)
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6; es un clip de reacción política del streamer elxokas sobre las elecciones generales de España.
+[pipbot] 21 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es un streamer hablando de política, no contiene jugabilidad de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El vídeo no muestra GTA 6, se trata de un directo de Just Chatting sobre las elecciones generales en España.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es una retransmisión de noticias políticas sobre elecciones y no contiene ningún contenido relacionado con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción de combate intensa y realista, incluyendo el detalle de la IA aliada que se desplaza y reacciona al fuego enemigo.
-[pipbot] Montado: pip_954460967.mp4 | LA IA DE GTA 6 ES OTRO NIVEL
-[pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
-[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
+[pipbot] IA: elxokas usable=False nota=0 · El contenido es un fragmento de un debate político televisivo y no tiene relación con el juego GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6; se trata de una retransmisión sobre resultados de elecciones políticas en España.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: thegrefg usable=False nota=0 · El clip muestra al streamer navegando por menús y descargando un archivo, no contiene gameplay real ni una interacción jugable relevante.
