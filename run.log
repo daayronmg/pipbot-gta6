@@ -1,19 +1,9 @@
-[pipbot] 28 clips válidos (modo sin claves)
+[pipbot] 27 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer hablando a cámara, no aparece gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=True nota=7 · Muestra un bug visual curioso de la ropa que es fácil de replicar y genera interés.
-[pipbot] Montado: pip_2102168443.mp4 | BUG DE ROPA EN GTA 6
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es contenido político (reacción a elecciones) y no tiene relación con el juego GTA 6.
+[pipbot] IA: knekro usable=True nota=8 · El clip muestra una interacción inesperada y graciosa con un NPC en un baño público de GTA 6, algo que los jugadores suelen pasar por alto.
+[pipbot] Montado: pip_4071495042.mp4 | NO TE ESCONDAS EN ESTE BAÑO
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
