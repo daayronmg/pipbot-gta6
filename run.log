@@ -1,25 +1,27 @@
-[pipbot] 21 clips válidos (modo sin claves)
+[pipbot] 19 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es una tertulia política sobre elecciones en España y no contiene ningún contenido de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es una reacción política en Just Chatting y no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene gameplay de GTA 6, es una retransmisión de un programa de política española.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es una reacción política del streamer en Just Chatting y no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=8 · El clip muestra una interacción física realista y cómica con un hidroavión en GTA 6, un detalle de jugabilidad emergente.
-[pipbot] Montado: pip_1995394738.mp4 | EL HIDROAVIÓN NO FLOTA ASÍ
-[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6; se trata de contenido sobre las elecciones generales de España en la categoría Just Chatting.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer hablando de política, no hay contenido de GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · Detalle ambiental gracioso y típico de Rockstar que muestra el realismo del mundo.
+[pipbot] Montado: pip_404491038.mp4 | NO MIRES DENTRO DE ESTA PISCINA
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip muestra al streamer navegando por menús y descargando un archivo, no contiene jugabilidad real ni un momento destacable del juego.
+[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una interacción única de la IA donde los rehenes responden a los comentarios del jugador durante un atraco.
+[pipbot] Montado: pip_1102988211.mp4 | LA IA DE GTA 6 TE CONTESTA
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
-[pipbot] Programado en youtube para 30/11 01:28 UTC
+[pipbot] Programado en youtube para 30/11 02:05 UTC
+[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
