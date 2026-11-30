@@ -1,17 +1,21 @@
-[pipbot] 21 clips válidos (modo sin claves)
+[pipbot] 24 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es una retransmisión de noticias políticas sobre elecciones y no contiene ningún contenido relacionado con GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es una tertulia política sobre elecciones en España y no contiene ningún contenido relacionado con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El contenido es un fragmento de un debate político televisivo y no tiene relación con el juego GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6; se trata de una retransmisión sobre resultados de elecciones políticas en España.
+[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene gameplay de GTA 6, es un vídeo de un debate político en televisión.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip muestra al streamer navegando por menús y descargando un archivo, no contiene gameplay real ni una interacción jugable relevante.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un vídeo de un streamer reaccionando a noticias políticas españolas y no contiene imágenes de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: thegrefg usable=False nota=0 · El clip muestra al streamer navegando por un menú de consola para descargar un archivo, no ocurre ninguna acción de juego real.
