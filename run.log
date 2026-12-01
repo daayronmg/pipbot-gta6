@@ -1,22 +1,21 @@
-[pipbot] 33 clips válidos (modo sin claves)
+[pipbot] 30 clips válidos (modo sin claves)
+[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es un programa de charla sobre anuncios de esports (KOI, LEC, TFT).
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: ibai usable=False nota=0 · El clip es un segmento de una entrevista a un equipo de eSports (KOI) hablando sobre sus expectativas competitivas y no tiene ninguna relación con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip es una cinemática de la historia principal, lo cual es un spoiler y viola las reglas de filtrado.
-[pipbot] IA: rubius usable=True nota=8 · Muestra una interacción avanzada de la IA de los NPCs que reaccionan a la presencia y mirada del jugador.
-[pipbot] Montado: pip_2458854330.mp4 | ESTO PASA SI MIRAS MUCHO
+[pipbot] IA: ibai usable=False nota=1 · El clip es un vídeo de un evento presencial (La Velada del Año) y no muestra gameplay ni contenido relacionado con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=True nota=7 · El clip muestra una interacción única donde los personajes bajan del vehículo en una posición inusual sobre las vías del tren, destacando las físicas y animaciones de GTA 6.
-[pipbot] Montado: pip_727073970.mp4 | NO BAJES AQUÍ EN GTA 6
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@765885cc3251575f5f3dee1ba8307c4825d9b2bb/pip_727073970.mp4
-[pipbot] Canales: [('tiktok', 'operacionbenemerita'), ('youtube', 'Pip Te Lo Explica ')]
-[pipbot] Programado en tiktok para 01/12 20:38 UTC
-[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
-[pipbot] tiktok: Buffer no pudo leer el vídeo, reintento 1
-[pipbot] tiktok: Buffer no pudo leer el vídeo, reintento 2
-[pipbot] Programado en tiktok para 01/12 20:53 UTC
-[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
+[pipbot] IA: werlyb usable=False nota=0 · El clip es de una partida de League of Legends (videojuego diferente a GTA 6) y consiste únicamente en el streamer opinando sobre el desempeño de otro jugador.
