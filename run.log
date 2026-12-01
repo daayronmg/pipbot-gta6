@@ -1,16 +1,16 @@
-[pipbot] 29 clips válidos (modo sin claves)
-[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft y no de GTA 6, por lo que no cumple los criterios de selección para el canal del Profe Pip.
+[pipbot] 34 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una física de ragdoll exagerada y cómica tras una caída desde una altura considerable, un elemento clásico de GTA que siempre genera engagement.
-[pipbot] Montado: pip_1073030161.mp4 | LA FÍSICA DE GTA 6 MOLA
+[pipbot] IA: werlyb usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de la streamer hablando y reaccionando a un chat en el juego World of Warcraft, no tiene relación con GTA 6 ni contiene gameplay del juego.
-[pipbot] Canales: [('tiktok', 'operacionbenemerita'), ('youtube', 'Pip Te Lo Explica ')]
-[pipbot] Programado en tiktok para 01/12 19:24 UTC
-[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
+[pipbot] IA: werlyb usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: werlyb usable=False nota=0 · El clip es solo el streamer navegando por Google Imágenes, no muestra gameplay de GTA 6.
