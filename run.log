@@ -1,4 +1,5 @@
-[pipbot] 20 clips válidos (modo sin claves)
+[pipbot] 32 clips válidos (modo sin claves)
+[pipbot] IA: werlyb usable=False nota=0 · No es GTA 6, es League of Legends.
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -7,44 +8,15 @@
   }
 }
 
-[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: werlyb usable=False nota=0 · El vídeo es de League of Legends y no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: perxitaa usable=False nota=2 · El clip es solo una pantalla de menú (guardado de partida) y el streamer despidiéndose, no hay gameplay relevante.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft y el usuario solicita contenido sobre GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es una streamer jugando World of Warcraft y no tiene relación con el contenido de GTA 6.
+[pipbot] IA: thegrefg usable=True nota=7 · El clip muestra una interacción inusual y un detalle técnico curioso sobre el posicionamiento de NPCs en el juego.
+[pipbot] Montado: pip_2546265058.mp4 | LUCIA SE TELETRANSPORTA EN CASA
+[pipbot] IA: rubius usable=True nota=8 · Muestra una animación de ataque de animal muy detallada y orgánica que resalta las físicas de GTA 6.
+[pipbot] Montado: pip_3702711861.mp4 | LA ANIMACIÓN SECRETA DEL ALIGÁTOR
+[pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
+[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
+[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
