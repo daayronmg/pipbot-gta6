@@ -1,9 +1,14 @@
-[pipbot] 28 clips válidos (modo sin claves)
+[pipbot] 22 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción económica realista y cómica con NPCs en un club nocturno de GTA 6.
-[pipbot] Montado: pip_3161148958.mp4 | LA EXCLUSIVIDAD EN GTA 6
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un streamer reaccionando a un programa de televisión, no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: auronplay usable=True nota=8 · Muestra una interacción graciosa y realista con la IA al cometer un error en un atraco, algo muy propio de la jugabilidad de GTA 6.
+[pipbot] Montado: pip_1548705427.mp4 | NO ROBES EN EL LUGAR EQUIVOCADO
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
-[pipbot] Programado en youtube para 01/12 00:32 UTC
+[pipbot] Programado en youtube para 01/12 01:06 UTC
