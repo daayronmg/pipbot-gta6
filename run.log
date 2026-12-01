@@ -1,14 +1,16 @@
-[pipbot] 28 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
+[pipbot] 29 clips válidos (modo sin claves)
+[pipbot] IA: thegrefg usable=False nota=0 · El clip consiste principalmente en el streamer hablando y opinando sobre el físico del personaje; no ocurre ningún evento, mecánica especial o detalle técnico relevante en el juego.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip consiste íntegramente en el streamer realizando comentarios sexuales explícitos y soeces mientras conduce, sin mostrar ninguna mecánica, detalle o curiosidad del juego.
+[pipbot] IA: thegrefg usable=True nota=8 · Reacción viral de Grefg ante el comportamiento errático de la IA de tráfico
+[pipbot] Montado: pip_1948622797.mp4 | LA IA TE BUSCA EL GOLPE
+[pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=8 · Muestra una mecánica de combate realista e inmersiva de la IA en GTA 6 que es poco común en otros juegos.
-[pipbot] Montado: pip_358413040.mp4 | LA IA DE GTA 6 APRENDE
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 [pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
   "error": {
     "code": 503,
@@ -17,13 +19,10 @@
   }
 }
 
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: werlyb usable=False nota=0 · El contenido del vídeo es de League of Legends, no de GTA 6.
+[pipbot] IA: rubius usable=True nota=7 · Muestra una interacción fluida con un NPC de servicio y las nuevas animaciones de robo de vehículos ligeros en GTA 6.
+[pipbot] Montado: pip_3769650855.mp4 | ESTO PASA SI ROBAS AL REPARTIDOR
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@7ca9add8595e60db17731227c98b75353d9586e6/pip_3769650855.mp4
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
+[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
