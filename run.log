@@ -1,8 +1,24 @@
-[pipbot] 23 clips válidos (modo sin claves)
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6. Se trata de un juego FMV (Full Motion Video) de imagen real y no cumple con la temática requerida.
-[pipbot] IA: zeling usable=False nota=0 · El clip no es de GTA 6, se trata de World of Warcraft.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, se trata de un juego de terror (posiblemente Phasmophobia).
-[pipbot] IA: vegetta777 usable=True nota=7 · Muestra detalles específicos del mapa y una misión secundaria de laboratorios con nombre en clave.
-[pipbot] Montado: pip_3419284484.mp4 | LABORATORIOS SECRETOS EN EL MAPA
+[pipbot] 29 clips válidos (modo sin claves)
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra nada de GTA 6, incumpliendo los criterios de selección.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es un clip de Just Chatting donde solo se ve la cámara del streamer hablando por teléfono.
+[pipbot] IA: auronplay usable=False nota=0 · El clip pertenece a la categoría Just Chatting; no contiene gameplay de GTA 6, solo al streamer hablando de su habitación.
+[pipbot] IA: illojuan usable=True nota=8 · Es un detalle de humor clásico de Rockstar que siempre genera interacciones y risas en redes.
+[pipbot] Montado: pip_3272100704.mp4 | EL OBJETO MÁS RARO DE LEONIDA
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
