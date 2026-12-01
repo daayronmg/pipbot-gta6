@@ -1,5 +1,4 @@
-[pipbot] 32 clips válidos (modo sin claves)
-[pipbot] IA: werlyb usable=False nota=0 · No es GTA 6, es League of Legends.
+[pipbot] 33 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -8,15 +7,17 @@
   }
 }
 
-[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft y el usuario solicita contenido sobre GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=True nota=7 · El clip muestra una interacción inusual y un detalle técnico curioso sobre el posicionamiento de NPCs en el juego.
-[pipbot] Montado: pip_2546265058.mp4 | LUCIA SE TELETRANSPORTA EN CASA
-[pipbot] IA: rubius usable=True nota=8 · Muestra una animación de ataque de animal muy detallada y orgánica que resalta las físicas de GTA 6.
-[pipbot] Montado: pip_3702711861.mp4 | LA ANIMACIÓN SECRETA DEL ALIGÁTOR
+[pipbot] IA: auronplay usable=True nota=7 · El clip muestra una interacción curiosa de la IA al intentar guardar un vehículo en una zona no permitida, algo que los jugadores querrán probar.
+[pipbot] Montado: pip_450057254.mp4 | NO PUEDES APARCAR AQUÍ
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=False nota=3 · El clip es principalmente el streamer hablando de su opinión personal sobre otros streamers, no muestra una mecánica, bug o detalle del juego en sí.
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
-[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
