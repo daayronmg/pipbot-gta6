@@ -1,23 +1,16 @@
-[pipbot] 33 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] 29 clips válidos (modo sin claves)
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft y no de GTA 6, por lo que no cumple los criterios de selección para el canal del Profe Pip.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=True nota=7 · El clip muestra una interacción curiosa de la IA al intentar guardar un vehículo en una zona no permitida, algo que los jugadores querrán probar.
-[pipbot] Montado: pip_450057254.mp4 | NO PUEDES APARCAR AQUÍ
+[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una física de ragdoll exagerada y cómica tras una caída desde una altura considerable, un elemento clásico de GTA que siempre genera engagement.
+[pipbot] Montado: pip_1073030161.mp4 | LA FÍSICA DE GTA 6 MOLA
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=3 · El clip es principalmente el streamer hablando de su opinión personal sobre otros streamers, no muestra una mecánica, bug o detalle del juego en sí.
-[pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
+[pipbot] IA: zeling usable=False nota=0 · El clip es de la streamer hablando y reaccionando a un chat en el juego World of Warcraft, no tiene relación con GTA 6 ni contiene gameplay del juego.
+[pipbot] Canales: [('tiktok', 'operacionbenemerita'), ('youtube', 'Pip Te Lo Explica ')]
+[pipbot] Programado en tiktok para 01/12 19:24 UTC
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
