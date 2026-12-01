@@ -1,32 +1,29 @@
-[pipbot] 24 clips válidos (modo sin claves)
+[pipbot] 28 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip se centra exclusivamente en el streamer hablando a cámara sobre la gestión de su chat y sus moderadores, sin mostrar gameplay ni contenido relacionado con GTA 6.
+[pipbot] IA: rubius usable=True nota=8 · Muestra una mecánica de combate realista e inmersiva de la IA en GTA 6 que es poco común en otros juegos.
+[pipbot] Montado: pip_358413040.mp4 | LA IA DE GTA 6 APRENDE
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de The Legend of Zelda: Twilight Princess, no es GTA 6.
+[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=True nota=8 · Muestra una interacción única y humorística con la IA de GTA 6 que los jugadores pueden experimentar.
-[pipbot] Montado: pip_2127702582.mp4 | LA IA DE GTA 6 ES RARA
-[pipbot] Gemini gemini-3-flash-preview: 429 {
+[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de 'The Legend of Zelda: Twilight Princess', no es GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=7 · Muestra un detalle curioso de la IA y el spawn de objetos en una cafetería de GTA 6.
-[pipbot] Montado: pip_3772704269.mp4 | OBJETOS QUE APARECEN DE LA NADA
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@e724911b8623dc3793ad53d6459c260f99970c53/pip_2127702582.mp4
 [pipbot] Canales: [('youtube', 'Pip Te Lo Explica ')]
-[pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
 [pipbot] YouTube: ya van los Shorts permitidos hoy, este va solo a TikTok
