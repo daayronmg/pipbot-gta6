@@ -1,9 +1,7 @@
 [pipbot] 31 clips válidos (modo sin claves)
-[pipbot] IA: ibai usable=False nota=0 · El clip es un segmento de charla (Just Chatting) sobre el equipo de esports KOI y no contiene gameplay de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es un clip de Just Chatting del streamer hablando a cámara.
-[pipbot] IA: rubius usable=True nota=7 · Se trata de un easter egg de la película Náufrago (la pelota Wilson) dentro de un ascensor en el juego.
-[pipbot] Montado: pip_267322423.mp4 | EL EASTER EGG DE NÁUFRAGO
-[pipbot] IA: auronplay usable=False nota=0 · El clip solo muestra la cámara del streamer en categoría Just Chatting y no contiene gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra gameplay de GTA 6.
+[pipbot] IA: auronplay usable=True nota=8 · Muestra el funcionamiento del nuevo sistema de testigos y denuncias dinámicas mediante el móvil en GTA 6.
+[pipbot] Montado: pip_1892716229.mp4 | LOS TESTIGOS TE DELATAN AL INSTANTE
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -12,9 +10,12 @@
   }
 }
 
-[pipbot] IA: ibai usable=False nota=0 · El clip es un fragmento de una entrevista a jugadores profesionales de League of Legends (KOI) en un torneo, no contiene gameplay de GTA 6.
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de la categoría Just Chatting; solo se ve al streamer hablando a cámara y no hay gameplay de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6, además de ser mayoritariamente la cámara del streamer opinando.
-[pipbot] IA: thegrefg usable=False nota=0 · No sucede nada relevante o extraordinario en el gameplay; la protagonista simplemente camina por las vías del monorraíl y usa los prismáticos sin encontrar ningún detalle, secreto o bug concreto.
+[pipbot] IA: ibai usable=False nota=0 · El clip es una reacción de un evento en vivo (La Velada del Año) y no contiene gameplay de GTA 6.
+[pipbot] IA: thegrefg usable=True nota=8 · Muestra un evento aleatorio de rodaje en una mansión con una interacción graciosa del streamer sobre el detalle de la IA.
+[pipbot] Montado: pip_1636212827.mp4 | ¿UNA EMPANADA EN LA PISCINA?
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@23a6b5f901eeaecd65f8541c4dc9f13014aa3d58/pip_1636212827.mp4
 [pipbot] Canales: [('tiktok', 'operacionbenemerita')]
-[pipbot] Programado en tiktok para 02/12 14:20 UTC
+[pipbot] Programado en tiktok para 02/12 15:02 UTC
+[pipbot] tiktok: Buffer no pudo leer el vídeo, reintento 1
+[pipbot] tiktok: Buffer no pudo leer el vídeo, reintento 2
+[pipbot] Programado en tiktok para 02/12 15:17 UTC
