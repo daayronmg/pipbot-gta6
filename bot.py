@@ -508,6 +508,14 @@ def buffer_channels():
             data = buffer('query { channels(input: { organizationId: "%s" }) { id name displayName service isQueuePaused } }' % o["id"])
         chans += data["channels"]
     chans = [c for c in chans if c["service"].lower() in TARGETS and not c.get("isQueuePaused")]
+    # NUNCA publicar en los canales de Operación Benemérita (comparten la cuenta de Buffer)
+    vetados = [x.strip().lower() for x in os.environ.get("EXCLUDE_CHANNELS", "operacionbenemerita,benemerita,6b0f19e48541f09ecb0e334d,6b09f5f58541f09ecbc84435").split(",") if x.strip()]
+    def vetado(c):
+        nombre = f'{c.get("id","")} {c.get("name","")} {c.get("displayName","")}'.lower()
+        return any(v in nombre for v in vetados)
+    fuera = [c for c in chans if vetado(c)]
+    if fuera: log("Canales vetados (OB):", [(c["service"], c.get("displayName") or c["name"]) for c in fuera])
+    chans = [c for c in chans if not vetado(c)]
     log("Canales:", [(c["service"], c.get("displayName") or c["name"]) for c in chans])
     return chans
 
