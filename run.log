@@ -1,5 +1,9 @@
-[pipbot] 30 clips válidos (modo sin claves)
-[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es un programa de charla sobre anuncios de esports (KOI, LEC, TFT).
+[pipbot] 31 clips válidos (modo sin claves)
+[pipbot] IA: ibai usable=False nota=0 · El clip es un segmento de charla (Just Chatting) sobre el equipo de esports KOI y no contiene gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es un clip de Just Chatting del streamer hablando a cámara.
+[pipbot] IA: rubius usable=True nota=7 · Se trata de un easter egg de la película Náufrago (la pelota Wilson) dentro de un ascensor en el juego.
+[pipbot] Montado: pip_267322423.mp4 | EL EASTER EGG DE NÁUFRAGO
+[pipbot] IA: auronplay usable=False nota=0 · El clip solo muestra la cámara del streamer en categoría Just Chatting y no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -8,14 +12,9 @@
   }
 }
 
-[pipbot] IA: ibai usable=False nota=0 · El clip es un segmento de una entrevista a un equipo de eSports (KOI) hablando sobre sus expectativas competitivas y no tiene ninguna relación con GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=1 · El clip es un vídeo de un evento presencial (La Velada del Año) y no muestra gameplay ni contenido relacionado con GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: werlyb usable=False nota=0 · El clip es de una partida de League of Legends (videojuego diferente a GTA 6) y consiste únicamente en el streamer opinando sobre el desempeño de otro jugador.
+[pipbot] IA: ibai usable=False nota=0 · El clip es un fragmento de una entrevista a jugadores profesionales de League of Legends (KOI) en un torneo, no contiene gameplay de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de la categoría Just Chatting; solo se ve al streamer hablando a cámara y no hay gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6, además de ser mayoritariamente la cámara del streamer opinando.
+[pipbot] IA: thegrefg usable=False nota=0 · No sucede nada relevante o extraordinario en el gameplay; la protagonista simplemente camina por las vías del monorraíl y usa los prismáticos sin encontrar ningún detalle, secreto o bug concreto.
+[pipbot] Canales: [('tiktok', 'operacionbenemerita')]
+[pipbot] Programado en tiktok para 02/12 14:20 UTC
