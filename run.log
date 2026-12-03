@@ -1,33 +1,8 @@
-[pipbot] 22 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] Análisis IA falló: gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+[pipbot] 27 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=True nota=8 · Es un huevo de pascua/evento aleatorio muy claro referenciando a Scarface que gustará mucho a los fans.
+[pipbot] Montado: pip_2945877985.mp4 | ROCKSTAR RECREÓ ESTA ESCENA MÍTICA
+[pipbot] IA: rubius usable=False nota=0 · El clip está excesivamente recargado con elementos de la interfaz del streamer (webcam, alertas, vídeos superpuestos) que distraen del juego, y la acción es un arresto estándar que no muestra ninguna mecánica o detalle único de GTA 6.
+[pipbot] IA: rubius usable=True nota=8 · Muestra las físicas realistas del billar y la interacción de la IA con el jugador.
+[pipbot] Montado: pip_1259377031.mp4 | EL BILLAR TIENE FÍSICAS REALES
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
