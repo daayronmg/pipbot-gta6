@@ -1,8 +1,4 @@
-[pipbot] 26 clips válidos (modo sin claves)
-[pipbot] IA: thegrefg usable=False nota=0 · Es una cinemática de la historia (spoiler) que no muestra gameplay, físicas, bugs o interacciones de la IA.
-[pipbot] IA: werlyb usable=False nota=0 · No es GTA 6; se trata de un clip de Just Chatting/League of Legends con streamers discutiendo.
-[pipbot] IA: thegrefg usable=True nota=8 · Muestra las nuevas físicas de colisión y el sistema de ragdoll mejorado de GTA 6 en un accidente de moto.
-[pipbot] Montado: pip_3745126078.mp4 | CUIDADO CON LOS BORDILLOS EN MOTO
+[pipbot] 22 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -19,7 +15,19 @@
   }
 }
 
-[pipbot] IA: alexby11 usable=True nota=7 · Muestra el nuevo minijuego de ganzúas y la mecánica de preparación de atracos en tiempo real.
-[pipbot] Montado: pip_2420051017.mp4 | EL NUEVO MINIJUEGO DE GANZÚAS
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] Análisis IA falló: gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
