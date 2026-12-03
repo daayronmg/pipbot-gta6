@@ -1,5 +1,8 @@
-[pipbot] 29 clips válidos (modo sin claves)
-[pipbot] IA: vegetta777 usable=False nota=2 · El clip no muestra ninguna acción o detalle relevante del juego; el personaje está estático y el audio gracioso es externo al gameplay.
+[pipbot] 26 clips válidos (modo sin claves)
+[pipbot] IA: thegrefg usable=False nota=0 · Es una cinemática de la historia (spoiler) que no muestra gameplay, físicas, bugs o interacciones de la IA.
+[pipbot] IA: werlyb usable=False nota=0 · No es GTA 6; se trata de un clip de Just Chatting/League of Legends con streamers discutiendo.
+[pipbot] IA: thegrefg usable=True nota=8 · Muestra las nuevas físicas de colisión y el sistema de ragdoll mejorado de GTA 6 en un accidente de moto.
+[pipbot] Montado: pip_3745126078.mp4 | CUIDADO CON LOS BORDILLOS EN MOTO
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -16,6 +19,7 @@
   }
 }
 
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, sino de The Legend of Zelda: Ocarina of Time.
-[pipbot] IA: thegrefg usable=False nota=4 · Se trata de una cinemática de la historia (spoiler) y no de gameplay, lo cual infringe los criterios de filtrado.
-[pipbot] IA: werlyb usable=False nota=0 · El contenido no es GTA 6; se trata de una discusión entre streamers sobre League of Legends y Just Chatting.
+[pipbot] IA: alexby11 usable=True nota=7 · Muestra el nuevo minijuego de ganzúas y la mecánica de preparación de atracos en tiempo real.
+[pipbot] Montado: pip_2420051017.mp4 | EL NUEVO MINIJUEGO DE GANZÚAS
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
