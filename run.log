@@ -1,18 +1,14 @@
-[pipbot] 24 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 503 {
+[pipbot] 27 clips válidos (modo sin claves)
+[pipbot] IA: vegetta777 usable=True nota=7 · Muestra el sistema avanzado de daños en vehículos y físicas de colisión en tiempo real.
+[pipbot] Montado: pip_2140913716.mp4 | ¿POR QUÉ NO SE CAE LA PUERTA?
+[pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: elxokas usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6, sino una reacción a memes y política.
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando en Just Chatting sobre un torneo de World of Warcraft, no es contenido de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es contenido de Just Chatting y reacciones de streamers.
+[pipbot] IA: thegrefg usable=True nota=7 · Muestra el nuevo sistema de ragdoll y físicas de impacto en una colisión a alta velocidad.
+[pipbot] Montado: pip_3556441145.mp4 | ¿SOBREVIVIRÍAS A ESTA CAÍDA?
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@c1213bf7d44d7b50b3c26cdf7f8721ee459ed6e8/pip_2140913716.mp4
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
