@@ -1,8 +1,13 @@
-[pipbot] 24 clips válidos (modo sin claves)
-[pipbot] IA: alexby11 usable=False nota=2 · El clip se centra casi exclusivamente en el streamer navegando por el mapa y el menú de PS5 para comentar sus horas de juego, sin mostrar acción, físicas o detalles relevantes del gameplay.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es contenido de Just Chatting donde el streamer solo habla a cámara.
+[pipbot] 23 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando sobre un problema legal personal y no contiene contenido de GTA 6.
+[pipbot] IA: illojuan usable=True nota=9 · Muestra una mecánica de daño físico realista y brutal en GTA 6 donde un NPC pierde una extremidad tras un impacto.
+[pipbot] Montado: pip_303635093.mp4 | GTA 6 TIENE GORE REALISTA
+[pipbot] IA: rubius usable=True nota=8 · Muestra una física avanzada del agua interactuando con vehículos de la policía, algo muy característico de GTA 6.
+[pipbot] Montado: pip_4006841902.mp4 | EL AGUA TIENE FUERZA REAL
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@36d12bd6671af6384d1cee818b1d809ceb048a6a/pip_303635093.mp4
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@36d12bd6671af6384d1cee818b1d809ceb048a6a/pip_4006841902.mp4
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
