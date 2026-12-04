@@ -1,22 +1,25 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra gameplay de GTA 6, incumpliendo los criterios de selección.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=8 · El clip muestra una reacción específica de la IA de la policía al reconocer a los protagonistas, un detalle de inmersión muy interesante en GTA 6.
-[pipbot] Montado: pip_4272326796.mp4 | LOS POLICÍAS TIENEN MEMORIA
-[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6, sino al streamer reaccionando a una noticia en un navegador.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es una entrevista a un desarrollador de Baldur's Gate 3, no es gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es de un juego llamado Clockwork Revolution, no es GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip no contiene gameplay de GTA 6, es un vídeo promocional de Larian Studios sobre Baldur's Gate 3.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=True nota=8 · El clip muestra una interacción física realista y cómica con un vehículo en un entorno de mundo abierto de GTA 6.
-[pipbot] Montado: pip_688293810.mp4 | LA FÍSICA DE GTA 6 ES OTRO NIVEL
+[pipbot] IA: rubius usable=True nota=8 · Muestra una mecánica de teletransporte o cambio de escenario poco común en GTA 6 que genera curiosidad.
+[pipbot] Montado: pip_1543394666.mp4 | TELETRANSPORTE SECRETO EN GTA 6
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción de terror inesperada en el juego, lo cual es muy compartible.
+[pipbot] Montado: pip_1084031812.mp4 | NO ENTRES A ESTA CASA
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
