@@ -1,21 +1,47 @@
-[pipbot] 23 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
+[pipbot] 21 clips válidos (modo sin claves)
+[pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer hablando (Just Chatting) y no muestra gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: illojuan usable=False nota=0 · El clip es únicamente una conversación de Just Chatting entre streamers y no muestra ningún contenido de juego de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, es el juego de terror P.T. (Silent Hills)
+[pipbot] IA: illojuan usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra gameplay de GTA 6, solo a los streamers en su cámara.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es un clip del streamer hablando a cámara en Just Chatting.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: alexby11 usable=False nota=3 · El clip es principalmente el streamer mirando el menú del juego y comentando sus horas de juego, sin mostrar ninguna mecánica, detalle o acción interesante dentro del juego.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: thegrefg usable=True nota=8 · El clip muestra un fallo gráfico evidente de las físicas del personaje en GTA 6, algo que interesa a la comunidad.
+[pipbot] Montado: pip_375393454.mp4 | BUG DE ESPALDA EN GTA 6
+[pipbot] IA: knekro usable=False nota=0 · El juego que aparece en el clip no es GTA 6, sino un juego de gestión de prisiones con estética cartoon (posiblemente Prison Architect 2).
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es el streamer hablando en Just Chatting sobre una polémica personal.
+[pipbot] IA: alexby11 usable=False nota=0 · El clip se centra principalmente en la navegación por menús y en mostrar las horas de juego del streamer, sin presentar mecánicas, secretos o interacciones de juego concretas que resulten virales.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando sobre un tema personal/legal y no contiene gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: elxokas usable=False nota=0 · El clip es puramente 'Just Chatting' y opinión del streamer sin contenido visual de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es solo el streamer hablando de temas políticos/sociales y no contiene contenido de juego (gameplay) de GTA 6.
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: vegetta777 usable=True nota=7 · Muestra una mecánica de interacción con animales que los usuarios no suelen ver en GTA.
+[pipbot] Montado: pip_850959330.mp4 | NO PUEDES ADOPTAR PERROS EN GTA 6
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
