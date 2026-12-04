@@ -1,8 +1,5 @@
-[pipbot] 20 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6. Se trata de un juego de terror en primera persona, no del mundo abierto de Leonida.
-[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6.
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6. El clip muestra a los streamers reaccionando a un tráiler de un videojuego de temática Western y terror durante un evento.
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra contenido de GTA 6; el streamer está hablando de política y temas de actualidad.
+[pipbot] 18 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, el clip pertenece al juego P.T. (Silent Hills).
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -11,11 +8,38 @@
   }
 }
 
-[pipbot] IA: elxokas usable=False nota=0 · El clip es puramente una opinión del streamer sobre política y redes sociales, no contiene gameplay de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6; se trata de un juego de fantasía con gnomos mostrado en el PC Gaming Show.
-[pipbot] IA: knekro usable=False nota=0 · El vídeo no es de GTA 6, se trata de un juego de granjas con estética cartoon/low-poly.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es únicamente un streamer en Just Chatting hablando frente a la cámara, sin mostrar gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece a un juego de terror (Evil West) y no a GTA 6, por lo que no cumple con el contexto solicitado.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: elxokas usable=False nota=0 · El clip es solo el streamer hablando de política, no muestra ninguna mecánica o momento real de gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=3 · El clip es contenido de 'Just Chatting' donde el streamer reacciona a un video de Twitter, no es gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un monólogo de opinión del streamer en la sección de Just Chatting y no contiene imágenes de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip muestra un juego llamado 'Gnomes' presentado en un evento, no tiene ninguna relación con GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6; se trata de un juego de granjas con estética estilizada y menús de recolección que no coinciden con el juego de Rockstar.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer reaccionando a un video de Twitter, no gameplay de GTA 6.
