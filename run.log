@@ -3,23 +3,23 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es una entrevista a un desarrollador de Baldur's Gate 3, no es gameplay de GTA 6.
+[pipbot] IA: willyrex usable=False nota=0 · El clip no pertenece al juego GTA 6, se trata de un juego de simulación de granja genérico.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip no contiene gameplay de GTA 6, es un vídeo promocional de Larian Studios sobre Baldur's Gate 3.
+[pipbot] IA: alexby11 usable=True nota=8 · Muestra un comportamiento frustrante pero realista de la IA de Lucía en situaciones de estrés, lo cual es un tema muy comentado en la comunidad de GTA 6.
+[pipbot] Montado: pip_3004586215.mp4 | LA IA DE LUCÍA ES UN DESASTRE
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=8 · Muestra una mecánica de teletransporte o cambio de escenario poco común en GTA 6 que genera curiosidad.
-[pipbot] Montado: pip_1543394666.mp4 | TELETRANSPORTE SECRETO EN GTA 6
+[pipbot] IA: auronplay usable=False nota=0 · El clip es únicamente el streamer hablando en la categoría Just Chatting; no aparece gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción de terror inesperada en el juego, lo cual es muy compartible.
-[pipbot] Montado: pip_1084031812.mp4 | NO ENTRES A ESTA CASA
+[pipbot] IA: auronplay usable=True nota=8 · El clip muestra un detalle realista y humorístico sobre las limitaciones de las instalaciones en el juego que genera identificación.
+[pipbot] Montado: pip_3477108906.mp4 | NO TE PUEDES DUCHAR EN GTA 6
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
