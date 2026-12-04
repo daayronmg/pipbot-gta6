@@ -1,9 +1,9 @@
-[pipbot] 21 clips válidos (modo sin claves)
+[pipbot] 22 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer hablando a cámara, no hay gameplay de GTA 6 ni contenido relacionado con el juego.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es un streamer hablando en Just Chatting y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -12,22 +12,32 @@
   }
 }
 
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece a un juego de terror (Evil West), no a GTA 6, por lo que no cumple con la temática requerida.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego de granja genérico (Farm Folks o similar), no es GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · Muestra un evento de terror ambiental inesperado en una casa de GTA 6 que muchos jugadores aún no han descubierto.
+[pipbot] Montado: pip_3635361842.mp4 | NO ENTRES EN ESTA CASA
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=8 · Muestra una interacción física realista y cómica entre el personaje y el entorno en GTA 6, lo cual es muy relevante para los jugadores.
-[pipbot] Montado: pip_3709897522.mp4 | LAS FÍSICAS MÁS REALISTAS
+[pipbot] IA: elxokas usable=False nota=0 · El clip es una reacción de un streamer (Just Chatting) y no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando sobre un tema personal y legal en Just Chatting, no es contenido de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es puramente una opinión política del streamer y no muestra jugabilidad de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando sobre temas personales y legales, no es gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=1 · El clip muestra al streamer jugando a un minijuego de Zelda: Ocarina of Time en un mod de PC, no es contenido de GTA 6.
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
