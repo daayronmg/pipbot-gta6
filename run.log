@@ -1,5 +1,15 @@
-[pipbot] 18 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, el clip pertenece al juego P.T. (Silent Hills).
+[pipbot] 22 clips válidos (modo sin claves)
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción terrorífica y poco conocida de un NPC en una zona oscura de GTA 6, ideal para generar curiosidad.
+[pipbot] Montado: pip_2929395502.mp4 | NO ENTRES AQUÍ DE NOCHE
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es solo el streamer hablando sobre política y no muestra nada del juego.
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -8,38 +18,17 @@
   }
 }
 
-[pipbot] IA: illojuan usable=False nota=0 · El clip es únicamente un streamer en Just Chatting hablando frente a la cámara, sin mostrar gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece a un juego de terror (Evil West) y no a GTA 6, por lo que no cumple con el contexto solicitado.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: elxokas usable=False nota=0 · El clip es solo el streamer hablando de política, no muestra ninguna mecánica o momento real de gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es puramente una opinión del streamer hablando a cámara sobre política, no muestra ninguna mecánica, bug o momento de juego de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es un monólogo de opinión del streamer en la sección de Just Chatting y no contiene imágenes de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, es de un juego de fantasía con gnomos; no cumple con el criterio de contenido.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip muestra un juego llamado 'Gnomes' presentado en un evento, no tiene ninguna relación con GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6; se trata de un juego de granjas con estética estilizada y menús de recolección que no coinciden con el juego de Rockstar.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer reaccionando a un video de Twitter, no gameplay de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, es un juego indie de granja genérico.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es World of Warcraft y el streamer viendo un meme en Twitter.
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
