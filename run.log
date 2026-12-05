@@ -1,29 +1,43 @@
 [pipbot] 28 clips válidos (modo sin claves)
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: rubius usable=False nota=0 · El clip muestra al streamer navegando por la interfaz de Epic Games Store y no contiene imágenes de juego ni gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción realista y peligrosa con la fauna salvaje de Leonida, algo que los jugadores aún están descubriendo.
-[pipbot] Montado: pip_830956244.mp4 | NO TE ACERQUES AL AGUA
+[pipbot] IA: rubius usable=False nota=0 · El clip muestra una pantalla de carga y un error de conexión de Fortnite, no es contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es una reacción de un streamer a un evento de eSports de League of Legends y no contiene gameplay ni contenido relacionado con GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip es contenido de 'Just Chatting' de un evento de streamers y no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends (juego de Riot Games) y no de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends y no pertenece al juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es un evento en directo de la Red Bull Batalla de los Gallos y no contiene gameplay de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip pertenece a una partida de League of Legends y no a GTA 6, por lo que no cumple con el contexto solicitado.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
+[pipbot] IA: rubius usable=False nota=0 · El clip es sobre Fortnite, no sobre GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: thegrefg usable=True nota=8 · El clip muestra una interacción de IA muy natural y divertida entre los protagonistas que muchos jugadores aún no han visto.
+[pipbot] Montado: pip_2250020506.mp4 | LA IA DE LUCÍA ES REAL
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
