@@ -1,7 +1,27 @@
-[pipbot] 25 clips válidos (modo sin claves)
-[pipbot] IA: thegrefg usable=True nota=7 · Muestra el sistema de sigilo táctico y visión nocturna con Jason.
-[pipbot] Montado: pip_2960319221.mp4 | ASÍ SE INFILTRA JASON AHORA
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, se trata de una reacción del streamer en Just Chatting a una donación.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es contenido de Just Chatting donde el streamer opina sobre redes sociales y temas personales.
+[pipbot] 26 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6. El clip muestra a los streamers reaccionando a un evento de videojuegos y a un juego de pesca, no cumple con la temática requerida.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es de la categoría Just Chatting y consiste únicamente en una conversación entre los streamers; no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: illojuan usable=False nota=0 · El clip es un momento de 'Just Chatting' donde el streamer revisa una lista de suscriptores, no hay gameplay de GTA 6.
+[pipbot] IA: rubius usable=False nota=0 · No es GTA 6, el clip es de Minecraft.
+[pipbot] IA: rubius usable=True nota=8 · Las animaciones faciales del NPC son extremadamente detalladas y realistas, mostrando el potencial técnico del motor RAGE en GTA 6.
+[pipbot] Montado: pip_2769397560.mp4 | ESTE NPC PARECE REAL
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es contenido de Just Chatting del streamer hablando a cámara.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: knekro usable=False nota=0 · El clip no muestra gameplay de GTA 6, solo es el streamer hablando en su cámara sin contenido visual del juego.
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
