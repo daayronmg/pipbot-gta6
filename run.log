@@ -1,21 +1,16 @@
-[pipbot] 29 clips válidos (modo sin claves)
-[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es un clip de League of Legends.
+[pipbot] 28 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es de un videojuego llamado League of Legends, no es GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip es una reacción de Ibai a una partida de League of Legends, no contiene gameplay ni contenido relacionado con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es puramente 'Just Chatting' y no muestra ninguna partida de GTA 6, solo a los streamers hablando entre ellos.
+[pipbot] IA: ibai usable=False nota=0 · El clip muestra a streamers en un evento en vivo y no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=8 · Muestra una mecánica de interacción social avanzada y detallada en el club nocturno de GTA 6.
-[pipbot] Montado: pip_311071817.mp4 | CÓMO GESTIONAR EL CLUB EN GTA 6
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@2f6984afde77238a1c52188a0c80321025275e16/pip_311071817.mp4
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] IA: ibai usable=False nota=0 · El clip es contenido de 'Just Chatting' de un evento de streamers y no contiene gameplay de GTA 6.
