@@ -1,30 +1,3 @@
-[pipbot] 24 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es puramente 'Just Chatting' y no muestra ninguna partida de GTA 6, solo a los streamers hablando de sus vidas personales.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=2 · El clip es únicamente el streamer hablando en 'Just Chatting' y no muestra ninguna partida de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El loro interactuando con los NPCs durante una escena es un detalle de IA muy gracioso y curioso que la mayoría no ha visto.
-[pipbot] Montado: pip_3730219260.mp4 | EL LORO MÁS TÓXICO DE VICE CITY
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es contenido 'Just Chatting', no contiene gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=7 · El clip muestra un momento de gameplay real donde se aprecia la dificultad de manejo de los hidroaviones y cómo la IA policial reacciona de forma persistente.
-[pipbot] Montado: pip_1950970630.mp4 | LA POLICÍA NO TE DEJA ESCAPAR
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] 25 clips válidos (modo sin claves)
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y trata sobre una polémica en Twitter, no contiene gameplay de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · No es contenido de GTA 6; el clip muestra al streamer reaccionando a un audio con un fondo estático.
