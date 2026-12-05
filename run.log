@@ -1,25 +1,21 @@
 [pipbot] 31 clips válidos (modo sin claves)
-[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es un clip de Ibai en un evento presencial de eSports.
-[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es un clip de un evento de esports presencial (Red Bull Home Ground) donde el jugador Elyoya tropieza al entrar al escenario.
-[pipbot] IA: ibai usable=False nota=0 · El vídeo no contiene gameplay de GTA 6, sino que se trata de un clip de un evento presencial de esports (League of Legends).
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: werlyb usable=False nota=0 · El clip muestra a dos personas en un evento presencial de esports, no contiene gameplay de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip es un fragmento de una transmisión de League of Legends (esports), no es contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una mecánica específica de detección de minas antipersona en el entorno de GTA 6 que resulta útil y curiosa para el jugador.
-[pipbot] Montado: pip_3546704783.mp4 | NO PISES ESTO EN GTA 6
+[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=True nota=7 · El clip muestra una física de choque realista y un comportamiento inesperado de los helicópteros en GTA 6.
-[pipbot] Montado: pip_2362257326.mp4 | LA FÍSICA DE LOS HELICÓPTEROS
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@677bd14bf771382828c19f6553edec93155428e0/pip_3546704783.mp4
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@677bd14bf771382828c19f6553edec93155428e0/pip_2362257326.mp4
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] IA: ibai usable=False nota=0 · El clip es puramente de los streamers hablando y reaccionando, no se muestra ningún gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
