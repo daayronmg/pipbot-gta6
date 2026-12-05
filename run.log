@@ -1,11 +1,7 @@
-[pipbot] 24 clips válidos (modo sin claves)
-[pipbot] IA: elxokas usable=False nota=0 · El clip es contenido de 'Just Chatting' (reacción a Twitter) y no muestra gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: knekro usable=False nota=0 · El clip es solo el streamer hablando de un juego sin mostrar gameplay real de GTA 6.
+[pipbot] 25 clips válidos (modo sin claves)
+[pipbot] IA: thegrefg usable=True nota=7 · Muestra el sistema de sigilo táctico y visión nocturna con Jason.
+[pipbot] Montado: pip_2960319221.mp4 | ASÍ SE INFILTRA JASON AHORA
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, se trata de una reacción del streamer en Just Chatting a una donación.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es contenido de Just Chatting donde el streamer opina sobre redes sociales y temas personales.
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
