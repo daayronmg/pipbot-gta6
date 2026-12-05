@@ -1,3 +1,15 @@
 [pipbot] 26 clips válidos (modo sin claves)
-[pipbot] IA: zeling usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra contenido de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6; el clip muestra al streamer reaccionando a un programa de televisión en la categoría de Just Chatting.
+[pipbot] IA: thegrefg usable=True nota=7 · Muestra un momento divertido de gameplay con físicas de colisión y la reacción del streamer ante un fallo.
+[pipbot] Montado: pip_1286876618.mp4 | EL HELICÓPTERO ERA DE PRUEBA
+[pipbot] IA: zeling usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: elxokas usable=False nota=0 · El contenido es un clip de una tertulia política y no tiene relación con el juego GTA 6.
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
