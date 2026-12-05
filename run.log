@@ -1,37 +1,21 @@
 [pipbot] 29 clips válidos (modo sin claves)
+[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es un clip de League of Legends.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends, no es contenido de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip es de un videojuego llamado League of Legends, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip es puramente 'Just Chatting' y no muestra ninguna partida de GTA 6, solo a los streamers hablando entre ellos.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip consiste exclusivamente en los streamers conversando en un 'Just Chatting' y no muestra ninguna jugabilidad de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip muestra Fortnite, no GTA 6, por lo que no cumple con el contexto solicitado.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
-[pipbot] IA: rubius usable=False nota=0 · El clip no es de GTA 6, se trata de una partida de Fortnite con skins de One Piece.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción curiosa y realista con los NPCs y el entorno de Vice City que la mayoría de jugadores aún no ha explorado.
-[pipbot] Montado: pip_2914582307.mp4 | NO HABLES CON ESTOS NPC
-[pipbot] IA: thegrefg usable=True nota=8 · El clip muestra una escena de acción intensa con una explosión masiva que destaca la iluminación dinámica y las físicas de partículas del juego.
-[pipbot] Montado: pip_628131232.mp4 | LAS EXPLOSIONES SON DE OTRO PLANETA
+[pipbot] IA: rubius usable=True nota=8 · Muestra una mecánica de interacción social avanzada y detallada en el club nocturno de GTA 6.
+[pipbot] Montado: pip_311071817.mp4 | CÓMO GESTIONAR EL CLUB EN GTA 6
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@2f6984afde77238a1c52188a0c80321025275e16/pip_311071817.mp4
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
