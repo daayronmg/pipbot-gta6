@@ -1,6 +1,4 @@
 [pipbot] 26 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6. El clip muestra a los streamers reaccionando a un evento de videojuegos y a un juego de pesca, no cumple con la temática requerida.
-[pipbot] IA: illojuan usable=False nota=0 · El clip es de la categoría Just Chatting y consiste únicamente en una conversación entre los streamers; no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -9,19 +7,11 @@
   }
 }
 
-[pipbot] IA: illojuan usable=False nota=0 · El clip es un momento de 'Just Chatting' donde el streamer revisa una lista de suscriptores, no hay gameplay de GTA 6.
-[pipbot] IA: rubius usable=False nota=0 · No es GTA 6, el clip es de Minecraft.
-[pipbot] IA: rubius usable=True nota=8 · Las animaciones faciales del NPC son extremadamente detalladas y realistas, mostrando el potencial técnico del motor RAGE en GTA 6.
-[pipbot] Montado: pip_2769397560.mp4 | ESTE NPC PARECE REAL
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es contenido de Just Chatting del streamer hablando a cámara.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: knekro usable=False nota=0 · El clip no muestra gameplay de GTA 6, solo es el streamer hablando en su cámara sin contenido visual del juego.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es únicamente una conversación entre streamers en 'Just Chatting' sin gameplay de GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · Detalle satírico de Rockstar sobre el uso de IA en redes sociales in-game.
+[pipbot] Montado: pip_3931955494.mp4 | ESTE NPC USA CHATGPT MAL
+[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una interacción directa con la IA policial y un combate cuerpo a cuerpo seguido de robo de vehículo.
+[pipbot] Montado: pip_2226940696.mp4 | LA POLICÍA TE BUSCA LAS COSQUILLAS
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@c1db7403c5c37cca6c642bae7a574cc781677107/pip_2226940696.mp4
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
