@@ -1,17 +1,3 @@
 [pipbot] 26 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: illojuan usable=False nota=0 · El clip es únicamente una conversación entre streamers en 'Just Chatting' sin gameplay de GTA 6.
-[pipbot] IA: illojuan usable=True nota=8 · Detalle satírico de Rockstar sobre el uso de IA en redes sociales in-game.
-[pipbot] Montado: pip_3931955494.mp4 | ESTE NPC USA CHATGPT MAL
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una interacción directa con la IA policial y un combate cuerpo a cuerpo seguido de robo de vehículo.
-[pipbot] Montado: pip_2226940696.mp4 | LA POLICÍA TE BUSCA LAS COSQUILLAS
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@c1db7403c5c37cca6c642bae7a574cc781677107/pip_2226940696.mp4
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] IA: zeling usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra contenido de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6; el clip muestra al streamer reaccionando a un programa de televisión en la categoría de Just Chatting.
