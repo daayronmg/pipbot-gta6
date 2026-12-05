@@ -3,29 +3,29 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego llamado 'ScrapScrap', no es GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip muestra un juego llamado ScrapScrap, no es GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es de la categoría Just Chatting y solo muestra la cámara de los streamers riéndose, sin gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es una reacción de los streamers a un mensaje de chat, no ocurre nada dentro del juego GTA 6.
+[pipbot] IA: thegrefg usable=False nota=3 · El clip muestra una escena sexual, lo cual infringe las políticas de contenido y las restricciones del filtro.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es un streamer en Just Chatting reaccionando a redes sociales, no contiene gameplay de GTA 6.
+[pipbot] IA: rubius usable=False nota=5 · El clip es una cinemática de la historia principal, lo cual es un spoiler y está explícitamente excluido por las instrucciones.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=4 · El clip muestra un momento de la historia (cinemática/final del juego), lo cual incumple la regla de no publicar spoilers.
+[pipbot] IA: thegrefg usable=True nota=8 · El clip muestra un momento cómico y frustrante de gameplay real de GTA 6 donde el jugador no encuentra una caja fuerte obvia, lo que genera una reacción divertida.
+[pipbot] Montado: pip_3240513868.mp4 | LA CEGUERA NIVEL PRO EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es solo una reacción de los streamers hablando y riendo, no ocurre nada relevante dentro del juego GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es una reacción de los streamers hablando y riéndose de un vídeo, no contiene gameplay original de GTA 6.
+[pipbot] IA: vegetta777 usable=True nota=7 · Muestra un fallo de sigilo y mecánica de IA que resulta gracioso y educativo para los jugadores.
+[pipbot] Montado: pip_2243056495.mp4 | NO HAGAS RUIDO AL ROBAR
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
