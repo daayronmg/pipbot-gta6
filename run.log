@@ -1,9 +1,9 @@
-[pipbot] 30 clips válidos (modo sin claves)
+[pipbot] 29 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends, no de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends, no es contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -13,9 +13,25 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es principalmente los streamers charlando en un 'Just Chatting' y no muestra gameplay relevante de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip consiste exclusivamente en los streamers conversando en un 'Just Chatting' y no muestra ninguna jugabilidad de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: thegrefg usable=False nota=0 · El clip muestra Fortnite, no GTA 6, por lo que no cumple con el contexto solicitado.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
+[pipbot] IA: rubius usable=False nota=0 · El clip no es de GTA 6, se trata de una partida de Fortnite con skins de One Piece.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción curiosa y realista con los NPCs y el entorno de Vice City que la mayoría de jugadores aún no ha explorado.
+[pipbot] Montado: pip_2914582307.mp4 | NO HABLES CON ESTOS NPC
+[pipbot] IA: thegrefg usable=True nota=8 · El clip muestra una escena de acción intensa con una explosión masiva que destaca la iluminación dinámica y las físicas de partículas del juego.
+[pipbot] Montado: pip_628131232.mp4 | LAS EXPLOSIONES SON DE OTRO PLANETA
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
