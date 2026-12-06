@@ -1,31 +1,8 @@
-[pipbot] 21 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip corresponde a un evento de Fortnite y no a GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip es de una cinemática de Fortnite, no es GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip muestra un juego de granja genérico que no tiene relación con GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es un streamer hablando en la categoría de Just Chatting y no contiene gameplay de GTA 6.
+[pipbot] 24 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=True nota=7 · Muestra una interacción física realista de la IA al intentar abordar un barco, algo que resalta el realismo del juego.
+[pipbot] Montado: pip_3460359933.mp4 | ESTA IA TIENE MEJORES REFLEJOS
+[pipbot] IA: rubius usable=False nota=0 · El clip no es de GTA 6, se trata de un evento cinemático de Fortnite.
+[pipbot] IA: rubius usable=True nota=8 · Muestra mecánicas de atraco, interacciones de la IA y el uso de la nueva pistola ganzúa en un banco Fleeca.
+[pipbot] Montado: pip_3086475514.mp4 | EL NUEVO SISTEMA DE ROBOS
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
