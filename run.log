@@ -3,19 +3,23 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es puramente una opinión personal del streamer hablando a cámara, no contiene gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un streamer hablando a cámara sobre su vida personal, no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es un streamer charlando con su chat (Just Chatting) y no muestra ningún contenido de juego, cinemática o mecánica de GTA 6.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es únicamente el streamer hablando a cámara en la categoría Just Chatting, no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: werlyb usable=False nota=0 · El clip es de una partida de League of Legends (esports), no de GTA 6.
+[pipbot] IA: auronplay usable=True nota=8 · El clip muestra una física realista y graciosa de un NPC tras un accidente en moto, algo que encaja con el tipo de contenido viral de GTA 6.
+[pipbot] Montado: pip_3034828374.mp4 | LA FÍSICA MÁS REALISTA EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip consiste enteramente en el streamer hablando sobre su experiencia personal jugando y respondiendo a mensajes de su chat, sin mostrar contenido de juego ni ninguna mecánica o situación relevante de GTA 6.
+[pipbot] IA: werlyb usable=False nota=0 · El clip corresponde al videojuego League of Legends, no a GTA 6.
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@fecfa04541513e98103ca1ffabc1f537e720b7f5/pip_3034828374.mp4
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
