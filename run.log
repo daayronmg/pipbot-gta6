@@ -1,19 +1,25 @@
-[pipbot] 22 clips válidos (modo sin claves)
+[pipbot] 21 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=1 · El clip muestra al streamer caminando por un campo sin que ocurra ningún evento, mecánica o detalle relevante del juego.
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una mecánica de búsqueda de localizaciones mediante fotos en el móvil, un detalle de inmersión muy interesante.
+[pipbot] Montado: pip_316624576.mp4 | ENCUENTRA LUGARES CON TUS FOTOS
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Análisis IA falló: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
+[pipbot] IA: rubius usable=False nota=0 · El clip no muestra contenido relevante de GTA 6, es simplemente el streamer caminando por un campo en un juego que no parece ser GTA 6, sin eventos, bugs ni mecánicas interesantes.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite y no de GTA 6, además de ser mayoritariamente un menú de juego.
+[pipbot] IA: rubius usable=False nota=0 · El clip es un anuncio publicitario de la marca de ropa Madkat de Rubius, no contiene gameplay ni contenido relacionado con GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite y no de GTA 6, por lo que no cumple con el criterio de contenido.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -23,4 +29,12 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=1 · El clip muestra exclusivamente al streamer navegando por los menús de configuración de Fortnite, no hay gameplay de GTA 6.
+[pipbot] IA: thegrefg usable=False nota=1 · El clip muestra exclusivamente al streamer en un menú de configuración de Fortnite, no hay gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=True nota=8 · Muestra un detalle inmersivo de la IA de los NPCs en la discoteca de GTA 6.
+[pipbot] Montado: pip_1866684105.mp4 | LA IA BAILA DE VERDAD
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
