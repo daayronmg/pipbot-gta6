@@ -1,21 +1,23 @@
-[pipbot] 20 clips válidos (modo sin claves)
+[pipbot] 23 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends, no de GTA 6.
-[pipbot] IA: ibai usable=False nota=0 · El clip no contiene gameplay de GTA 6; se trata de un evento presencial de eSports con el jugador Faker.
-[pipbot] IA: ibai usable=False nota=0 · El clip no muestra gameplay de GTA 6, sino un evento presencial de Ibai (Just Chatting).
+[pipbot] IA: rubius usable=False nota=0 · El clip muestra al streamer usando una herramienta de IA externa para generar imágenes, no es contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
+[pipbot] IA: rubius usable=False nota=3 · El clip es principalmente el streamer hablando sobre un vídeo externo que puso en su pantalla, no es gameplay de GTA 6.
+[pipbot] IA: rubius usable=False nota=0 · El clip no pertenece a GTA 6; se trata de un juego de gestión o granjas (posiblemente Palia) donde se ven menús sobre recolectar zanahorias.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=7 · Muestra el sistema detallado de personalización de ropa y la gestión de indumentarias guardadas en GTA 6.
-[pipbot] Montado: pip_1752554081.mp4 | TU ROPA SE GUARDA EN GTA 6
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6, es Knekro reaccionando a un vídeo de World of Warcraft.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: ibai usable=False nota=0 · El clip es un vídeo de 'Just Chatting' donde los streamers hablan de un partido de League of Legends; no se muestra nada de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
