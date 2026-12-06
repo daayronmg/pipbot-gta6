@@ -1,34 +1,21 @@
-[pipbot] 26 clips válidos (modo sin claves)
+[pipbot] 23 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip muestra el menú de personalización de un personaje en Fortnite, no es GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es puramente una opinión personal del streamer hablando a cámara, no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es de una retransmisión de un torneo de League of Legends y no muestra gameplay de GTA 6.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es un streamer charlando con su chat (Just Chatting) y no muestra ningún contenido de juego, cinemática o mecánica de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends, no es contenido de GTA 6.
+[pipbot] IA: werlyb usable=False nota=0 · El clip es de una partida de League of Legends (esports), no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=7 · Muestra una mecánica de recolección de dinero en GTA 6 con un comentario humorístico del streamer.
-[pipbot] Montado: pip_3954402940.mp4 | EL DINERO EN GTA 6
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: werlyb usable=False nota=0 · El clip no contiene gameplay de GTA 6, es una grabación de un evento de esports en vivo (League of Legends) y no cumple con la temática requerida.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando sobre su vida personal y no muestra ningún contenido de juego (GTA 6 o cualquier otro).
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] IA: auronplay usable=False nota=0 · El clip consiste enteramente en el streamer hablando sobre su experiencia personal jugando y respondiendo a mensajes de su chat, sin mostrar contenido de juego ni ninguna mecánica o situación relevante de GTA 6.
