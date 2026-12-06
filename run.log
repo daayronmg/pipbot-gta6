@@ -1,36 +1,34 @@
-[pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción orgánica con la IA y un sistema de físicas de colisión muy espectacular que termina en un 'fail' gracioso del streamer.
-[pipbot] Montado: pip_2398763221.mp4 | NUNCA INTENTES HUMILLAR A LA IA
-[pipbot] IA: rubius usable=False nota=0 · No es GTA 6, es un juego de granjas (Palia) y el contenido se centra en el streamer hablando con sus moderadores.
-[pipbot] IA: ibai usable=False nota=0 · El clip es una charla en directo sobre eventos de esports y no contiene gameplay de GTA 6.
+[pipbot] 26 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es un vídeo de un streamer hablando en una mesa de comentaristas (Just Chatting) y no muestra ningún contenido de gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite y no de GTA 6.
+[pipbot] IA: rubius usable=False nota=0 · El clip muestra el menú de personalización de un personaje en Fortnite, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends y no tiene ninguna relación con GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip es de una retransmisión de un torneo de League of Legends y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip muestra a un streamer navegando por los menús del juego Fortnite, no es contenido de GTA 6 ni ocurre nada relevante dentro de un juego.
+[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends, no es contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=2 · El clip muestra una escena de sexo explícito (cinemática de historia), lo cual incumple las políticas de contenido y no aporta una mecánica de juego, bug o detalle curioso jugable.
+[pipbot] IA: rubius usable=True nota=7 · Muestra una mecánica de recolección de dinero en GTA 6 con un comentario humorístico del streamer.
+[pipbot] Montado: pip_3954402940.mp4 | EL DINERO EN GTA 6
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: werlyb usable=False nota=0 · El clip no contiene gameplay de GTA 6, es una grabación de un evento de esports en vivo (League of Legends) y no cumple con la temática requerida.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando sobre su vida personal y no muestra ningún contenido de juego (GTA 6 o cualquier otro).
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
