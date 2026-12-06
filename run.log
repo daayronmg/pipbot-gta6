@@ -1,5 +1,12 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es un vídeo de un evento de esports real con Faker
-[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es League of Legends.
-[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es una partida competitiva de League of Legends entre España y Francia.
-[pipbot] IA: zeling usable=False nota=0 · El clip no contiene imágenes de GTA 6, se trata de una sección de Just Chatting donde la streamer habla sobre colores de ojos.
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción realista de la IA con un NPC específico (estatua humana) al robarle.
+[pipbot] Montado: pip_1247716144.mp4 | NO ROBES A LAS ESTATUAS HUMANAS
+[pipbot] IA: rubius usable=False nota=0 · No es GTA 6. El clip muestra un juego de granjas con estética cartoon y mecánicas de recolección de zanahorias, no el mundo abierto de Leonida.
+[pipbot] IA: rubius usable=False nota=0 · El clip no es de GTA 6, se trata de un evento cinematográfico de Fortnite.
+[pipbot] IA: rubius usable=False nota=0 · El clip no es de GTA 6, se trata de una partida de Fortnite.
+[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es un evento real de League of Legends con la entrada de Faker.
+[pipbot] IA: ibai usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6, sino a la streamer hablando sobre el color de ojos.
+[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es una partida de League of Legends.
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
