@@ -3,21 +3,37 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip muestra al streamer usando una herramienta de IA externa para generar imágenes, no es contenido de GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción física realista y cómica con un NPC que reacciona de forma única al ser atropellado.
+[pipbot] Montado: pip_3648239218.mp4 | LA REACCIÓN MÁS REALISTA DE GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=3 · El clip es principalmente el streamer hablando sobre un vídeo externo que puso en su pantalla, no es gameplay de GTA 6.
-[pipbot] IA: rubius usable=False nota=0 · El clip no pertenece a GTA 6; se trata de un juego de gestión o granjas (posiblemente Palia) donde se ven menús sobre recolectar zanahorias.
+[pipbot] IA: rubius usable=False nota=3 · El clip es principalmente el streamer hablando y reaccionando a un vídeo externo, no muestra contenido de gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6, es Knekro reaccionando a un vídeo de World of Warcraft.
+[pipbot] IA: rubius usable=False nota=1 · El clip muestra al streamer usando una herramienta de IA externa para generar arte conceptual, no contenido dentro de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es un vídeo de 'Just Chatting' donde los streamers hablan de un partido de League of Legends; no se muestra nada de GTA 6.
-[pipbot] IA: ibai usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip no contiene contenido de GTA 6, es el streamer hablando sobre un juego de cartas de World of Warcraft.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=False nota=2 · El clip es puramente un menú de juego y el streamer hablando sobre sus dudas, no ocurre ninguna acción in-game relevante.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=3 · El clip es solo el streamer reaccionando a un susto en un juego que no es GTA 6, por lo que no cumple con el contexto solicitado.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: ibai usable=False nota=0 · El clip es un momento de 'Just Chatting' donde el streamer habla sobre un partido de fútbol o un evento, no hay imágenes de gameplay de GTA 6.
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
