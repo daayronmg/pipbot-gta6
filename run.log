@@ -3,13 +3,24 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=7 · Muestra una interacción de combate cuerpo a cuerpo y una reacción de la IA poco común en la calle.
-[pipbot] Montado: pip_2090470100.mp4 | NO ATAQUES A ESTE NPC
+[pipbot] IA: rubius usable=False nota=0 · El clip no muestra una mecánica de juego, bug o detalle interesante de GTA 6; es simplemente el streamer caminando por un campo de noche sin que pase nada relevante.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=7 · Muestra una mecánica de juego poco conocida sobre cómo solicitar vehículos de forma remota en GTA 6.
-[pipbot] Montado: pip_54639376.mp4 | CÓMO PEDIR VEHÍCULOS EN GTA 6
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] IA: rubius usable=False nota=0 · El clip es un anuncio publicitario de la marca de ropa Madkat y no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite y no de GTA 6, por lo que no cumple con los requisitos temáticos establecidos.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: thegrefg usable=False nota=0 · El clip muestra al streamer haciendo ejercicio en su habitación, no hay gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
