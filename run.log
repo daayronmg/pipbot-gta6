@@ -1,4 +1,13 @@
-[pipbot] 28 clips válidos (modo sin claves)
+[pipbot] 27 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción orgánica con la IA y un sistema de físicas de colisión muy espectacular que termina en un 'fail' gracioso del streamer.
+[pipbot] Montado: pip_2398763221.mp4 | NUNCA INTENTES HUMILLAR A LA IA
+[pipbot] IA: rubius usable=False nota=0 · No es GTA 6, es un juego de granjas (Palia) y el contenido se centra en el streamer hablando con sus moderadores.
+[pipbot] IA: ibai usable=False nota=0 · El clip es una charla en directo sobre eventos de esports y no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: ibai usable=False nota=0 · El clip es un vídeo de un streamer hablando en una mesa de comentaristas (Just Chatting) y no muestra ningún contenido de gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -7,37 +16,21 @@
   }
 }
 
-[pipbot] IA: rubius usable=False nota=0 · El clip muestra al streamer navegando por la interfaz de Epic Games Store y no contiene imágenes de juego ni gameplay de GTA 6.
+[pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite y no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip muestra una pantalla de carga y un error de conexión de Fortnite, no es contenido de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends y no tiene ninguna relación con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es contenido de 'Just Chatting' de un evento de streamers y no contiene gameplay de GTA 6.
+[pipbot] IA: rubius usable=False nota=0 · El clip muestra a un streamer navegando por los menús del juego Fortnite, no es contenido de GTA 6 ni ocurre nada relevante dentro de un juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es de una partida de League of Legends y no pertenece al juego GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip pertenece a una partida de League of Legends y no a GTA 6, por lo que no cumple con el contexto solicitado.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip es sobre Fortnite, no sobre GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=True nota=8 · El clip muestra una interacción de IA muy natural y divertida entre los protagonistas que muchos jugadores aún no han visto.
-[pipbot] Montado: pip_2250020506.mp4 | LA IA DE LUCÍA ES REAL
+[pipbot] IA: thegrefg usable=False nota=2 · El clip muestra una escena de sexo explícito (cinemática de historia), lo cual incumple las políticas de contenido y no aporta una mecánica de juego, bug o detalle curioso jugable.
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
