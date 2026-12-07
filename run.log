@@ -1,5 +1,9 @@
 [pipbot] 32 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 503 {
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -7,9 +11,19 @@
   }
 }
 
-[pipbot] IA: illojuan usable=True nota=7 · El clip muestra una física de impacto muy realista y cómica que los jugadores disfrutan ver.
-[pipbot] Montado: pip_2033005881.mp4 | NO INTENTES ESTO CON EL HELICÓPTERO
-[pipbot] Gemini gemini-3-flash-preview: 503 {
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -17,8 +31,21 @@
   }
 }
 
-[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es una streamer haciendo sushi en la vida real.
-[pipbot] IA: rubius usable=True nota=7 · Muestra las físicas de colisión y el comportamiento de objetos dinámicos como la red y el balón, algo muy valorado por la comunidad de Rockstar.
-[pipbot] Montado: pip_2704233219.mp4 | EL BALÓN NO QUERÍA ENTRAR
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: werlyb usable=False nota=0 · El clip es una reacción en 'Just Chatting' a una partida de League of Legends, no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=3 · El clip es contenido de 'Just Chatting' y no muestra gameplay del juego ni una mecánica de GTA 6, se trata de una interacción de la streamer con su chat.
