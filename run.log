@@ -1,20 +1,24 @@
 [pipbot] 29 clips válidos (modo sin claves)
-[pipbot] IA: rubius usable=False nota=0 · El clip no es de GTA 6; se trata de un juego de granjas con estética low-poly e indie que no tiene relación con la temática de Leonida o Rockstar.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip muestra un juego de granja ajeno a GTA 6, por lo que no cumple con la temática requerida.
+[pipbot] IA: rubius usable=False nota=0 · El clip es de un juego de granja genérico, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: werlyb usable=False nota=0 · El clip es el streamer hablando sobre un tema ajeno al juego (GTA 6), no hay jugabilidad ni imágenes del juego en pantalla.
+[pipbot] IA: rubius usable=False nota=0 · El clip es de un juego de granja genérico, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
+[pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite, no de GTA 6, por lo que no cumple con el contexto solicitado.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: werlyb usable=False nota=0 · El clip es el streamer hablando sobre un bulo/broma de chat, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
