@@ -3,40 +3,33 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=3 · El clip muestra un menú de consola y una cinemática de historia, no gameplay emergente o un descubrimiento jugable.
+[pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite y no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra un bug físico inesperado y cómico al estrellar el avión, algo muy característico de los juegos de Rockstar.
-[pipbot] Montado: pip_3617777195.mp4 | DESAPARECE EL AVIÓN EN GTA 6
-[pipbot] IA: rubius usable=False nota=0 · El clip no es de GTA 6, se trata de un juego de agricultura con estética low-poly.
-[pipbot] IA: rubius usable=False nota=0 · El clip no es de GTA 6; se trata de un juego de granjas con estética cartoon que no coincide con la ambientación de Leonida ni los personajes del juego.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip muestra a un streamer navegando por los menús del juego Fortnite, no contiene gameplay, mecánicas ni contenido relacionado con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
+[pipbot] IA: rubius usable=False nota=0 · El clip muestra el videojuego Fortnite, no GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=1 · El clip es el streamer hablando sobre sus mensajes directos de Instagram y no muestra gameplay ni mecánicas de GTA 6.
+[pipbot] IA: rubius usable=False nota=1 · El clip muestra al streamer jugando a un juego de granja que no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: werlyb usable=False nota=0 · El clip es puramente el streamer hablando a cámara, no aparece gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=3 · Es una cinemática de la historia principal, lo cual es un spoiler y no aporta una mecánica o detalle curioso de gameplay.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=1 · El clip es únicamente el streamer hablando sobre cómo será su casa en el juego, no muestra gameplay ni ninguna mecánica de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@2a96bd84bf7f1732d9ac278426d210accfe7f097/pip_3617777195.mp4
+[pipbot] IA: elmariana usable=True nota=8 · Muestra una mecánica de atropello realista y violenta de la IA de GTA 6 que resulta cómica.
+[pipbot] Montado: pip_3147413565.mp4 | LA IA NO TIENE PIEDAD
+[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es una escena de Just Chatting donde el streamer muestra su móvil.
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
