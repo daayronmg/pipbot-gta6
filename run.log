@@ -1,35 +1,9 @@
 [pipbot] 28 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=3 · El clip se centra principalmente en la cara del streamer reaccionando a un menú de juego y hablando, no muestra una mecánica o evento concreto dentro del mundo de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip es de un juego de granja genérico (Farm Simulator o similar), no es GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=9 · El hallazgo de un NPC que parece ser Pie Grande en GTA 6 es contenido viral altamente buscado por la comunidad.
-[pipbot] Montado: pip_3208882909.mp4 | ¿PIE GRANDE EN GTA 6?
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es el streamer hablando sobre la reforma de su habitación personal y no contiene gameplay ni contenido relacionado con GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip no pertenece al juego GTA 6, se trata de un juego de simulación de granja o similar.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=True nota=8 · Muestra una mecánica de juego de disparos desde el vehículo que es clave en GTA 6 y muy dinámica.
-[pipbot] Montado: pip_2193995988.mp4 | DISPARAR ASÍ CAMBIA TODO
+[pipbot] IA: illojuan usable=True nota=8 · Es un momento de fail muy gracioso que muestra las físicas de las hélices en GTA 6.
+[pipbot] Montado: pip_4204404621.mp4 | LAS HÉLICES NO TIENEN PIEDAD
+[pipbot] IA: rubius usable=False nota=0 · El clip no es de GTA 6, se trata de una partida de Fortnite.
+[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, sino de World of Warcraft, lo cual incumple la condición principal del filtro.
+[pipbot] IA: elmariana usable=True nota=8 · Muestra una interacción detallada con un animal y la reacción realista de la IA de la dependienta al ser agredido.
+[pipbot] Montado: pip_339889939.mp4 | EL GATO TIENE DUEÑA EN GTA 6
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
