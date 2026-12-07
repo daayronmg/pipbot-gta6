@@ -3,12 +3,23 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una física de impacto realista y graciosa propia de GTA 6.
+[pipbot] Montado: pip_2688558665.mp4 | NO INTENTES ESTO CON HELICÓPTEROS
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] IA: rubius usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=0 · El clip no es de GTA 6, es de un juego de agricultura/simulación diferente.
+[pipbot] IA: rubius usable=False nota=0 · El clip es de un juego llamado 'Slime Rancher 2', no es GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: auronplay usable=False nota=0 · El clip consiste enteramente en el streamer hablando sobre una anécdota personal y mostrando un video de TikTok en su teléfono, no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -18,19 +29,16 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es el streamer hablando sobre una anécdota personal y mostrando un vídeo de TikTok en su móvil. No contiene gameplay de GTA 6.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite y no de GTA 6, por lo que no cumple con la premisa de contenido sobre GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite, no de GTA 6. El streamer está jugando a un mapa creativo de Fortnite llamado 'Battle Royale en primera persona'.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es solo el streamer hablando de música, no aparece ninguna imagen de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip solo muestra al streamer hablando de su experiencia personal jugando fuera de cámara, no hay gameplay del juego ni ninguna curiosidad o evento dentro de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es solo el streamer hablando de música, no aparece nada de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip consiste exclusivamente en el streamer hablando sobre sus hábitos de juego, sin mostrar gameplay de GTA 6.
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
