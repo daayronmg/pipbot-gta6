@@ -1,21 +1,7 @@
 [pipbot] 32 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=True nota=8 · Supervivencia milagrosa tras un choque aéreo contra cables de alta tensión, mostrando físicas de daño realistas.
+[pipbot] Montado: pip_1329671007.mp4 | SOBREVIVE AL PEOR ACCIDENTE
+[pipbot] IA: rubius usable=True nota=7 · Accidente de tráfico con físicas de ragdoll e IA muy logradas.
+[pipbot] Montado: pip_585951711.mp4 | EL CAMIÓN NO TIENE PIEDAD
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
