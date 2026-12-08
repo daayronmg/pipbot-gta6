@@ -1,19 +1,22 @@
-[pipbot] 28 clips válidos (modo sin claves)
-[pipbot] IA: elxokas usable=False nota=0 · El clip es exclusivamente del streamer hablando a cámara en la categoría de Just Chatting, sin mostrar nada de gameplay de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, se trata de otro juego llamado Unharvest.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es World of Warcraft.
+[pipbot] 29 clips válidos (modo sin claves)
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y consiste únicamente en el streamer hablando sobre sus inversiones personales, sin mostrar nada de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción única y humorística con NPCs en una situación de juego libre, destacando el nivel de detalle de Rockstar.
-[pipbot] Montado: pip_2250103523.mp4 | NO ENTRES EN ESTA HABITACIÓN
-[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft y no de GTA 6, incumpliendo el requisito principal de contenido.
+[pipbot] IA: elxokas usable=False nota=0 · El vídeo es contenido de tipo 'Just Chatting' donde el streamer habla sobre noticias de actualidad, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: werlyb usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
+[pipbot] IA: thegrefg usable=True nota=8 · Muestra una interacción realista con la IA policial en un parking, donde los agentes esperan en la salida en lugar de subir tras el jugador.
+[pipbot] Montado: pip_2983666951.mp4 | LA POLICÍA TE ESPERA FUERA
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, se trata de un juego indie de temática agrícola y gestión con un árbol de habilidades.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando sobre política, no es contenido de juego.
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@dbf73e122e15355eff18d132eca094614f92c531/pip_2983666951.mp4
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
