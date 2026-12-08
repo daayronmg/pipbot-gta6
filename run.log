@@ -3,29 +3,30 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de la streamer Zeling haciendo una receta de cocina en su cocina real, no hay gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es una streamer hablando en su cocina y no contiene ningún contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es puramente una opinión personal del streamer sobre otro creador de contenido, no contiene gameplay ni contenido relevante sobre GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es puramente el streamer hablando sobre temas de otros creadores de contenido, no contiene gameplay ni contenido relacionado con GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, se trata de contenido de la categoría Just Chatting (cocinando) y no muestra el videojuego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de una streamer haciendo sushi, no tiene ninguna relación con GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es de una streamer hablando de comida en su cocina, no es un clip de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es la streamer hablando de comida en su cocina, no tiene relación alguna con GTA 6.
+[pipbot] IA: thegrefg usable=False nota=3 · El clip se centra principalmente en el streamer hablando y reaccionando a un comentario, sin mostrar gameplay real de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: werlyb usable=False nota=0 · El clip muestra una partida de League of Legends, no es GTA 6.
+[pipbot] IA: werlyb usable=False nota=0 · El clip muestra una partida del videojuego League of Legends, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=3 · El clip se centra principalmente en el streamer hablando y reaccionando a un momento de su directo, sin mostrar gameplay relevante de GTA 6.
+[pipbot] IA: werlyb usable=False nota=0 · El contenido es un clip de League of Legends, no de GTA 6.
