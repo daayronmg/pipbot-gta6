@@ -1,13 +1,21 @@
-[pipbot] 26 clips válidos (modo sin claves)
+[pipbot] 29 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip muestra a un streamer jugando a un juego de cartas de anime (tipo 'Russian Roulette') que no es GTA 6.
-[pipbot] IA: auronplay usable=False nota=0 · El clip no es de GTA 6, se trata de una partida del juego Among Us.
+[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, es de un juego de azar tipo minijuego de casino ('Buckshot Roulette' o similar) con un avatar de VTuber.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es una interacción de la streamer con su chat en la sección 'Just Chatting' y no muestra gameplay de GTA 6.
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Among Us, no de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es solo una pantalla de victoria de un juego (Among Us) y el streamer bailando, no es contenido de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip es solo la streamer hablando en Just Chatting y no muestra gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: auronplay usable=False nota=0 · El clip muestra una partida de Among Us, no es GTA 6.
