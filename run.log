@@ -1,8 +1,16 @@
 [pipbot] 29 clips válidos (modo sin claves)
-[pipbot] IA: auronplay usable=False nota=0 · El clip es contenido de Just Chatting donde el streamer muestra su ropa y no contiene gameplay de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6; se trata de un juego con estética gótica y el streamer hablando sobre Evangelion.
-[pipbot] IA: werlyb usable=False nota=0 · El clip no es de GTA 6, se trata de una conversación entre streamers sobre League of Legends y un reto de hablar en inglés.
-[pipbot] IA: auronplay usable=False nota=0 · El clip no contiene gameplay de GTA 6; es una escena de Just Chatting donde varios streamers hablan y Auronplay se despide.
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6. Se trata de un juego de rol de acción con perspectiva isométrica (estilo Diablo) y no cumple con la estética ni los personajes del juego de Rockstar.
-[pipbot] IA: rubius usable=False nota=0 · No es GTA 6, el clip muestra al streamer enseñando una carta de Pokémon en la vida real.
-[pipbot] IA: auronplay usable=False nota=0 · No es gameplay de GTA 6, es una charla entre streamers (Just Chatting).
+[pipbot] IA: auronplay usable=False nota=0 · El vídeo es contenido de Just Chatting y no muestra gameplay de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El contenido no es GTA 6; se trata de un juego diferente con estética 2D y el streamer está principalmente opinando.
+[pipbot] IA: werlyb usable=False nota=0 · El clip no contiene imágenes de GTA 6, se trata de una reacción y un lobby de League of Legends.
+[pipbot] IA: auronplay usable=False nota=0 · El clip no contiene gameplay de GTA 6; es una charla de Just Chatting entre streamers terminando un directo.
+[pipbot] IA: knekro usable=False nota=0 · El vídeo no es de GTA 6; se trata de Knekro jugando a un juego de acción isométrica (Hades II).
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: auronplay usable=False nota=0 · El clip es una conversación entre streamers en 'Just Chatting' y no muestra gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=False nota=0 · El clip no contiene contenido relacionado con GTA 6; se trata de un streamer mostrando una carta coleccionable de Pokémon.
