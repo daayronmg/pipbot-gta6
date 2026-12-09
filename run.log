@@ -3,19 +3,34 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=1 · El clip muestra a un streamer jugando a un juego de cartas independiente (tipo 'Buckshot Roulette') y no tiene relación con GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción realista y cómica con las físicas de los helicópteros en GTA 6
+[pipbot] Montado: pip_1110509418.mp4 | NO TE ACERQUES A ESTO
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, el clip muestra un juego con estética anime y no pertenece al universo de Rockstar.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip muestra una pantalla de victoria de Among Us, no es GTA 6 ni contiene contenido relevante del juego.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es una pantalla de victoria de Among Us y no contiene contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es únicamente la streamer hablando en Just Chatting y no muestra gameplay de GTA 6.
+[pipbot] IA: rubius usable=False nota=0 · El clip no muestra gameplay de GTA 6, sino al streamer Rubius abriendo paquetes de cartas de Pokémon en su escritorio.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de una partida de Among Us, no es GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es puramente una conversación de la streamer en 'Just Chatting' y no muestra gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de una partida de Among Us, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=False nota=0 · El clip muestra a un streamer abriendo cartas de Pokémon y no contiene ninguna secuencia de juego de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. El juego mostrado es Buckshot Roulette o un título similar de estética indie/horror, no el mundo abierto de Leonida.
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
