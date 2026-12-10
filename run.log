@@ -3,32 +3,47 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es puramente una reacción del streamer (Just Chatting) y no muestra ninguna jugabilidad de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es puramente 'Just Chatting' y no muestra ninguna partida de GTA 6, solo al streamer reaccionando y hablando.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es un momento de 'Just Chatting' donde el streamer habla sobre el desarrollo de un juego, no muestra gameplay ni mecánicas de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es puramente 'Just Chatting' y no muestra gameplay de GTA 6, solo a los streamers conversando.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es solo una pantalla estática con música, no hay gameplay de GTA 6 ni contenido relevante.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no es GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando sobre sus problemas con la plataforma TikTok y no contiene gameplay de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip solo muestra una imagen estática de illojuan con música de fondo, no contiene gameplay ni contenido sobre GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip pertenece al juego World of Warcraft, no a GTA 6, por lo que no cumple con la temática requerida.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es puramente una queja del streamer sobre la moderación de TikTok y no contiene gameplay ni contenido relacionado con GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es contenido de 'Just Chatting' donde el streamer reacciona a un vídeo antiguo de sí mismo, no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip es puramente una streamer reaccionando y hablando de juegos en Just Chatting; no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -49,18 +64,3 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es únicamente la streamer hablando en 'Just Chatting' sobre su opinión de otra jugadora, no hay imágenes de gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer reaccionando a un menú de estadísticas de Twitch, no contiene gameplay de GTA 6.
