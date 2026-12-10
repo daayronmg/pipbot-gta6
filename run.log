@@ -1,19 +1,46 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, es un vídeo del streamer en la vida real (vlog) paseando por Japón.
-[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, es un directo IRL (Just Chatting) del streamer en un Maid Cafe en Japón.
-[pipbot] IA: elmariana usable=False nota=0 · El clip es contenido IRL (en la vida real) y no muestra gameplay de GTA 6.
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, se trata de otro videojuego (It Takes Two).
-[pipbot] IA: zeling usable=False nota=0 · El vídeo muestra contenido de World of Warcraft y no de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6, se trata del streamer hablando sobre sus redes sociales.
+[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, es un vídeo de la vida real (IRL) del streamer paseando por Japón.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es contenido IRL (Just Chatting) en un Maid Cafe en Japón, no es gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El contenido no es GTA 6; es un clip de vida real (IRL) del streamer caminando por Japón.
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6. El juego que aparece en el clip es It Takes Two.
+[pipbot] IA: zeling usable=False nota=0 · El clip no es de GTA 6, es de World of Warcraft.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] Análisis IA falló: gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: elxokas usable=False nota=0 · El clip es contenido de Just Chatting donde el streamer habla sobre baneos en TikTok, no muestra gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip no es de GTA 6, se trata de una partida de World of Warcraft.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, es Just Chatting.
-[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene gameplay de GTA 6; se trata de una reacción del streamer a su Twitch Recap en la categoría de Just Chatting.
+[pipbot] IA: illojuan usable=False nota=0 · El clip solo muestra al streamer haciendo una mueca y un gesto con la mano, no ocurre nada relevante o interesante dentro del juego.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un streamer viendo su resumen anual de Twitch y no muestra contenido de juego (gameplay) de GTA 6.
