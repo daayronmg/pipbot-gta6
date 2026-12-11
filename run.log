@@ -1,36 +1,11 @@
-[pipbot] 27 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es contenido de 'Just Chatting' en la calle, no muestra gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es una opinión personal del streamer hablando a cámara, no contiene gameplay ni contenido relacionado con GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es un monólogo del streamer hablando sobre temas personales y opiniones, no muestra gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=4 · El clip es una cinemática de la historia principal (spoiler), lo cual está explícitamente excluido por las instrucciones.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=1 · El clip es únicamente un streamer hablando de política y opiniones personales, no contiene gameplay de GTA 6.
+[pipbot] 25 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=False nota=0 · El clip no es de GTA 6, se trata de una reacción a un tráiler de la saga Metro.
+[pipbot] IA: illojuan usable=False nota=0 · El clip no contiene gameplay de GTA 6; se trata de una escena de 'Just Chatting' donde el streamer aparece hablando y agradeciendo a su audiencia a pantalla completa.
+[pipbot] IA: illojuan usable=False nota=0 · No es gameplay de GTA 6, es un clip de una gala de premios (The Game Awards) donde solo se habla del juego sin mostrar contenido in-game.
+[pipbot] IA: knekro usable=False nota=0 · El vídeo no es de GTA 6, se trata de World of Warcraft.
+[pipbot] IA: werlyb usable=False nota=0 · El clip no es de GTA 6, se trata del streamer werlyb hablando sobre League of Legends en la categoría de Just Chatting.
+[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6, sino de World of Warcraft, por lo que no cumple con el requisito principal del canal.
+[pipbot] IA: vegetta777 usable=False nota=0 · Es una cinemática de la historia con spoilers y créditos, no es gameplay con detalles o físicas
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6 (es League of Legends) y el contenido es principalmente el streamer hablando sobre una polémica personal/política.
+[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6, se trata del juego World of Warcraft.
+[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, se trata de World of Warcraft.
