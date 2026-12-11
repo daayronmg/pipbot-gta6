@@ -1,11 +1,30 @@
 [pipbot] 25 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · El contenido no es GTA 6; se trata de una reacción de varios streamers a un tráiler de un juego diferente (Metro Awakening VR).
-[pipbot] IA: illojuan usable=False nota=0 · No contiene gameplay de GTA 6, es una escena de Just Chatting del streamer hablando a cámara.
-[pipbot] IA: illojuan usable=False nota=0 · No es gameplay de GTA 6; se trata de una reacción de streamers a la gala de The Game Awards.
-[pipbot] IA: knekro usable=False nota=0 · El juego que aparece en el clip es World of Warcraft, no es GTA 6.
-[pipbot] IA: werlyb usable=False nota=0 · El vídeo no es de GTA 6; se trata de un clip de Just Chatting donde el streamer werlyb está comentando la actuación de un jugador en un torneo de League of Legends.
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] IA: vegetta777 usable=False nota=0 · Es una cinemática de la historia (spoiler) y no muestra mecánicas, detalles ocultos o físicas del juego.
-[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6, se trata de League of Legends y el streamer hablando de política.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, el clip muestra el juego World of Warcraft.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, el juego que aparece en el clip es World of Warcraft.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece a la categoría Just Chatting y solo muestra al streamer hablando a cámara, sin rastro de gameplay de GTA 6.
+[pipbot] IA: illojuan usable=False nota=1 · No es gameplay de GTA 6, es un clip de streamers reaccionando a una gala de premios (The Game Awards).
+[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, se trata de World of Warcraft.
+[pipbot] IA: werlyb usable=False nota=0 · No es GTA 6. Se trata de un clip de Just Chatting donde el streamer habla sobre League of Legends.
+[pipbot] IA: vegetta777 usable=False nota=0 · Es una cinemática de la historia y contiene spoilers importantes, además de créditos en pantalla.
+[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6, sino de World of Warcraft.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6 (es League of Legends) y el contenido es principalmente el streamer opinando sobre política y temas personales.
+[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6; se trata de World of Warcraft.
+[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6, se trata de World of Warcraft.
