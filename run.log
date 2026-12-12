@@ -3,37 +3,19 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece al videojuego Left 4 Dead 2 y no a GTA 6, por lo que no cumple con el requisito de ser contenido de GTA 6.
+[pipbot] IA: perxitaa usable=True nota=7 · Muestra una mecánica de juego realista de sigilo y robo en GTA 6 que resulta interesante para los jugadores.
+[pipbot] Montado: pip_4224686739.mp4 | ROBA ASÍ SIN QUE TE VEAN
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es únicamente el streamer hablando en su habitación, no hay gameplay de GTA 6 en pantalla.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando sobre temas personales y de actualidad, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=7 · El clip muestra una situación caótica y divertida de la IA en el metro de GTA 6, algo que los jugadores buscan ver.
-[pipbot] Montado: pip_2279413873.mp4 | EL METRO DE VICE CITY ES CAOS
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El contenido es un streamer hablando de una noticia de actualidad, no es gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de Path of Exile, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de Path of Exile, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] IA: rubius usable=True nota=7 · El clip muestra una interacción específica con una mascota (una serpiente) dentro del juego, lo cual es un detalle curioso de la vida doméstica en GTA 6.
+[pipbot] Montado: pip_1741667478.mp4 | PUEDES TENER MASCOTAS EN CASA
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@fbad4b5c630c6f17735e5c09629c2a55dfcee78b/pip_4224686739.mp4
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
