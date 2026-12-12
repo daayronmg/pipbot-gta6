@@ -1,11 +1,19 @@
 [pipbot] 28 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · El clip no es de GTA 6, se trata de Left 4 Dead 2 (se reconoce por la interfaz de los supervivientes y las armas), por lo que no cumple el requisito del contexto.
-[pipbot] IA: illojuan usable=False nota=0 · El vídeo no es de GTA 6, se trata del juego Left 4 Dead 2.
-[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado es Left 4 Dead 2, no es GTA 6. Además, el clip transcurre en menús y pantallas de carga.
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, se trata de Path of Exile 2 y el contenido es principalmente el streamer hablando.
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip no pertenece a GTA 6, se trata del juego Lawn Mowing Simulator.
-[pipbot] IA: knekro usable=False nota=0 · El juego que aparece es Path of Exile, no GTA 6.
-[pipbot] IA: werlyb usable=False nota=0 · No es GTA 6, es una sala de espera de un torneo o partida competitiva (probablemente League of Legends).
-[pipbot] IA: vegetta777 usable=False nota=0 · El juego mostrado no es GTA 6, se trata de un simulador de cortar césped con estética de dibujos animados que no coincide con el estilo visual de Leonida.
-[pipbot] IA: knekro usable=False nota=0 · El clip no muestra gameplay de GTA 6, se trata de una reacción del streamer a una gala de premios (The Game Awards).
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, se trata de Path of Exile 2.
+[pipbot] IA: illojuan usable=False nota=0 · El clip no es de GTA 6, se trata del juego Left 4 Dead 2.
+[pipbot] IA: illojuan usable=False nota=0 · El vídeo no es de GTA 6, se trata de Left 4 Dead 2.
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, es Left 4 Dead 2.
+[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6; el streamer está jugando a Path of Exile 2 y comentando otro juego de Hoyoverse.
+[pipbot] IA: vegetta777 usable=False nota=0 · No es GTA 6; se trata de un juego de simulación de cortar el césped (Lawn Mowing Simulator o similar) con una estética y UI que no corresponden al juego de Rockstar.
+[pipbot] IA: knekro usable=False nota=0 · El juego mostrado no es GTA 6, se trata de Path of Exile. El filtro indica explícitamente descartar contenido que no sea de GTA 6.
+[pipbot] IA: werlyb usable=False nota=0 · El clip no es de GTA 6, se trata de una sala de espera de una partida de League of Legends.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip no es de GTA 6, sino de un juego de simulación de cortar césped (Lawn Mowing Simulator o similar).
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: knekro usable=False nota=0 · El clip muestra a una guitarrista en un evento de premios (The Game Awards) y el streamer comentando, pero no es gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, se trata de Path of Exile 2 y el clip se centra en un menú de habilidades.
