@@ -1,19 +1,37 @@
-[pipbot] 28 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · El clip no es de GTA 6, se trata del juego Left 4 Dead 2.
-[pipbot] IA: illojuan usable=False nota=0 · El vídeo no es de GTA 6, se trata de Left 4 Dead 2.
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, es Left 4 Dead 2.
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6; el streamer está jugando a Path of Exile 2 y comentando otro juego de Hoyoverse.
-[pipbot] IA: vegetta777 usable=False nota=0 · No es GTA 6; se trata de un juego de simulación de cortar el césped (Lawn Mowing Simulator o similar) con una estética y UI que no corresponden al juego de Rockstar.
-[pipbot] IA: knekro usable=False nota=0 · El juego mostrado no es GTA 6, se trata de Path of Exile. El filtro indica explícitamente descartar contenido que no sea de GTA 6.
-[pipbot] IA: werlyb usable=False nota=0 · El clip no es de GTA 6, se trata de una sala de espera de una partida de League of Legends.
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip no es de GTA 6, sino de un juego de simulación de cortar césped (Lawn Mowing Simulator o similar).
-[pipbot] Gemini gemini-3-flash-preview: 503 {
+[pipbot] 27 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, se trata de una partida de Left 4 Dead 2 con mods.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: knekro usable=False nota=0 · El clip muestra a una guitarrista en un evento de premios (The Game Awards) y el streamer comentando, pero no es gameplay de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, se trata de Path of Exile 2 y el clip se centra en un menú de habilidades.
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=False nota=0 · El clip corresponde al juego Left 4 Dead y no a GTA 6, por lo que no cumple con el contexto solicitado.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=False nota=0 · El clip es una pantalla de carga y los streamers hablando, no hay contenido real de juego ni algo que se pueda considerar un detalle o curiosidad de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6; el streamer está jugando a Path of Exile 2 y comentando sobre un juego de Hoyoverse.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una interacción social graciosa y poco conocida entre NPCs y jugadores en GTA 6.
+[pipbot] Montado: pip_924498509.mp4 | BAILE SECRETO EN GTA 6
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, es Path of Exile.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: werlyb usable=False nota=0 · El clip es únicamente una pantalla de carga y espera de un lobby de juego, no muestra ninguna jugabilidad de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de Path of Exile 2, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip es una cinemática de un evento musical (The Game Awards) y no contiene gameplay de GTA 6.
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
