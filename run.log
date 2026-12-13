@@ -1,11 +1,11 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · No es gameplay de GTA 6; se trata de una escena de Just Chatting con pantalla en negro donde solo aparecen los streamers hablando.
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, es contenido de Just Chatting (reacción/charla).
-[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado es Left 4 Dead 2 con mods, no es GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, se trata de Path of Exile 2.
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft y no de GTA 6, incumpliendo el requisito principal del filtro.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es contenido de Just Chatting donde el streamer reacciona a noticias y redes sociales.
-[pipbot] IA: knekro usable=False nota=0 · El contenido del vídeo es World of Warcraft, no GTA 6.
-[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es Minecraft y contenido de Just Chatting.
-[pipbot] IA: rubius usable=False nota=0 · El clip es mayoritariamente una cinemática y un momento clave de la historia (spoiler) que muestra la llegada a Vice City.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, el clip muestra World of Warcraft
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6 ni hay gameplay visible; se trata de una pantalla en negro con las webcams de los streamers hablando de mods de otro juego.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra gameplay de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El juego que aparece en el clip es Left 4 Dead 2, no es GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El juego mostrado no es GTA 6, se trata de Path of Exile, un ARPG con perspectiva isométrica.
+[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6, sino de un juego de geografía de World of Warcraft.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es contenido de Just Chatting donde el streamer reacciona a noticias en redes sociales.
+[pipbot] IA: knekro usable=False nota=0 · El vídeo es de World of Warcraft, no de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip no es de GTA 6, se trata de una conversación de Just Chatting mientras el streamer juega a Minecraft.
+[pipbot] IA: rubius usable=False nota=0 · El clip consiste casi íntegramente en cinemáticas y momentos guionizados de la historia que contienen spoilers del inicio del juego.
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, el clip muestra al streamer jugando a World of Warcraft.
