@@ -1,4 +1,4 @@
-[pipbot] 26 clips válidos (modo sin claves)
+[pipbot] 25 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -8,29 +8,29 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer opinando sobre el término 'cook' en un juego que no es GTA 6 (es Path of Exile).
+[pipbot] IA: elxokas usable=False nota=0 · El clip es solo el streamer hablando y opinando sobre una palabra, no ocurre nada relevante dentro del juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: alexby11 usable=False nota=4 · El clip es puramente un streamer reaccionando y hablando a cámara sin mostrar gameplay de GTA 6.
+[pipbot] IA: alexby11 usable=False nota=0 · El clip es puramente el streamer hablando y reaccionando, no muestra gameplay de GTA 6 en ningún momento.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip muestra un juego llamado Path of Exile, no es GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un servidor de Minecraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=4 · Es una escena cinemática de la historia del juego, lo cual está explícitamente descartado por las instrucciones.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de un juego llamado Path of Exile, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+[pipbot] IA: rubius usable=False nota=3 · Es una cinemática de la historia principal, lo cual es un spoiler y no cumple con el criterio de situaciones de gameplay emergente o curiosidades técnicas.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip muestra a los streamers en un menú de Minecraft y no contiene imágenes de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
