@@ -1,50 +1,11 @@
-[pipbot] 25 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de Path of Exile, no es GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es de un juego llamado Left 4 Dead, no es GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción física muy específica y divertida entre un helicóptero y un autobús en GTA 6.
-[pipbot] Montado: pip_1285587248.mp4 | EL AUTOBÚS MÁS FUERTE DE LEONIDA
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: alexby11 usable=False nota=0 · El clip es puramente una reacción del streamer hablando a cámara sin mostrar nada relevante o concreto del gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=4 · Es una cinemática de la historia del juego (spoiler), no un momento de gameplay emergente.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=True nota=8 · El clip muestra una mecánica de combate cuerpo a cuerpo y reacciones de IA en GTA 6.
-[pipbot] Montado: pip_2781161243.mp4 | NO ATAQUES A ESTOS OBREROS
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] 27 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=False nota=0 · No es gameplay de GTA 6; se trata de una escena de Just Chatting con pantalla en negro donde solo aparecen los streamers hablando.
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, es contenido de Just Chatting (reacción/charla).
+[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado es Left 4 Dead 2 con mods, no es GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, se trata de Path of Exile 2.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft y no de GTA 6, incumpliendo el requisito principal del filtro.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es contenido de Just Chatting donde el streamer reacciona a noticias y redes sociales.
+[pipbot] IA: knekro usable=False nota=0 · El contenido del vídeo es World of Warcraft, no GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es Minecraft y contenido de Just Chatting.
+[pipbot] IA: rubius usable=False nota=0 · El clip es mayoritariamente una cinemática y un momento clave de la historia (spoiler) que muestra la llegada a Vice City.
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, el clip muestra World of Warcraft
