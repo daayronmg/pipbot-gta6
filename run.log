@@ -1,29 +1,41 @@
-[pipbot] 25 clips válidos (modo sin claves)
-[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6; el streamer está jugando a World of Warcraft y reaccionando a un vídeo de fútbol de Mbappé.
+[pipbot] 24 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] IA: vegetta777 usable=True nota=7 · Muestra la mecánica de sueño con timelapse y la transición fluida al vestidor, detalles muy apreciados de la nueva entrega.
-[pipbot] Montado: pip_3433620043.mp4 | EL SECRETO DE LAS MAÑANAS
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de un streamer jugando a un juego de palabras (Wordle) y no tiene ninguna relación con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, el juego que aparece en el clip es World of Warcraft.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, el streamer está jugando a World of Warcraft.
+[pipbot] IA: zeling usable=False nota=0 · El clip es únicamente la streamer reaccionando al chat y recibiendo suscripciones, no hay contenido ni gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6, el streamer está jugando a World of Warcraft y navegando por Google.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es únicamente la streamer reaccionando a mensajes de su chat y hablando, no ocurre nada dentro del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de un combate de boxeo real (La Velada del Año) y no tiene ninguna relación con GTA 6.
-[pipbot] IA: willyrex usable=False nota=0 · El clip no es de GTA 6, es de Minecraft.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de una persona jugando a un juego de palabras (Wordle) y no tiene ninguna relación con GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=False nota=1 · El clip es una cinemática de un juego que no es GTA 6 (Metro Exodus), el streamer está opinando y no ocurre ninguna mecánica jugable de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una física cómica y un momento inesperado de IA en GTA 6 que es muy compartible.
+[pipbot] Montado: pip_639845700.mp4 | NO TE BAJES DEL HELICÓPTERO ASÍ
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: perxitaa usable=True nota=7 · El clip muestra una física de caída realista y graciosa tras un fallo de conducción, lo cual es muy compartible.
+[pipbot] Montado: pip_487329465.mp4 | LA FÍSICA MÁS REAL DE GTA 6
 [pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
 [pipbot] Canales: []
