@@ -3,22 +3,36 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es principalmente el streamer hablando en el menú y conduciendo sin que ocurra ningún evento concreto, detalle o mecánica interesante en el juego.
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra un detalle de marca (Pegassi) y una pista de carreras oculta en un edificio icónico.
-[pipbot] Montado: pip_3165135454.mp4 | PISTA DE CARRERAS EN BALCONES
-[pipbot] IA: zeling usable=False nota=0 · El vídeo no es de GTA 6, se trata de una partida de World of Warcraft.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es de Left 4 Dead, no de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El vídeo no es de GTA 6, se trata de Left 4 Dead 2 con mods.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de un juego antiguo (The Simpsons: Hit & Run), no de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El clip muestra gameplay de World of Warcraft, no de GTA 6. Además, el contenido se centra en el streamer hablando de un tema externo (Mbappé).
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6, y consiste principalmente en el streamer hablando sobre un tema externo.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es de Left 4 Dead, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip es de un juego antiguo (The Simpsons: Hit & Run), no es GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un streamer dando su opinión personal sobre un tema social y no muestra gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: willyrex usable=False nota=0 · El clip es de Minecraft y no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@cd6dd28838537e3e1dc5801d6bfea122031d8346/pip_3165135454.mp4
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer interactuando con su gato y no contiene ningún contenido de juego de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es Among Us.
