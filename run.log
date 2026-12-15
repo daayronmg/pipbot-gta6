@@ -1,11 +1,31 @@
 [pipbot] 25 clips válidos (modo sin claves)
 [pipbot] IA: auronplay usable=False nota=0 · El clip es de Minecraft y no de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6; se trata de un momento de 'Just Chatting' donde el streamer abre accidentalmente una pestaña del navegador con contenido no relacionado con el juego.
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, el contenido del clip es World of Warcraft y una reacción a un stream de Twitch.
-[pipbot] IA: zeling usable=False nota=0 · El clip no contiene imágenes de GTA 6; se trata de World of Warcraft y reacciones a otros canales de Twitch.
-[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es un clip de Just Chatting donde el streamer reacciona a donaciones sin mostrar gameplay.
-[pipbot] IA: zeling usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no contiene gameplay de GTA 6. Se trata de la streamer conversando con su chat sobre temas personales de otros creadores.
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6; trata sobre una reacción del streamer a Twitter.
-[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es un clip del streamer hablando en la categoría Just Chatting.
-[pipbot] IA: ibai usable=False nota=None · El clip no muestra gameplay de GTA 6; se trata de una tertulia sobre League of Legends (Worlds 2026).
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6 (es World of Warcraft) y el contenido es el streamer opinando sobre un drama personal.
+[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6; el streamer está jugando a World of Warcraft y luego muestra accidentalmente su navegador.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip muestra a un streamer jugando World of Warcraft, no GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El contenido no es GTA 6; se trata de una streamer reaccionando a clips de World of Warcraft y contenido de Just Chatting.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: auronplay usable=False nota=1 · El clip es de una sección de 'Just Chatting' donde el streamer interactúa con su chat, no muestra ninguna mecánica o contenido del juego GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip es un segmento de 'Just Chatting' donde la streamer opina sobre temas personales y cotilleos, no contiene gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6; el streamer está opinando sobre una polémica en Twitter.
+[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es Just Chatting y solo sale la cámara del streamer
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: ibai usable=False nota=0 · El clip es una conversación entre streamers sobre deportes electrónicos (League of Legends) y no contiene imágenes ni gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un streamer hablando de temas personales en World of Warcraft y no tiene ninguna relación con GTA 6.
