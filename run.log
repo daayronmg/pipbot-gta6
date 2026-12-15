@@ -1,31 +1,31 @@
 [pipbot] 25 clips válidos (modo sin claves)
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Minecraft y no de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6; el streamer está jugando a World of Warcraft y luego muestra accidentalmente su navegador.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip muestra a un streamer jugando World of Warcraft, no GTA 6.
-[pipbot] IA: zeling usable=False nota=0 · El contenido no es GTA 6; se trata de una streamer reaccionando a clips de World of Warcraft y contenido de Just Chatting.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · No es contenido de GTA 6; el clip muestra World of Warcraft y una pestaña de navegador con contenido sugerente.
+[pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft y no de GTA 6, por lo que no encaja con la temática del canal.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=1 · El clip es de una sección de 'Just Chatting' donde el streamer interactúa con su chat, no muestra ninguna mecánica o contenido del juego GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer navegando por su historial de clips de Twitch y no contiene jugabilidad ni contenido relacionado con GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es una sección de Just Chatting donde el streamer interactúa con donaciones.
+[pipbot] IA: zeling usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es un segmento de 'Just Chatting' donde la streamer opina sobre temas personales y cotilleos, no contiene gameplay de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6; el streamer está opinando sobre una polémica en Twitter.
-[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es Just Chatting y solo sale la cámara del streamer
+[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando sobre una polémica de redes sociales, no muestra gameplay de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip no contiene gameplay de GTA 6; es contenido de Just Chatting con el streamer hablando a cámara.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es una conversación entre streamers sobre deportes electrónicos (League of Legends) y no contiene imágenes ni gameplay de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip es un fragmento de un directo de Ibai hablando de League of Legends, no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es un streamer hablando de temas personales en World of Warcraft y no tiene ninguna relación con GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un streamer hablando de temas personales en World of Warcraft, no es contenido de GTA 6.
