@@ -1,11 +1,11 @@
 [pipbot] 25 clips válidos (modo sin claves)
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6; muestra World of Warcraft y un descuido del streamer con el navegador mostrando contenido no apto.
-[pipbot] IA: zeling usable=False nota=0 · El clip no es de GTA 6, sino de World of Warcraft y una ventana de navegador con contenido de Twitch.
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6; el clip muestra a la streamer reaccionando a vídeos de Just Chatting y World of Warcraft.
-[pipbot] IA: auronplay usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6, centrándose únicamente en la cámara del streamer.
-[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de Just Chatting y no muestra gameplay de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting; el streamer está reaccionando a Twitter y hablando sobre una polémica, no hay gameplay de GTA 6.
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6.
-[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es un programa de debate sobre League of Legends (Worlds 2026).
-[pipbot] IA: elxokas usable=False nota=0 · El juego es World of Warcraft, no es GTA 6, y el contenido es el streamer hablando sobre un drama personal.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de Minecraft y no de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6; se trata de un momento de 'Just Chatting' donde el streamer abre accidentalmente una pestaña del navegador con contenido no relacionado con el juego.
+[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, el contenido del clip es World of Warcraft y una reacción a un stream de Twitch.
+[pipbot] IA: zeling usable=False nota=0 · El clip no contiene imágenes de GTA 6; se trata de World of Warcraft y reacciones a otros canales de Twitch.
+[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es un clip de Just Chatting donde el streamer reacciona a donaciones sin mostrar gameplay.
+[pipbot] IA: zeling usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no contiene gameplay de GTA 6. Se trata de la streamer conversando con su chat sobre temas personales de otros creadores.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6; trata sobre una reacción del streamer a Twitter.
+[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es un clip del streamer hablando en la categoría Just Chatting.
+[pipbot] IA: ibai usable=False nota=None · El clip no muestra gameplay de GTA 6; se trata de una tertulia sobre League of Legends (Worlds 2026).
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6 (es World of Warcraft) y el contenido es el streamer opinando sobre un drama personal.
