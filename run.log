@@ -1,9 +1,5 @@
 [pipbot] 32 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA VI, es un juego estilo anime/gacha (probablemente Aether Gazer o similar).
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6; el vídeo muestra al streamer knekro jugando a un juego de estética anime con mecánicas de gacha (posiblemente Granblue Fantasy: Relink).
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -12,9 +8,10 @@
   }
 }
 
-[pipbot] IA: auronplay usable=False nota=0 · El clip es únicamente el streamer reaccionando a un mensaje de chat, no muestra ninguna mecánica, bug o detalle del juego GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es el streamer hablando sobre su canal de YouTube y políticas de la plataforma.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, se trata de un juego de acción RPG de fantasía (Granblue Fantasy: Relink).
+[pipbot] IA: auronplay usable=False nota=0 · El clip es solo el streamer reaccionando a un comentario de chat y no muestra jugabilidad de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es contenido de Just Chatting donde el streamer habla sobre su canal de YouTube.
+[pipbot] IA: perxitaa usable=False nota=0 · No es GTA 6, es Minecraft.
+[pipbot] IA: knekro usable=False nota=0 · El vídeo no es de GTA 6, se trata de un juego de acción y fantasía con estetica diferente a la de Leonida.
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -23,9 +20,16 @@
   }
 }
 
+[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: elxokas usable=False nota=0 · El clip es contenido de Just Chatting donde el streamer opina sobre redes sociales y no muestra gameplay de GTA 6.
 [pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El clip pertenece a la categoría Just Chatting y trata sobre opiniones y salseo entre streamers, sin rastro de gameplay de GTA 6.
-[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft y no de GTA 6, incumpliendo el requisito fundamental del filtro.
-[pipbot] IA: vegetta777 usable=False nota=0 · No es GTA 6 (es Forza Horizon 5) y el contenido se centra principalmente en el streamer hablando de temas personales.
-[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, el clip es del juego Minecraft.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6; el clip muestra al streamer en la categoría Just Chatting riéndose de un error de pronunciación sobre Warhammer.
+[pipbot] IA: vegetta777 usable=False nota=0 · El juego mostrado es Forza Horizon 5, no GTA 6. Además, el clip se centra en el streamer contando una anécdota personal sin acción relevante en el juego.
+[pipbot] IA: auronplay usable=False nota=0 · El vídeo muestra gameplay de Minecraft y no de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6; el clip muestra al streamer en una escena de Just Chatting riéndose de un error al hablar.
