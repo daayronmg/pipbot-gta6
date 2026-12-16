@@ -1,35 +1,23 @@
-[pipbot] 32 clips válidos (modo sin claves)
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6; el vídeo muestra al streamer knekro jugando a un juego de estética anime con mecánicas de gacha (posiblemente Granblue Fantasy: Relink).
-[pipbot] Gemini gemini-3-flash-preview: 503 {
+[pipbot] 30 clips válidos (modo sin claves)
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. El contenido muestra un juego de estilo anime con mecánicas de gacha y knekro reaccionando a las invocaciones.
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft y no de GTA 6, incumpliendo el requisito principal de contenido del canal.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: auronplay usable=False nota=0 · El clip es solo el streamer reaccionando a un comentario de chat y no muestra jugabilidad de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es contenido de Just Chatting donde el streamer habla sobre su canal de YouTube.
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: auronplay usable=False nota=2 · El clip es solo el streamer reaccionando a un comentario de chat y no muestra gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6; se trata de un segmento de Just Chatting donde el streamer muestra su panel de YouTube Studio y habla de vídeos antiguos.
+[pipbot] IA: knekro usable=False nota=0 · El juego mostrado no es GTA 6, se trata de Stellar Blade, un juego de acción y fantasía.
 [pipbot] IA: perxitaa usable=False nota=0 · No es GTA 6, es Minecraft.
-[pipbot] IA: knekro usable=False nota=0 · El vídeo no es de GTA 6, se trata de un juego de acción y fantasía con estetica diferente a la de Leonida.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
+[pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es solo el streamer navegando por Instagram, no aparece ninguna imagen de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es del juego Minecraft y no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: elxokas usable=False nota=0 · El clip es contenido de Just Chatting donde el streamer opina sobre redes sociales y no muestra gameplay de GTA 6.
-[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
-[pipbot] IA: vegetta777 usable=False nota=0 · El juego mostrado es Forza Horizon 5, no GTA 6. Además, el clip se centra en el streamer contando una anécdota personal sin acción relevante en el juego.
-[pipbot] IA: auronplay usable=False nota=0 · El vídeo muestra gameplay de Minecraft y no de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6; el clip muestra al streamer en una escena de Just Chatting riéndose de un error al hablar.
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip es solo el streamer hablando y riéndose, no se muestra gameplay ni contenido relevante de GTA 6.
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft y no de GTA 6, por lo que no cumple con el requisito principal.
