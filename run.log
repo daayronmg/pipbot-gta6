@@ -3,7 +3,7 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece al juego GTA 6, se trata de un juego estilo anime/gacha (posiblemente un juego de rol móvil).
+[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece al juego GTA 6, sino a un juego de gacha/anime ajeno a la temática del canal.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -13,7 +13,7 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es puramente el streamer hablando sobre su canal de YouTube y sus preocupaciones legales, no contiene gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando sobre su canal de YouTube y no contiene ninguna partida de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -23,12 +23,12 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip corresponde a un juego de acción tipo 'soulslike' (Wuthering Waves) y no a GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip pertenece al juego 'Wuthering Waves' y no a GTA 6, por lo que no cumple con la temática requerida.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es puramente una opinión del streamer hablando a cámara sobre temas de actualidad de la comunidad, no contiene gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente un streamer hablando y opinando, no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -38,14 +38,14 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=3 · El clip se centra principalmente en el streamer hablando sobre anécdotas personales y opiniones en lugar de mostrar una mecánica, bug o evento interesante dentro del juego.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es principalmente el streamer hablando de sus sentimientos y anécdotas personales, no ocurre nada relevante dentro del juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Minecraft y no de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es solo el streamer hablando de un juego en una pantalla estática, no muestra gameplay ni contenido relevante de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip es solo el streamer hablando de Warhammer y no contiene gameplay de GTA 6.
