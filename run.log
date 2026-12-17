@@ -3,27 +3,27 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es únicamente el streamer hablando en la sección Just Chatting, no muestra gameplay de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es un streamer hablando en una categoría de 'Just Chatting' sin mostrar gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no es GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=1 · El clip es una conversación de Just Chatting y no contiene ningún gameplay de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es un momento de 'Just Chatting' entre streamers y no contiene ninguna jugabilidad, evento o detalle del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego de carreras (Star Wars Episode I: Racer) y no de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego de carreras de Star Wars (Star Wars Episode I: Racer), no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip pertenece al juego World of Warcraft y no a GTA 6, por lo que no cumple con el requisito temático.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -33,17 +33,17 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es un momento de 'Just Chatting' donde el streamer habla con su audiencia, no contiene gameplay ni contenido sobre GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es un momento de interacción social (saludos a una fan) y no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=3 · El clip es una cinemática de inicio de una carrera, no ocurre ninguna interacción jugable ni evento particular.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de una partida de World of Warcraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es de un streamer jugando World of Warcraft, no es GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip es una cinemática de inicio de carrera/evento, no muestra una mecánica jugable ni nada concreto que pueda ser analizado por el personaje.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
