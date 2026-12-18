@@ -3,34 +3,52 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es solo el streamer charlando en su set-up (Just Chatting) y no muestra ninguna acción ni contenido dentro del juego GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es un momento de 'Just Chatting' donde el streamer reacciona a una donación, no ocurre nada dentro del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es un monólogo del streamer hablando de su vida personal y salud mental, no contiene gameplay de GTA 6.
+[pipbot] IA: illojuan usable=False nota=3 · Es una pantalla de menú/cinemática y el streamer reacciona a un susto pregrabado, no es una mecánica del juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando de su vida personal (salud mental) en 'Just Chatting', no contiene gameplay de GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · El streamer encuentra una interacción de audio inmersiva en un entorno de terror que demuestra la calidad del diseño sonoro de GTA 6.
+[pipbot] Montado: pip_2428673139.mp4 | NO TE FÍES DE LOS TELÉFONOS
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es una reacción de la streamer hablando de temas personales sin mostrar gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=1 · El clip es solo el streamer hablando en la sección de Just Chatting, no muestra nada del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es un momento de 'Just Chatting' donde el streamer lee un mensaje del chat y saluda a una espectadora, no contiene gameplay ni contenido relacionado con GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es un Just Chatting donde el streamer habla de su vida personal y salud mental, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer reaccionando (gritando) mientras juega, pero no se aprecia ninguna mecánica, detalle, bug o evento concreto del juego GTA 6 que aporte valor informativo o curiosidad técnica; es principalmente una reacción de la streamer.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando de su vida personal y salud mental en formato Just Chatting, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip corresponde a un juego de estrategia/roguelike independiente y no tiene relación con GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es solo una streamer hablando de su vida personal y no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: auronplay usable=False nota=0 · El clip es solo el streamer hablando y reaccionando a un mensaje del chat, no ocurre nada dentro del juego GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=3 · El clip es principalmente una reacción de la streamer gritando ante una cinemática o evento de historia, no muestra una mecánica de juego, bug o detalle curioso del gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El contenido del clip es un juego independiente (Brotato) y no tiene relación alguna con GTA 6.
+[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
+[pipbot] Canales: []
