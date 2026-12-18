@@ -1,26 +1,28 @@
-[pipbot] 24 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, es contenido de Just Chatting con el streamer hablando a cámara.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción inusual y divertida con un vehículo militar que los jugadores pueden no conocer.
-[pipbot] Montado: pip_1732462881.mp4 | ROBA ESTE TANQUE EN GTA 6
-[pipbot] IA: elmariana usable=False nota=0 · El clip no contiene gameplay de GTA 6; es una escena de Just Chatting donde solo aparece el streamer hablando a cámara.
-[pipbot] IA: elmariana usable=False nota=0 · El clip es una sección de Just Chatting donde el streamer habla a cámara sobre sus finanzas personales, sin mostrar gameplay de GTA 6.
-[pipbot] IA: elmariana usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra contenido de GTA 6, solo al streamer hablando sobre su edad.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, es un juego de estilo pixel art/roguelike.
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Minecraft y no de GTA 6.
-[pipbot] IA: elxokas usable=False nota=0 · El clip no es de GTA 6, se trata de contenido de Just Chatting donde el streamer opina sobre temas de actualidad y redes sociales.
+[pipbot] 23 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es únicamente el streamer hablando de una anécdota personal sin mostrar ningún contenido del juego.
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@fd0c30d24ee3f3fc2191bb43f5a3f17a4dd48684/pip_1732462881.mp4
-[pipbot] Canales vetados (OB): [('tiktok', 'operacionbenemerita')]
-[pipbot] Canales: []
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando sobre su vida personal y salud, sin gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando sobre su experiencia contratando a un arquitecto o diseñador, no muestra gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · No es contenido de GTA 6, se trata de una escena de Just Chatting donde el streamer interactúa con su chat.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6; el streamer está opinando sobre métricas y creación de contenido.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip muestra un juego de Minecraft, no es GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip muestra al streamer navegando por un menú de premios de Steam y no contiene gameplay de GTA 6.
