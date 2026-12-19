@@ -1,51 +1,61 @@
-[pipbot] 25 clips válidos (modo sin claves)
+[pipbot] 24 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip muestra un juego de snowboard (probablemente 'Shredders' o similar) y no es GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El juego que aparece en el clip no es GTA 6, se trata de un juego de snowboard llamado 'Shredders' o similar, no encaja con la temática de GTA 6 requerida.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=1 · El clip es un streamer reaccionando a una foto en su móvil, no es gameplay de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es el streamer reaccionando a un vídeo musical/baile y no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es el streamer reaccionando a un video musical o meme, no hay gameplay de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es una reacción personal del streamer y no muestra una mecánica, bug o detalle relevante del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=2 · El contenido es una reacción del streamer a un momento personal fuera del juego, no una mecánica o evento relevante de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer reaccionando y cantando una canción mientras mira el chat, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer cantando y reaccionando a una canción, no muestra gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando a cámara en una sección de 'Just Chatting', no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando a cámara, no hay gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=2 · El clip es únicamente el streamer hablando en la sección de Just Chatting, no hay contenido de juego de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=1 · El clip es únicamente el streamer hablando en la sección de Just Chatting, no muestra gameplay de GTA 6.
+[pipbot] IA: auronplay usable=False nota=3 · El clip consiste principalmente en el streamer hablando sobre sus tareas domésticas y rutinas personales, no se muestra ninguna mecánica, detalle o evento inusual dentro del juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6. El streamer solo está hablando sobre su futuro profesional.
+[pipbot] IA: auronplay usable=True nota=8 · Muestra una mecánica de carreras de vehículos única en GTA 6 con un momento divertido y caótico.
+[pipbot] Montado: pip_2449519934.mp4 | CARRERAS CLANDESTINAS EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=2 · El clip se centra exclusivamente en la opinión del streamer sobre la vida cotidiana y no muestra ninguna mecánica, bug o evento jugable relevante de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es un momento de 'Just Chatting' donde el streamer saluda a un seguidor, no contiene gameplay de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El contenido es sobre Minecraft (DiosesMC) y no sobre GTA 6, por lo que no cumple con el requisito de ser un clip del juego.
+Traceback (most recent call last):
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
+    main()
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 636, in main
+    chans = buffer_channels()
+            ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 501, in buffer_channels
+    orgs = buffer("query { account { organizations { id name } } }")["account"]["organizations"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 495, in buffer
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.buffer.com/
