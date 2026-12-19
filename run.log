@@ -1,36 +1,40 @@
-[pipbot] 25 clips válidos (modo sin claves)
+[pipbot] 26 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es de un juego de snowboard (probablemente Riders Republic o similar) y no de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es de un juego de snowboard, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=1 · El clip muestra al streamer reaccionando a una foto en su móvil, no gameplay de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es un streamer reaccionando a una foto en su teléfono, no ocurre ninguna interacción o evento dentro del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=1 · El clip es una reacción personal del streamer y no muestra una mecánica, bug o detalle del juego GTA 6. Es contenido de tipo 'Just Chatting' centrado en la interacción entre los streamers.
+[pipbot] IA: illojuan usable=False nota=3 · El clip es una reacción personal del streamer y no muestra una mecánica, bug o detalle relevante del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=7 · Muestra una interacción realista entre NPCs en la calle, algo que los jugadores aprecian mucho.
-[pipbot] Montado: pip_1404718765.mp4 | NO TE QUEDES MIRANDO A ESTE NPC
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una referencia oculta y divertida a Big Smoke de GTA San Andreas dentro de GTA 6.
+[pipbot] Montado: pip_3821201022.mp4 | LA REFERENCIA OCULTA A BIG SMOKE
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es principalmente la streamer hablando y reaccionando a un chat, no hay gameplay relevante de GTA 6.
+[pipbot] IA: zeling usable=False nota=1 · El clip muestra a la streamer reaccionando a un acertijo en el chat y no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip muestra al streamer hablando de su carrera en Minecraft y no contiene gameplay de GTA 6.
-[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, se trata de un minijuego de carreras de otro título (Final Fantasy VII Rebirth).
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft y el streamer solo está hablando de su carrera en YouTube, no es contenido de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: auronplay usable=False nota=2 · El clip es principalmente el streamer hablando sobre su vida personal y anécdotas domésticas, sin mostrar ninguna mecánica, bug o evento relevante dentro del juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
