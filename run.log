@@ -1,61 +1,23 @@
-[pipbot] 24 clips válidos (modo sin claves)
+[pipbot] 25 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=False nota=0 · El juego que aparece en el clip no es GTA 6, sino un juego de deportes extremos (Riders Republic), por lo que no encaja con la temática del canal.
+[pipbot] IA: illojuan usable=False nota=0 · El clip no contiene gameplay de GTA 6; es una escena de Just Chatting donde el streamer baila y se va de cámara.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=1 · El clip muestra una partida de un juego de deportes extremos, probablemente Riders Republic, no GTA 6.
+[pipbot] IA: illojuan usable=False nota=3 · El clip es sobre una reacción personal del streamer a una situación externa y no muestra una mecánica, bug o detalle relevante del juego en sí.
+[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, el clip es de la categoría Just Chatting y solo sale el streamer cantando.
+[pipbot] IA: elmariana usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6, tratándose únicamente del streamer hablando con su audiencia.
+[pipbot] IA: elmariana usable=False nota=0 · El clip pertenece a la categoría Just Chatting; solo aparece el streamer hablando a cámara y no hay rastro de gameplay de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El vídeo no es de GTA 6, se trata de un juego de carreras y el contenido es puramente una conversación entre los streamers.
+[pipbot] IA: auronplay usable=False nota=0 · El juego mostrado no es GTA 6, se trata de una carrera de pods en Star Wars Outlaws.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es una reacción del streamer en 'Just Chatting' y no muestra gameplay de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=1 · El clip muestra una partida de un juego de snowboard, no es GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer cantando y reaccionando a música, no muestra gameplay real de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando a cámara en la categoría Just Chatting y no muestra gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es un momento de 'Just Chatting' donde el streamer habla de su vida personal y no muestra nada de gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=3 · El clip es principalmente el streamer hablando sobre anécdotas personales de su vida cotidiana y no sobre una mecánica, bug o detalle específico del juego.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=True nota=7 · Muestra una mecánica de carreras de vehículos acuáticos en GTA 6 con una interacción divertida entre jugadores.
-[pipbot] Montado: pip_2449519934.mp4 | CARRERAS ACUÁTICAS EN GTA 6
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-Traceback (most recent call last):
-  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
-    main()
-  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 636, in main
-    chans = buffer_channels()
-            ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 501, in buffer_channels
-    orgs = buffer("query { account { organizations { id name } } }")["account"]["organizations"]
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 495, in buffer
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.buffer.com/
+[pipbot] IA: knekro usable=False nota=0 · El clip muestra al streamer jugando World of Warcraft, no GTA 6.
