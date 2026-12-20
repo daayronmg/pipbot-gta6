@@ -1,12 +1,27 @@
 [pipbot] 25 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · El clip es contenido de Just Chatting y no muestra gameplay de GTA 6.
-[pipbot] IA: illojuan usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra gameplay de GTA 6, solo al streamer bailando.
-[pipbot] IA: illojuan usable=True nota=6 · Muestra un detalle técnico sobre los accesorios funcionales de los vehículos (cabrestante) que es novedad en la saga.
-[pipbot] Descartado por nota baja (6)
-[pipbot] IA: vegetta777 usable=False nota=0 · No es GTA 6, se trata del juego BloodStrike y la mayor parte del clip transcurre en menús.
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, se trata de World of Warcraft.
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. El clip muestra un juego de estética de superhéroes y robots (posiblemente Marvel Rivals) y no el mundo de Leonida/Vice City.
-[pipbot] IA: auronplay usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no contiene gameplay de GTA 6; el contenido se basa únicamente en la reacción del streamer a mensajes de texto.
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip no es de GTA 6, se trata del juego BloodStrike y consiste únicamente en la navegación por menús de habilidades.
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra gameplay de GTA 6; el streamer solo habla sobre su casa.
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, es un clip de Just Chatting donde el streamer hace un meme a cámara.
+[pipbot] IA: illojuan usable=False nota=0 · El clip no es de GTA 6; es un momento de Just Chatting del streamer illojuan haciendo un baile.
+[pipbot] IA: illojuan usable=False nota=0 · El clip no muestra ninguna acción especial, bug, detalle oculto o momento gracioso; simplemente se ve al personaje subiéndose a un vehículo común.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un juego llamado Blood Strike, no es GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, es World of Warcraft
+[pipbot] IA: auronplay usable=False nota=1 · El clip es de la categoría Just Chatting y no muestra nada de GTA 6, solo al streamer hablando frente a su cámara.
+[pipbot] IA: knekro usable=False nota=0 · El contenido no es de GTA 6, sino de un juego de superhéroes (Marvel Rivals).
+[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es un clip de Just Chatting donde el streamer lee donaciones.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip no es de GTA 6, se trata del juego BloodStrike y además consiste únicamente en la navegación por menús de habilidades.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: auronplay usable=False nota=0 · El clip es únicamente el streamer hablando en la sección de 'Just Chatting', no hay gameplay de GTA 6.
