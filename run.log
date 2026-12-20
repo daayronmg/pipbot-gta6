@@ -1,33 +1,45 @@
 [pipbot] 24 clips válidos (modo sin claves)
-[pipbot] IA: auronplay usable=False nota=0 · El juego que aparece en el vídeo es Fortnite, no GTA 6.
-[pipbot] IA: illojuan usable=True nota=8 · Muestra las físicas realistas de objetos sueltos en vehículos y reacciones de la IA.
-[pipbot] Montado: pip_3031926927.mp4 | LAS FÍSICAS DE CARGA SON LETALES
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6, es un videojuego de terror genérico.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip muestra a Auronplay jugando a Among Us y otros juegos, no es GTA 6.
-[pipbot] IA: zeling usable=False nota=0 · El vídeo es contenido de Just Chatting (IRL) y no contiene gameplay de GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una física cómica y realista de los objetos en GTA 6 que reaccionan al entorno de forma caótica.
+[pipbot] Montado: pip_3031926927.mp4 | LAS FÍSICAS DE GTA 6 FALLAN
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=2 · El clip muestra un juego de plataformas que no es GTA 6, sino otro título independiente.
+[pipbot] IA: auronplay usable=False nota=0 · El clip muestra al streamer jugando a Among Us y Minecraft, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es solo la streamer hablando en Just Chatting, no hay gameplay de GTA 6 ni evento del juego.
+[pipbot] IA: knekro usable=False nota=0 · El clip muestra un juego que no es GTA 6, parece un juego de plataformas o acción independiente.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego que no es GTA 6, se trata de Marvel Rivals.
+[pipbot] IA: zeling usable=False nota=0 · El clip es una streamer hablando a cámara, no hay gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=2 · El clip muestra un juego de plataformas genérico, no es GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip es solo la streamer hablando en Just Chatting, no muestra contenido de GTA 6 ni ninguna mecánica del juego.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=False nota=4 · El clip muestra contenido sexual explícito, lo cual viola las normas de seguridad y el filtro de calidad solicitado.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
