@@ -1,43 +1,31 @@
-[pipbot] 23 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · Es contenido de Just Chatting (el streamer bailando), no es gameplay de GTA 6.
+[pipbot] 25 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es un momento de 'Just Chatting' donde el streamer baila frente a la cámara, no hay gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip solo muestra al jugador acercándose a un vehículo y subiéndose, sin que ocurra ninguna interacción, detalle, bug o momento relevante que aporte valor al espectador.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es solo el streamer reaccionando y bailando frente a la cámara, no ocurre nada dentro del juego.
+[pipbot] IA: illojuan usable=False nota=0 · El clip no muestra ninguna acción relevante o curiosa; el jugador simplemente corre hacia una camioneta y se sube. No hay mecánicas nuevas, bugs o momentos de humor que lo hagan viral.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · No es GTA 6, es el juego BloodStrike y además se trata de un menú.
+[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, se trata del videojuego Marvel Rivals.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip muestra un juego llamado Blood Strike, no es GTA 6.
+[pipbot] IA: auronplay usable=False nota=1 · El clip es solo el streamer reaccionando a un comentario de chat y no muestra gameplay de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · No es GTA 6, se trata del juego BloodStrike y además el clip consiste únicamente en la navegación por un menú de habilidades.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es únicamente el streamer hablando y haciendo comentarios personales, no muestra gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es solo una reacción del streamer en 'Just Chatting', no hay contenido de juego de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6, se trata de una partida del videojuego Marvel Rivals.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es un streamer charlando (Just Chatting) y no muestra contenido de juego (gameplay) de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un juego llamado BloodStrike, no es GTA 6, y se trata únicamente de un menú de habilidades.
-[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, es contenido de Just Chatting donde el streamer habla sobre su casa.
+[pipbot] IA: knekro usable=False nota=0 · El clip muestra un juego de puzzles pixel-art (parecido a un juego de navegador o indie) que no tiene ninguna relación con GTA 6.
