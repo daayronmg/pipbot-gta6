@@ -1,25 +1,25 @@
-[pipbot] 28 clips válidos (modo sin claves)
+[pipbot] 29 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer en el menú principal de Minecraft, no es GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es la streamer Zeling en un entorno real (una tienda de decoración).
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es una streamer hablando a cámara en una tienda real.
+[pipbot] IA: zeling usable=False nota=0 · El clip es una pantalla de carga del juego Minecraft, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=True nota=8 · Muestra un detalle técnico de los espejos en GTA 6 que los jugadores pueden probar.
-[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS DE GTA 6 MIENTEN
+[pipbot] IA: zeling usable=True nota=8 · Muestra un detalle realista en los espejos de GTA 6 donde los personajes pueden verse reflejados y reaccionar ante ellos.
+[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un servidor de Minecraft y no tiene relación con GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -29,19 +29,19 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite y no de GTA 6, por lo que no cumple con el requisito de contenido.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es un streamer haciendo ejercicios de estiramiento en cámara y no contiene jugabilidad ni contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es solo el streamer hablando y haciendo estiramientos en su silla; no muestra ninguna mecánica, bug o contenido de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra un comportamiento curioso de la IA de Lucía que aparece de la nada en el bosque.
-[pipbot] Montado: pip_2448211311.mp4 | LUCÍA APARECE DE LA NADA
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@02d9e8a829108b09afb6196cde6fd6722d1405cc/pip_2448211311.mp4
+[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una interacción inusual de la IA de Lucía en el bosque, lo cual es un detalle curioso de comportamiento en el juego.
+[pipbot] Montado: pip_2448211311.mp4 | LUCÍA TE PERSIGUE EN EL BOSQUE
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@d8c88bf9364a5f3233177f0a2a7f0eb0fe42988f/pip_2448211311.mp4
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
