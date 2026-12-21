@@ -3,38 +3,19 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer en el menú principal de Minecraft, no es GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer en el menú del Minecraft Launcher, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El vídeo es una streamer hablando a cámara, no es gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es una streamer hablando en una tienda real.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
-[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6, se trata de un clip de Just Chatting donde el streamer interactúa con un peluche.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un servidor de Minecraft (DIOSESMC), no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
+[pipbot] IA: zeling usable=True nota=8 · El clip muestra un detalle de realismo técnico en los espejos de GTA 6 que es muy curioso para los jugadores.
+[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS EN GTA 6
+[pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -42,21 +23,40 @@
   }
 }
 
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft y no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite y no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego estilo arcade/indie y no tiene ninguna relación con GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es el streamer hablando en Just Chatting y no muestra gameplay de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es solo el streamer hablando y haciendo estiramientos, no es gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=True nota=7 · Muestra un comportamiento curioso de la IA de Lucía cuando el jugador la encuentra en el mapa en modo libre.
+[pipbot] Montado: pip_2448211311.mp4 | LUCÍA APARECE EN MITAD DEL BOSQUE
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@918f5d4471d44b6f4439b241a930ea27fc8fbc26/pip_2448211311.mp4
+Traceback (most recent call last):
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
+    main()
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 636, in main
+    chans = buffer_channels()
+            ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 501, in buffer_channels
+    orgs = buffer("query { account { organizations { id name } } }")["account"]["organizations"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 495, in buffer
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.buffer.com/
