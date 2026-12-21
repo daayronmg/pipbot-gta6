@@ -3,45 +3,54 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es la streamer Zeling en un entorno real (una tienda de decoración).
+[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es una streamer en una tienda real.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es una pantalla de carga del juego Minecraft, no es GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' (reacción de la streamer) y no muestra ninguna mecánica, detalle o evento del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=True nota=8 · Muestra un detalle realista en los espejos de GTA 6 donde los personajes pueden verse reflejados y reaccionar ante ellos.
-[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS EN GTA 6
+[pipbot] IA: zeling usable=False nota=0 · El clip es una persona real hablando en una tienda, no es contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un servidor de Minecraft (DiosesMC), no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite, no de GTA 6. Según las instrucciones, solo se deben publicar clips de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es un streamer haciendo ejercicios de estiramiento en cámara y no contiene jugabilidad ni contenido de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es solo el streamer hablando en su habitación, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de un juego que no es GTA 6 (es Fortnite) y el contenido es una conversación personal entre streamers.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una interacción inusual de la IA de Lucía en el bosque, lo cual es un detalle curioso de comportamiento en el juego.
-[pipbot] Montado: pip_2448211311.mp4 | LUCÍA TE PERSIGUE EN EL BOSQUE
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@d8c88bf9364a5f3233177f0a2a7f0eb0fe42988f/pip_2448211311.mp4
+[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una interacción curiosa e inusual de la IA de Lucía, que aparece en medio del bosque de forma inesperada.
+[pipbot] Montado: pip_2448211311.mp4 | LUCÍA APARECE EN MITAD DEL BOSQUE
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip corresponde a un juego indie de puzzles/habilidad y no al videojuego GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=False nota=7 · El clip es una cinemática de la historia principal, lo cual viola la política de no incluir spoilers o momentos de la historia.
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@b3a4167d1b092452013294fcad8f9f1951bde048/pip_2448211311.mp4
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
