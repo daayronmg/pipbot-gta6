@@ -1,34 +1,25 @@
-[pipbot] 27 clips válidos (modo sin claves)
+[pipbot] 28 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer en el menú del Minecraft Launcher, no es GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer en el menú principal de Minecraft, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es una streamer hablando en una tienda real.
+[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es una streamer hablando a cámara en una tienda real.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=True nota=8 · El clip muestra un detalle de realismo técnico en los espejos de GTA 6 que es muy curioso para los jugadores.
-[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS EN GTA 6
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft y no de GTA 6.
+[pipbot] IA: zeling usable=True nota=8 · Muestra un detalle técnico de los espejos en GTA 6 que los jugadores pueden probar.
+[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS DE GTA 6 MIENTEN
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite y no de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un servidor de Minecraft y no tiene relación con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -38,14 +29,19 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es solo el streamer hablando y haciendo estiramientos, no es gameplay de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite y no de GTA 6, por lo que no cumple con el requisito de contenido.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=7 · Muestra un comportamiento curioso de la IA de Lucía cuando el jugador la encuentra en el mapa en modo libre.
-[pipbot] Montado: pip_2448211311.mp4 | LUCÍA APARECE EN MITAD DEL BOSQUE
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@918f5d4471d44b6f4439b241a930ea27fc8fbc26/pip_2448211311.mp4
+[pipbot] IA: auronplay usable=False nota=0 · El clip es solo el streamer hablando y haciendo estiramientos en su silla; no muestra ninguna mecánica, bug o contenido de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=True nota=8 · Muestra un comportamiento curioso de la IA de Lucía que aparece de la nada en el bosque.
+[pipbot] Montado: pip_2448211311.mp4 | LUCÍA APARECE DE LA NADA
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@02d9e8a829108b09afb6196cde6fd6722d1405cc/pip_2448211311.mp4
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
