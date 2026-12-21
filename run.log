@@ -1,15 +1,15 @@
 [pipbot] 24 clips válidos (modo sin claves)
-[pipbot] IA: auronplay usable=False nota=0 · El vídeo es de Fortnite, no de GTA 6.
-[pipbot] IA: auronplay usable=False nota=0 · El vídeo no es de GTA 6, es una pantalla de espera animada ('Empezamos') de un directo de Auronplay.
-[pipbot] IA: vegetta777 usable=True nota=7 · Muestra una interacción orgánica y graciosa de la IA de Lucía y el nivel de detalle de los prismáticos.
-[pipbot] Montado: pip_2209609492.mp4 | LUCÍA TE VIGILA MUY DE CERCA
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. El juego mostrado tiene una ambientación de fantasía oscura/terror que no coincide con la estética de Vice City o Leonida.
-[pipbot] IA: zeling usable=False nota=0 · El vídeo es contenido IRL (Just Chatting) de la streamer en su casa y no contiene gameplay de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. Se trata de un juego de plataformas y parkour con una estética y menús que no corresponden al título de Rockstar.
-[pipbot] IA: auronplay usable=False nota=0 · El clip no es de GTA 6, es de Fortnite, y se trata simplemente del streamer cantando en el menú principal.
-[pipbot] IA: zeling usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra nada de gameplay de GTA 6.
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6; el contenido es exclusivamente del streamer en la categoría Just Chatting.
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es la streamer en la vida real (Just Chatting) montando un árbol de Navidad.
+[pipbot] IA: auronplay usable=False nota=0 · El juego mostrado es Fortnite, no GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6; se trata de una pantalla de espera de inicio de stream con animaciones genéricas y el título menciona Fortnite.
+[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una interacción curiosa entre los protagonistas y el sistema de análisis de fauna del juego.
+[pipbot] Montado: pip_2209609492.mp4 | PUEDES ANALIZAR A LUCÍA COMO ANIMAL
+[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6; se trata de otro videojuego con una temática de fantasía oscura o cooperativa que no coincide con la ambientación de Leonida.
+[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es la streamer en la vida real hablando sobre su árbol de Navidad.
+[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6; se trata del juego Chained Together.
+[pipbot] IA: auronplay usable=False nota=0 · El clip no es de GTA 6, se trata de Fortnite. Además, es una escena en los menús del juego donde el streamer solo está cantando.
+[pipbot] IA: zeling usable=False nota=0 · El clip pertenece a la categoría 'Just Chatting', no contiene gameplay de GTA 6 y se centra exclusivamente en la cámara de la streamer hablando sobre planes de viaje personales.
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, es contenido de Just Chatting con el streamer bailando frente a la cámara.
+[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es contenido de Just Chatting de la streamer montando un árbol de Navidad en la vida real.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
