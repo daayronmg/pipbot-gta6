@@ -1,26 +1,22 @@
 [pipbot] 30 clips válidos (modo sin claves)
+[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es un clip de la streamer en la vida real (IRL) buscando un euro en una tienda.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de la streamer Zeling hablando a cámara en una tienda real, no es contenido de GTA 6.
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, se trata de un clip de la streamer en la vida real (IRL) visitando una tienda.
-[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de Just Chatting (la streamer en su coche) y no contiene gameplay de GTA 6.
+[pipbot] IA: zeling usable=True nota=8 · El clip muestra una interacción única y detallada con el sistema de espejos en GTA 6, algo que los jugadores están descubriendo y compartiendo.
+[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS EN GTA 6 MIENTEN
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · El juego no es GTA 6; se trata de un juego de encontrar anomalías en un pasillo (estilo The Exit 8), por lo que no encaja con la temática del canal.
-[pipbot] IA: perxitaa usable=True nota=8 · Momento de físicas caóticas y divertidas durante una persecución policial con el streamer Perxitaa.
-[pipbot] Montado: pip_3626297906.mp4 | LAS FÍSICAS DEL AGUA ESTÁN LOCAS
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=8 · Muestra la complejidad de la IA y el realismo en la interacción con los NPCs en GTA 6.
-[pipbot] Montado: pip_3843367688.mp4 | NO TE METAS CON ESTE RODNEY
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@11b4d5a3718a29b12987a5d3d1d36ea77f92cf2b/pip_3843367688.mp4
+[pipbot] IA: knekro usable=True nota=7 · Muestra un detalle inusual de texturas o assets en un pasillo de hotel que el streamer investiga, ideal para curiosidad.
+[pipbot] Montado: pip_4252760348.mp4 | EL HOTEL MALDITO DE GTA 6
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
