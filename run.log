@@ -1,22 +1,30 @@
 [pipbot] 30 clips válidos (modo sin claves)
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es un clip de la streamer en la vida real (IRL) buscando un euro en una tienda.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=True nota=8 · El clip muestra una interacción única y detallada con el sistema de espejos en GTA 6, algo que los jugadores están descubriendo y compartiendo.
-[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS EN GTA 6 MIENTEN
+[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: zeling usable=False nota=0 · No es GTA 6; se trata de un clip de la streamer en la vida real (IRL) dentro de una tienda.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+[pipbot] IA: zeling usable=True nota=8 · Muestra un detalle realista en los espejos de GTA 6 que reaccionan de manera inusual ante la presencia de la protagonista.
+[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS DE GTA 6 MIENTEN
+[pipbot] IA: vegetta777 usable=False nota=0 · El vídeo no es de GTA 6, se trata de una partida de Minecraft (Skyblock).
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=7 · Muestra un detalle inusual de texturas o assets en un pasillo de hotel que el streamer investiga, ideal para curiosidad.
-[pipbot] Montado: pip_4252760348.mp4 | EL HOTEL MALDITO DE GTA 6
+[pipbot] IA: knekro usable=True nota=8 · Muestra un detalle sobre la IA de los NPCs en los pasillos de un hotel en GTA 6.
+[pipbot] Montado: pip_4252760348.mp4 | NO MIRES A ESTE NPC
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
