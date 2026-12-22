@@ -3,14 +3,14 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una mecánica realista de la IA de GTA 6 donde los NPCs reaccionan de forma agresiva y verbal al tráfico imprudente del jugador.
-[pipbot] Montado: pip_1793182821.mp4 | LA IA DE GTA 6 TE INSULTA
+[pipbot] IA: vegetta777 usable=True nota=8 · El clip muestra una física de juego realista y divertida que los jugadores pueden experimentar en GTA 6.
+[pipbot] Montado: pip_1793182821.mp4 | LA FÍSICA MÁS REALISTA DE GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=7 · Muestra una física de conducción poco común y una reacción genuina del streamer ante un evento imprevisto.
-[pipbot] Montado: pip_362386406.mp4 | NUNCA HAGAS ESTO EN MOTO
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una física de choque muy realista y sorprendente en una moto, lo cual es un detalle técnico interesante de GTA 6.
+[pipbot] Montado: pip_362386406.mp4 | LA FÍSICA MÁS REAL DE GTA 6
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
