@@ -1,37 +1,26 @@
-[pipbot] 29 clips válidos (modo sin claves)
+[pipbot] 30 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es una streamer en la vida real hablando con su cámara, no contiene gameplay ni contenido de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es una streamer hablando frente a una estantería en un entorno real.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=True nota=7 · El clip muestra una interacción inusual con los espejos en GTA 6, un detalle técnico curioso que los jugadores están empezando a descubrir.
-[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS DE GTA 6 MIENTEN
+[pipbot] IA: zeling usable=True nota=8 · El clip muestra una interacción detallada con los espejos en GTA 6, reflejando el entorno con fidelidad, lo cual es un detalle técnico interesante para los jugadores.
+[pipbot] Montado: pip_1199405895.mp4 | GTA 6 TIENE ESTOS ESPEJOS REALISTAS
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
-[pipbot] IA: auronplay usable=False nota=0 · El juego mostrado es Fortnite, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es el streamer haciendo estiramientos en su habitación, no hay contenido del juego GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=True nota=8 · El clip muestra una física de impacto muy cómica y realista en el agua de GTA 6 que resulta muy entretenida.
-[pipbot] Montado: pip_3626297906.mp4 | LA FÍSICA DEL AGUA EN GTA 6
+[pipbot] IA: perxitaa usable=True nota=8 · El clip muestra una física de colisión hilarante y muy específica de GTA 6 donde el bote se vuelca de forma realista y cómica.
+[pipbot] Montado: pip_3626297906.mp4 | LA FÍSICA DEL AGUA EN VICE CITY
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
