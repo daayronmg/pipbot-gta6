@@ -3,24 +3,44 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es la streamer reaccionando a un video de otra persona en una tienda física.
+[pipbot] IA: zeling usable=False nota=0 · El clip es de una streamer en la vida real (IRL) y no contiene imágenes de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=True nota=7 · Muestra un detalle realista sobre cómo funcionan los espejos en GTA 6 con el reflejo del personaje y su entorno.
+[pipbot] IA: zeling usable=True nota=8 · El clip muestra una interacción única y detallada con los espejos en GTA 6, un detalle técnico que impresiona a los jugadores.
 [pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft y el usuario solicitó contenido relacionado con GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un servidor de Minecraft (DIOSESMC) y no de GTA 6, por lo que no cumple con el requisito de ser contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=True nota=8 · Muestra una mecánica física inesperada de los barcos en GTA 6 donde el motor se daña y el jugador sale disparado.
-[pipbot] Montado: pip_3626297906.mp4 | NO PILOTES ASÍ EN GTA 6
+[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=True nota=7 · Muestra un detalle ambiental sutil pero inquietante en los pasillos de un hotel en GTA 6 que la mayoría de jugadores pasa por alto.
+[pipbot] Montado: pip_4252760348.mp4 | NO MIRES ESTE PASILLO
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
