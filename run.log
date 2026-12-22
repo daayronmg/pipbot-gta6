@@ -1,61 +1,21 @@
-[pipbot] 31 clips válidos (modo sin claves)
+[pipbot] 32 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El vídeo es un clip de la streamer hablando de su pelo y no muestra ningún contenido de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip no muestra gameplay de GTA 6, es simplemente una streamer hablando a cámara en su coche.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+[pipbot] IA: zeling usable=True nota=8 · El clip muestra una mecánica de memoria de la IA de los NPCs en GTA 6 que es muy curiosa.
+[pipbot] Montado: pip_1489035212.mp4 | LA POLICÍA RECUERDA TU CARA
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=True nota=8 · El clip muestra una mecánica de memoria de la IA de los NPCs en GTA 6, donde un peatón reconoce a la protagonista tras haber interactuado con él previamente.
-[pipbot] Montado: pip_1489035212.mp4 | LA IA RECUERDA TU CARA
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=7 · Muestra un detalle ambiental sutil pero inquietante en los pasillos de un hotel en GTA 6 que los jugadores suelen ignorar.
-[pipbot] Montado: pip_4252760348.mp4 | EL HOTEL MÁS TERRORÍFICO DE LEONIDA
+[pipbot] IA: perxitaa usable=True nota=8 · Muestra una mecánica de físicas y comportamiento de los vehículos náuticos muy divertida y poco común en GTA 6.
+[pipbot] Montado: pip_3626297906.mp4 | LA LEY DE GRAVEDAD EN LEONIDA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
