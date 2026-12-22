@@ -1,9 +1,5 @@
 [pipbot] 30 clips válidos (modo sin claves)
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es un clip de la streamer en la vida real (Just Chatting/IRL).
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es contenido IRL (Just Chatting) de la streamer en una tienda real.
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es un clip de Just Chatting donde solo sale la streamer hablando en su coche.
-[pipbot] IA: vegetta777 usable=False nota=0 · El vídeo no es de GTA 6, se trata de Minecraft (Skyblock).
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. El juego mostrado es 'The Exit 8' o un clon similar de búsqueda de anomalías en un pasillo, no el juego de Rockstar.
+[pipbot] IA: zeling usable=False nota=0 · El clip no es de GTA 6; se trata de un vídeo de la streamer en la vida real (IRL/Just Chatting).
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -12,11 +8,12 @@
   }
 }
 
-[pipbot] IA: perxitaa usable=True nota=8 · El clip muestra una física de juego inusual y graciosa donde una lancha de policía se hunde de una forma inesperada tras un impacto.
-[pipbot] Montado: pip_3626297906.mp4 | LA POLICÍA DE VICE CITY FALLA
-[pipbot] IA: rubius usable=True nota=8 · Interacción graciosa con NPCs en un set de rodaje que muestra el nivel de detalle de las misiones secundarias.
-[pipbot] Montado: pip_3843367688.mp4 | PUEDES PELEAR EN ESTE RODAJE
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@a14b1b240506e1336579bd85b2de2aea1dda0074/pip_3843367688.mp4
+[pipbot] IA: zeling usable=True nota=8 · El clip muestra una interacción única y detallada con los espejos en GTA 6, un detalle técnico impresionante que los jugadores están descubriendo.
+[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS DE GTA 6 MINTEN
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip no es de GTA 6, se trata de Minecraft (Skyblock en el servidor DiosesMC).
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. Se trata de un juego de buscar anomalías en un pasillo (estilo The Exit 8).
+[pipbot] IA: perxitaa usable=True nota=9 · Interacción física sorprendente entre la fauna marina y una persecución policial.
+[pipbot] Montado: pip_3626297906.mp4 | ESTE TIBURÓN ODIA A LA POLICÍA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
