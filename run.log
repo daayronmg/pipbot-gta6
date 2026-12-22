@@ -3,6 +3,22 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · No es contenido de GTA 6, es la streamer hablando en un entorno real.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=True nota=8 · El clip muestra una interacción detallada y realista con un espejo en el juego, resaltando la calidad técnica de GTA 6.
+[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS EN GTA 6
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft en un servidor de Skyblock, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
   "error": {
     "code": 503,
@@ -11,20 +27,20 @@
   }
 }
 
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6; se trata de un clip de la streamer en la vida real (IRL) dentro de una tienda.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=True nota=8 · Muestra un detalle realista en los espejos de GTA 6 que reaccionan de manera inusual ante la presencia de la protagonista.
-[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS DE GTA 6 MIENTEN
-[pipbot] IA: vegetta777 usable=False nota=0 · El vídeo no es de GTA 6, se trata de una partida de Minecraft (Skyblock).
+[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=8 · Muestra un detalle sobre la IA de los NPCs en los pasillos de un hotel en GTA 6.
-[pipbot] Montado: pip_4252760348.mp4 | NO MIRES A ESTE NPC
+[pipbot] IA: perxitaa usable=True nota=8 · El clip muestra una física de juego inusual y una reacción genuina de un streamer popular, lo cual es muy compartible.
+[pipbot] Montado: pip_3626297906.mp4 | LA FÍSICA DEL AGUA EN GTA 6
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
