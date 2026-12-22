@@ -3,24 +3,24 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es simplemente una persona en una tienda física.
+[pipbot] IA: zeling usable=False nota=0 · El clip es de la streamer Zeling hablando a cámara en su habitación y no contiene metraje del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=True nota=8 · El clip muestra una interacción curiosa y realista con los espejos en GTA 6, un detalle técnico que impresiona a los jugadores.
+[pipbot] IA: zeling usable=True nota=8 · El clip muestra una interacción curiosa y realista con los espejos en GTA 6, un detalle técnico que impresiona a la comunidad.
 [pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft y no de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=True nota=8 · Es un momento gracioso y auténtico de gameplay que muestra una interacción física inesperada con la policía en GTA 6.
-[pipbot] Montado: pip_3626297906.mp4 | LA POLICÍA NO TE SUELTA
+[pipbot] IA: perxitaa usable=True nota=8 · El clip muestra una física de colisión hilarante y poco común entre un vehículo acuático y un tiburón en GTA 6.
+[pipbot] Montado: pip_3626297906.mp4 | NO TE METAS CON LOS TIBURONES
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
