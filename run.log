@@ -1,16 +1,12 @@
 [pipbot] 29 clips válidos (modo sin claves)
+[pipbot] IA: vegetta777 usable=True nota=7 · Muestra las nuevas físicas de colisión y el sistema de daños del juego tras un salto acrobático.
+[pipbot] Montado: pip_1793182821.mp4 | LAS NUEVAS FÍSICAS DE COLISIÓN
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=True nota=8 · El clip muestra una física de vehículos realista y caótica, un detalle técnico de GTA 6 que atrae a la comunidad.
-[pipbot] Montado: pip_2938768883.mp4 | LAS FÍSICAS DE GTA 6 ALUCINAN
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una física de conducción realista y una interacción de IA muy detallada en GTA 6.
-[pipbot] Montado: pip_1793182821.mp4 | LA IA REACCIONA A TU CONDUCCIÓN
+[pipbot] IA: perxitaa usable=True nota=8 · Muestra una reacción de la IA de GTA VI muy realista y agresiva ante un comportamiento del jugador, lo cual es un detalle interesante de la simulación del mundo.
+[pipbot] Montado: pip_1591730305.mp4 | NO TE METAS CON ESTE NPC
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
