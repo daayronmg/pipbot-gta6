@@ -3,24 +3,24 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es una streamer haciendo un blog o video personal en una tienda real.
+[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es la streamer reaccionando a un video de otra persona en una tienda física.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=True nota=8 · Muestra un detalle realista y curioso de los espejos en GTA 6 donde los reflejos reaccionan al personaje.
-[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS DE GTA 6 MIENTEN
+[pipbot] IA: zeling usable=True nota=7 · Muestra un detalle realista sobre cómo funcionan los espejos en GTA 6 con el reflejo del personaje y su entorno.
+[pipbot] Montado: pip_1199405895.mp4 | LOS ESPEJOS EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un servidor de Minecraft (DIOSESMC) y no de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft y el usuario solicitó contenido relacionado con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=True nota=8 · El clip muestra una física de juego inesperada y graciosa donde el jugador termina siendo atropellado por su propio vehículo durante una huida.
-[pipbot] Montado: pip_3626297906.mp4 | NO TE BAJES DEL BARCO
+[pipbot] IA: perxitaa usable=True nota=8 · Muestra una mecánica física inesperada de los barcos en GTA 6 donde el motor se daña y el jugador sale disparado.
+[pipbot] Montado: pip_3626297906.mp4 | NO PILOTES ASÍ EN GTA 6
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
