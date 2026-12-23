@@ -3,35 +3,40 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción realista y poco común de la IA en un club de striptease de GTA 6.
-[pipbot] Montado: pip_4143883051.mp4 | LA IA DE GTA 6 REACCIONA
+[pipbot] IA: knekro usable=False nota=0 · El clip muestra al streamer jugando a un juego de rol o fantasía que no es GTA 6, por lo que no cumple con el requisito de contenido.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, es de un juego de fantasía medieval y el streamer se disculpa por una acción en ese juego.
-[pipbot] IA: zeling usable=False nota=0 · El clip no es de GTA 6, se trata de contenido IRL (Just Chatting) del streamer.
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en la sección de Just Chatting, no hay contenido de juego ni gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es un segmento de 'Just Chatting' donde el streamer habla de su vida personal y noticias, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es solo el streamer hablando y reaccionando a un chat, no hay ningún contenido de gameplay de GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción de IA poco común donde los NPCs cooperan para escapar del jugador.
+[pipbot] Montado: pip_1321285057.mp4 | NO DEJES QUE LOS NPC COOPEREN
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando a cámara, no hay gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en la sección de 'Just Chatting' y no muestra ninguna jugabilidad de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip no pertenece al juego GTA 6, es contenido de la categoría Just Chatting.
-[pipbot] IA: rubius usable=False nota=8 · Se trata de una cinemática de la historia (spoiler) y contiene desnudos parciales (topless), lo que infringe las normas de plataformas como TikTok.
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido 'Just Chatting' y no tiene ninguna relación con GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, es el streamer hablando en la categoría Just Chatting.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=True nota=8 · Muestra una interacción única y humorística con NPCs en una escena de rodaje, destacando la libertad de elección del jugador.
+[pipbot] Montado: pip_20109165.mp4 | NO PARTICIPES EN ESTE RODAJE
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
