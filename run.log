@@ -1,16 +1,8 @@
 [pipbot] 28 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=True nota=8 · Muestra un detalle de IA y diálogos dinámicos que reaccionan a la actitud del jugador en el club.
-[pipbot] Montado: pip_4143883051.mp4 | ESTA BAILARINA HUMILLA A JASON
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una mecánica de físicas real y divertida del juego que los jugadores pueden experimentar.
-[pipbot] Montado: pip_1793182821.mp4 | NO HAGAS ESTO EN GTA 6
+[pipbot] IA: illojuan usable=True nota=8 · Muestra un detalle de los diálogos dinámicos y la personalidad de los NPCs en los clubes, algo muy buscado tras el lanzamiento.
+[pipbot] Montado: pip_4143883051.mp4 | LOS NPC SE RÍEN DE TI
+[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una acrobacia fallida con el sistema de físicas de colisión en el aire, muy dinámico para redes sociales.
+[pipbot] Montado: pip_1793182821.mp4 | EL SALTO MÁS ARRIESGADO DE LEONIDA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
