@@ -1,9 +1,9 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=True nota=8 · Muestra las nuevas mecánicas de interacción y físicas en los clubes de alterne de GTA 6, un detalle muy esperado por la comunidad.
-[pipbot] Montado: pip_4143883051.mp4 | EL NUEVO CLUB ES DEMASIADO REALISTA
-[pipbot] IA: elmariana usable=False nota=0 · Es contenido de Just Chatting, no de GTA 6, y se centra únicamente en el streamer hablando y cantando.
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una acrobacia con las físicas de los vehículos y la interacción con el entorno (puente levadizo) en el nuevo mapa.
-[pipbot] Montado: pip_1793182821.mp4 | SALTÓ EL PUENTE LEVADIZO ABIERTO
+[pipbot] IA: illojuan usable=False nota=0 · El clip muestra una escena estándar de un club de alterne sin ningún evento aleatorio, bug o detalle técnico que lo haga destacar. Además, el contenido es principalmente la reacción del streamer a la mecánica del minijuego, lo cual no encaja con el perfil de curiosidades o detalles ocultos del Profe Pip.
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una esquivada con físicas de contacto muy precisas en moto.
+[pipbot] Montado: pip_362386406.mp4 | ESTA ESQUIVADA ES IMPOSIBLE
+[pipbot] IA: vegetta777 usable=True nota=8 · Es un clip de gameplay real de GTA 6 donde el streamer realiza una acrobacia aérea con un coche, mostrando físicas y diálogos de los personajes.
+[pipbot] Montado: pip_1793182821.mp4 | EL SALTO MÁS LOCO DE VEGETTA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
