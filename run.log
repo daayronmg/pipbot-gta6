@@ -1,18 +1,9 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · El clip muestra una escena de un club de striptease con desnudez parcial y contenido altamente sugerente, lo cual incumple la política de evitar escenas de sexo explícito o contenido que pueda ser penalizado en plataformas.
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una animación de inclinación en moto muy realista y una salvada in extremis.
-[pipbot] Montado: pip_362386406.mp4 | ESTA ANIMACIÓN CASI LE MATA
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en la categoría Just Chatting, no muestra contenido del juego GTA 6.
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra un salto acrobático usando el puente levadizo, una mecánica clásica de Vice City ahora con las nuevas físicas de GTA 6.
-[pipbot] Montado: pip_1793182821.mp4 | ¿EL PUENTE LEVADIZO ES RAMPA?
+[pipbot] IA: illojuan usable=True nota=8 · Muestra las nuevas mecánicas de interacción y físicas en los clubes de alterne de GTA 6, un detalle muy esperado por la comunidad.
+[pipbot] Montado: pip_4143883051.mp4 | EL NUEVO CLUB ES DEMASIADO REALISTA
+[pipbot] IA: elmariana usable=False nota=0 · Es contenido de Just Chatting, no de GTA 6, y se centra únicamente en el streamer hablando y cantando.
+[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una acrobacia con las físicas de los vehículos y la interacción con el entorno (puente levadizo) en el nuevo mapa.
+[pipbot] Montado: pip_1793182821.mp4 | SALTÓ EL PUENTE LEVADIZO ABIERTO
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
