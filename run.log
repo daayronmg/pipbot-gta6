@@ -3,14 +3,14 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=8 · El clip muestra una física realista y graciosa de las colisiones en GTA 6, algo que los fans buscan constantemente.
-[pipbot] Montado: pip_1793182821.mp4 | NO INTENTES ESTO EN GTA 6
+[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una física de conducción y un evento de mundo abierto (puente levadizo) muy característico de la nueva entrega.
+[pipbot] Montado: pip_1793182821.mp4 | NO SALTES ESTE PUENTE LEVADIZO
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una física de choque muy realista y un detalle de interacción con el móvil en movimiento que demuestra el nivel de detalle de GTA 6.
-[pipbot] Montado: pip_362386406.mp4 | NO MIRES EL MÓVIL CONDUCIENDO
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción específica y humorística con la IA de los NPCs en los clubes de striptease, un detalle de inmersión que los jugadores buscan.
+[pipbot] Montado: pip_4143883051.mp4 | NO TE LLEVES ESTO A CASA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
