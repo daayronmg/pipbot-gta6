@@ -1,25 +1,37 @@
-[pipbot] 29 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=True nota=8 · Muestra la nueva mecánica de interacción y la reactividad de la IA en los clubes de striptease.
-[pipbot] Montado: pip_4143883051.mp4 | NO TOQUES SIN PERMISO AQUÍ
-[pipbot] IA: elmariana usable=False nota=0 · El clip es de la categoría Just Chatting; el streamer está hablando a cámara y no hay gameplay de GTA 6.
+[pipbot] 30 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en la sección de Just Chatting, no muestra gameplay de GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción oculta y detallada en un club de striptease que demuestra la profundidad de la IA de GTA 6.
+[pipbot] Montado: pip_4143883051.mp4 | LA IA DE GTA 6 RESPONDE
+[pipbot] IA: elmariana usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip muestra a Knekro jugando a un videojuego de estrategia (towers defense) que no es GTA 6.
-[pipbot] IA: zeling usable=False nota=0 · El vídeo es contenido de Just Chatting/IRL y no muestra gameplay de GTA 6, incumpliendo el filtro principal del canal.
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido 'Just Chatting' y no muestra ningún tipo de gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es contenido de Just Chatting y no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip muestra un juego que no es GTA 6 (parece un juego de fantasía medieval), por lo que no cumple con el contexto solicitado.
-[pipbot] IA: elmariana usable=False nota=0 · El clip es íntegramente de la categoría Just Chatting y no contiene gameplay de GTA 6.
-[pipbot] IA: zeling usable=False nota=0 · El clip no es de GTA 6; se trata de un vídeo de Just Chatting (IRL) de la streamer en una cocina.
+[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece al juego GTA 6, se trata de un juego de estrategia tipo tower defense.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip muestra al streamer jugando a un juego de fantasía medieval que no es GTA 6, por lo que no cumple con la temática requerida.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando de sus sentimientos y año, no hay contenido de juego de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip es de las streamers charlando y cocinando en la vida real, no es contenido de GTA 6.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
