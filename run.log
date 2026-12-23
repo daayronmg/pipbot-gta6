@@ -3,14 +3,14 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una física de conducción y un evento de mundo abierto (puente levadizo) muy característico de la nueva entrega.
-[pipbot] Montado: pip_1793182821.mp4 | NO SALTES ESTE PUENTE LEVADIZO
+[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una física de conducción realista y una interacción de IA muy característica de GTA 6.
+[pipbot] Montado: pip_1793182821.mp4 | CUIDADO CON LOS PUENTES LEVADIZOS
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción específica y humorística con la IA de los NPCs en los clubes de striptease, un detalle de inmersión que los jugadores buscan.
-[pipbot] Montado: pip_4143883051.mp4 | NO TE LLEVES ESTO A CASA
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una interacción inmersiva y realista del sistema de NPCs en el club de striptease de GTA 6.
+[pipbot] Montado: pip_4143883051.mp4 | LA IA DE GTA 6 ES RARA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
