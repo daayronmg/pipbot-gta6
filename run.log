@@ -3,14 +3,14 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una mecánica de físicas realista y divertida en GTA 6 donde el coche reacciona al puente levadizo.
-[pipbot] Montado: pip_1793182821.mp4 | NO SALTES EL PUENTE EN GTA 6
+[pipbot] IA: vegetta777 usable=True nota=8 · El clip muestra una física realista y graciosa de las colisiones en GTA 6, algo que los fans buscan constantemente.
+[pipbot] Montado: pip_1793182821.mp4 | NO INTENTES ESTO EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una física de colisión muy peculiar en una moto que resulta graciosa y llama la atención.
-[pipbot] Montado: pip_362386406.mp4 | LA FÍSICA MÁS RARA DE GTA 6
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una física de choque muy realista y un detalle de interacción con el móvil en movimiento que demuestra el nivel de detalle de GTA 6.
+[pipbot] Montado: pip_362386406.mp4 | NO MIRES EL MÓVIL CONDUCIENDO
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
