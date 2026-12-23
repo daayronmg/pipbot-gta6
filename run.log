@@ -1,8 +1,18 @@
 [pipbot] 28 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=True nota=8 · Muestra un detalle de los diálogos dinámicos y la personalidad de los NPCs en los clubes, algo muy buscado tras el lanzamiento.
-[pipbot] Montado: pip_4143883051.mp4 | LOS NPC SE RÍEN DE TI
-[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una acrobacia fallida con el sistema de físicas de colisión en el aire, muy dinámico para redes sociales.
-[pipbot] Montado: pip_1793182821.mp4 | EL SALTO MÁS ARRIESGADO DE LEONIDA
+[pipbot] IA: illojuan usable=False nota=0 · Contiene nudidad explícita (topless) y contenido de carácter sexual que infringe las políticas de comunidad de TikTok y YouTube Shorts.
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una animación de esquiva y físicas de la moto muy detalladas que resaltan el realismo del juego.
+[pipbot] Montado: pip_362386406.mp4 | NUEVAS FÍSICAS DE ESQUIVA EN MOTO
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: elmariana usable=False nota=2 · El clip es únicamente el streamer hablando en la sección de Just Chatting sin mostrar gameplay de GTA 6.
+[pipbot] IA: vegetta777 usable=True nota=8 · El streamer realiza una acrobacia arriesgada aprovechando una mecánica del mapa (puente levadizo) con un resultado espectacular.
+[pipbot] Montado: pip_1793182821.mp4 | EL SALTO MORTAL DE VEGETTA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
