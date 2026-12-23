@@ -3,14 +3,14 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción única y detallada con la IA en el club de striptease, algo que muchos jugadores aún no han experimentado.
-[pipbot] Montado: pip_4143883051.mp4 | LA IA REACCIONA A TU COMPORTAMIENTO
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción única y detallada en un club de striptease que demuestra la profundidad de la IA y el sistema de físicas en GTA 6.
+[pipbot] Montado: pip_4143883051.mp4 | INTERACCIÓN SECRETA EN EL CLUB
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=8 · Muestra una física de conducción realista y un momento de acción frenética en el tráfico de GTA 6.
-[pipbot] Montado: pip_1793182821.mp4 | CONDUCCIÓN REALISTA EN GTA 6
+[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una física de conducción poco común y una interacción con el entorno que demuestra el nivel de detalle de GTA 6.
+[pipbot] Montado: pip_1793182821.mp4 | NO HAGAS ESTO EN VICE CITY
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
