@@ -3,14 +3,34 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción realista y poco común de la IA en un club de striptease de GTA 6.
-[pipbot] Montado: pip_4143883051.mp4 | LA IA DE GTA 6 SABE DEMASIADO
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción única y detallada en un club de striptease que demuestra el nivel de realismo y libertad de los NPCs en GTA 6.
+[pipbot] Montado: pip_4143883051.mp4 | LA IA DE GTA 6 ES HUMANA
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=8 · El clip muestra una mecánica de físicas real y divertida del juego que es muy compartible.
-[pipbot] Montado: pip_1793182821.mp4 | NO HAGAS ESTO EN VICE CITY
+[pipbot] Análisis IA falló: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip muestra un juego de estrategia (tower defense) que no es GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en la sección Just Chatting, no hay imágenes ni gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: perxitaa usable=True nota=7 · Muestra una mecánica útil sobre cómo gestionar la búsqueda de la policía y el sistema de recompensas en GTA 6.
+[pipbot] Montado: pip_1564953592.mp4 | CÓMO ELIMINAR TU RECOMPENSA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
