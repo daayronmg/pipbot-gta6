@@ -1,45 +1,46 @@
 [pipbot] 31 clips válidos (modo sin claves)
+[pipbot] IA: illojuan usable=False nota=0 · El clip no pertenece a GTA 6; se trata de un juego cooperativo de plataformas (It Takes Two) con temática de ciencia ficción.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra un desafío de láseres en una misión de GTA 6 que pone a prueba los reflejos de forma muy cómica.
-[pipbot] Montado: pip_2608693299.mp4 | LA MISIÓN MÁS DIFÍCIL DE LEONIDA
+[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego de fantasía, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El juego mostrado en el clip es un juego de fantasía medieval y no GTA 6.
+[pipbot] IA: zeling usable=False nota=1 · El clip es una conversación de Just Chatting y no contiene ningún gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es una interacción de Just Chatting (charla) y no contiene gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es solo el streamer reaccionando y hablando, no ocurre nada dentro del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es solo el streamer hablando y gritando en Just Chatting, no hay gameplay de GTA 6.
+[pipbot] IA: illojuan usable=True nota=7 · Muestra una interacción física divertida y poco común en el juego que genera humor.
+[pipbot] Montado: pip_1667735798.mp4 | NO TE SALTES ESTE OBSTÁCULO
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' (charla entre streamers) y no contiene gameplay ni referencias a GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido 'Just Chatting' y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es una escena de 'Just Chatting' donde las streamers están hablando entre ellas y no aparece ninguna imagen, gameplay o referencia a GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' y no muestra ningún elemento del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en Just Chatting y no contiene gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en su set de grabación, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando de envolver regalos, no aparece ningún gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando de envolver regalos, no aparece gameplay de GTA 6.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
