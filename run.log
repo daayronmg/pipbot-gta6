@@ -3,33 +3,33 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando de envolver regalos, no aparece gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es un streamer hablando en la categoría de Just Chatting y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en Just Chatting sin mostrar gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en su set de grabación, no muestra ningún contenido de gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en la sección de 'Just Chatting' y no muestra gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en una categoría de 'Just Chatting' sin mostrar gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es el streamer hablando en su habitación, no es gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es una retransmisión de un streamer hablando de un sorteo y no contiene metraje de juego de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra un detalle técnico de realismo gráfico muy curioso que los jugadores suelen pasar por alto.
-[pipbot] Montado: pip_2307640668.mp4 | EL CRISTAL QUE SE EMPAÑA
+[pipbot] IA: illojuan usable=True nota=8 · Muestra un detalle de realismo técnico impresionante en GTA 6 donde el espejo se empaña por la humedad de la ducha.
+[pipbot] Montado: pip_2307640668.mp4 | EL ESPEJO SE EMPAÑA REALMENTE
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft y el usuario solicita clips de GTA 6, además de que el streamer solo está hablando y construyendo sin ocurrir nada relevante en el juego.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -39,7 +39,7 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es un sorteo en la categoría Just Chatting y no muestra contenido de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un sorteo de Twitch y no contiene imágenes de GTA 6 ni de ningún videojuego, por lo tanto no cumple con la temática requerida.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
