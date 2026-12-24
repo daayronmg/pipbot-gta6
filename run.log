@@ -1,11 +1,15 @@
 [pipbot] 31 clips válidos (modo sin claves)
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, el juego que aparece en el clip es It Takes Two.
-[pipbot] IA: zeling usable=False nota=0 · El clip es de la categoría Just Chatting y muestra a las streamers en la vida real, no contiene imágenes ni gameplay de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, se trata de un juego de temática medieval en primera persona.
-[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de Just Chatting y no muestra nada de GTA 6.
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6. El clip muestra un juego cooperativo de puzles y plataformas con estética futurista, no el mundo abierto de Leonida.
-[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene gameplay de GTA 6, se trata de una escena de Just Chatting con el streamer cantando.
-[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6, incumpliendo los criterios de selección.
-[pipbot] IA: zeling usable=False nota=0 · El clip pertenece a la categoría Just Chatting (IRL) y no contiene ningún tipo de gameplay o referencia a GTA 6.
-[pipbot] IA: elmariana usable=False nota=0 · El clip no contiene gameplay de GTA 6; se trata del streamer en la categoría Just Chatting utilizando el software FL Studio.
-[pipbot] IA: elmariana usable=False nota=0 · El clip no contiene gameplay de GTA 6; se trata del streamer en la categoría Just Chatting hablando sobre envolver regalos.
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6. El clip muestra un juego de plataformas cooperativo con estética futurista que no corresponde a Jason, Lucía ni a la ambientación de Leonida.
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. El clip muestra un juego de temática fantasía medieval con armas blancas y criaturas mágicas, no el entorno de Leonida/Vice City.
+[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es un clip de Just Chatting (IRL) de las streamers en una cocina.
+[pipbot] IA: illojuan usable=False nota=0 · El clip no es de GTA 6; se trata de un juego de plataformas cooperativo con estética futurista que no guarda relación con Leonida, Jason o Lucía.
+[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es un clip de Just Chatting/IRL.
+[pipbot] IA: elxokas usable=False nota=0 · El clip no contiene gameplay de GTA 6; es contenido de Just Chatting del streamer gritando a cámara.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip pertenece a la categoría de Just Chatting (IRL) y no muestra ninguna imagen ni jugabilidad de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elmariana usable=False nota=0 · El clip es un streamer hablando en 'Just Chatting' y no muestra ninguna partida de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es contenido de Just Chatting y no contiene gameplay de GTA 6.
