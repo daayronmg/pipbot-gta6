@@ -3,39 +3,35 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip muestra a streamers hablando y reaccionando, no contiene gameplay de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip muestra a streamers charlando en una mesa, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El contenido es un vídeo de edición musical de TheGrefg y no muestra gameplay de GTA 6.
+[pipbot] IA: thegrefg usable=False nota=0 · El contenido es un streamer reaccionando a un video editado de Minecraft, no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=1 · El clip muestra a streamers jugando a un juego de plataformas genérico (probablemente un minijuego de un servidor o un juego externo) y no a GTA 6, por lo que no cumple con la temática requerida.
+[pipbot] IA: illojuan usable=False nota=3 · El clip muestra una secuencia de juego genérica sin un detalle, bug o mecánica específica que aporte valor o curiosidad al usuario.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es un momento de 'Just Chatting' donde el streamer interactúa con un chatbot, no contiene gameplay, mecánicas ni escenas relevantes de GTA 6.
+[pipbot] IA: illojuan usable=False nota=2 · El clip es una reacción de los streamers hablando por teléfono, no ocurre nada dentro del juego GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El vídeo no corresponde a GTA 6, se trata de una partida del juego It Takes Two.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=2 · El clip muestra una partida de un juego de plataformas que no parece ser GTA 6, sino un juego de arcade o minijuego ajeno a la estética de Leonida.
+[pipbot] IA: elmariana usable=True nota=8 · El nivel de detalle en la IA de los NPCs de la cafetería en GTA 6 es sorprendente y genera curiosidad.
+[pipbot] Montado: pip_2884404630.mp4 | LA IA ES DEMASIADO REALISTA
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=8 · Muestra un detalle realista y curioso de la IA en GTA 6 que los jugadores no esperaban encontrar en una cafetería.
-[pipbot] Montado: pip_2884404630.mp4 | LA IA DE GTA 6 ES REAL
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=7 · Muestra una mecánica de juego realista y útil en GTA 6 sobre cómo pedir vehículos mediante una app móvil.
-[pipbot] Montado: pip_1730951217.mp4 | CÓMO PEDIR COCHES EN GTA 6
+[pipbot] IA: rubius usable=True nota=7 · Muestra una mecánica de juego realista e inmersiva de GTA 6 donde el jugador solicita un vehículo mediante una app móvil y este aparece en el mundo del juego.
+[pipbot] Montado: pip_1730951217.mp4 | ASÍ SE PIDEN COCHES EN GTA 6
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
