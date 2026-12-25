@@ -1,8 +1,6 @@
 [pipbot] 25 clips válidos (modo sin claves)
-[pipbot] IA: vegetta777 usable=False nota=0 · No es GTA 6, el contenido mostrado en el clip es Minecraft.
-[pipbot] IA: illojuan usable=False nota=0 · El clip no es de GTA 6, se trata de Starfield, y el contenido principal es la interacción de los streamers comiendo jamón.
-[pipbot] IA: illojuan usable=True nota=8 · Es un momento de reacción muy viral provocado por un susto (screamer) oculto en una terminal interactiva del juego.
-[pipbot] Montado: pip_3112114516.mp4 | EL SUSTO OCULTO DE LEONIDA
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6; se trata de una cinemática de otro juego (Starfield) y el contenido es una charla entre streamers sobre comida.
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -11,7 +9,7 @@
   }
 }
 
-[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer hablando sobre su equipo informático, no muestra gameplay de GTA 6 ni ningún evento dentro del juego.
+[pipbot] IA: illojuan usable=False nota=3 · Es una pantalla de menú interactivo, no es gameplay directo ni ocurre una acción dentro del mundo del juego.
 [pipbot] Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
@@ -20,27 +18,34 @@
   }
 }
 
+[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una mecánica de juego específica y divertida en un entorno de GTA 6 que genera curiosidad.
+[pipbot] Montado: pip_3884997323.mp4 | EL SUELO ES LAVA EN GTA 6
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es solo el streamer hablando de su setup y no muestra gameplay de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft (serie Diosesmon) y no de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft con mods de Pokémon, no es GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip es una reacción de la streamer a un objeto que se rompe en su habitación, no hay ningún contenido relacionado con GTA 6 en el vídeo.
+[pipbot] Gemini gemini-3-flash-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un sorteo en el chat del streamer, no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] Análisis IA falló: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft con el mod Pixelmon, no es GTA 6.
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es un clip de Just Chatting en la vida real.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer hablando y reaccionando a un chat, no contiene gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: zeling usable=False nota=0 · El clip es de una streamer en la categoría Just Chatting y no muestra contenido de GTA 6.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
