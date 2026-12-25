@@ -1,26 +1,26 @@
-[pipbot] 23 clips válidos (modo sin claves)
+[pipbot] 19 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=1 · El clip es el streamer hablando sobre su equipo (setup) y no contiene ninguna jugabilidad, detalle o contenido relacionado con GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · Es un detalle curioso y muy divertido de la IA de GTA 6 que sorprende a la comunidad.
+[pipbot] Montado: pip_1527114755.mp4 | PERROS CONDUCIENDO EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=7 · Muestra una interacción física realista y poco común entre NPCs y el jugador en el mundo abierto de GTA 6.
-[pipbot] Montado: pip_145446771.mp4 | LA IA REACCIONA A TUS ACCIONES
+[pipbot] IA: ibai usable=False nota=0 · El clip muestra a streamers hablando y reaccionando, sin contenido jugable o visual del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip solo muestra a streamers hablando y reaccionando, no hay jugabilidad ni nada relacionado con GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego de gestión/estrategia ajeno a GTA 6, no cumple con la temática solicitada.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=8 · El clip muestra una mecánica de juego de cocina realista y detallada dentro de GTA 6, algo que muchos jugadores desconocen.
-[pipbot] Montado: pip_2290471696.mp4 | TRABAJO SECRETO EN GTA 6
+[pipbot] IA: elmariana usable=True nota=7 · Muestra un nivel de detalle en la IA de los NPCs de GTA 6 que la mayoría de jugadores no han explorado.
+[pipbot] Montado: pip_2884404630.mp4 | LA COMIDA DE GTA 6
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
