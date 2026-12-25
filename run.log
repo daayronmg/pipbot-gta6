@@ -8,18 +8,13 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=4 · El clip muestra exclusivamente un menú de juego y una reacción del streamer, sin mostrar ninguna mecánica, detalle o evento del juego real.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer hablando sobre su equipo, no contiene ninguna secuencia de juego de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es solo el streamer hablando de su setup y no muestra ninguna partida de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción realista y poco común de la IA ante un objeto lanzado, demostrando la profundidad del mundo de GTA 6.
-[pipbot] Montado: pip_145446771.mp4 | LA IA NO TE RECONOCE
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción física realista y poco común con los NPC en GTA 6.
+[pipbot] Montado: pip_145446771.mp4 | NUNCA LANZARON OBJETOS A LA GENTE
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -29,23 +24,18 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft y no tiene relación con GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer interactuando con una página web de sorteos y no muestra contenido de juego (gameplay) de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer en Just Chatting sorteando premios, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=8 · El clip muestra una mecánica de cocina detallada y realista en GTA 6 que muchos jugadores desconocen.
-[pipbot] Montado: pip_2290471696.mp4 | TRABAJA EN UNA COCINA DE GTA 6
+[pipbot] IA: elmariana usable=True nota=8 · Muestra una mecánica de cocina detallada y realista dentro de GTA 6 que muchos jugadores desconocen.
+[pipbot] Montado: pip_2290471696.mp4 | COCINA COMO UN PROFESIONAL
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
