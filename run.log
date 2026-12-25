@@ -1,29 +1,42 @@
 [pipbot] 19 clips válidos (modo sin claves)
-[pipbot] IA: ibai usable=False nota=0 · No es gameplay de GTA 6; es una escena de 'Just Chatting' con los streamers hablando a cámara.
+[pipbot] IA: ibai usable=False nota=0 · El clip es una escena de 'Just Chatting' con los streamers hablando en un set; no hay gameplay de GTA 6 ni ocurre nada relevante dentro del juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de un directo de Minecraft (Ringcraft) y no contiene imágenes de GTA 6.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es de un evento de Minecraft (Ringcraft) y no tiene ninguna relación con GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip no pertenece a GTA 6, sino al juego Prison Simulator.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=8 · El nivel de detalle en la IA de la cafetería y la variedad de comida interactiva es un detalle técnico impresionante de GTA 6.
-[pipbot] Montado: pip_2884404630.mp4 | LA COMIDA MÁS REALISTA DE GTA
+[pipbot] IA: illojuan usable=False nota=3 · El clip muestra una secuencia de juego genérica sin un detalle, bug o mecánica específica; parece un momento de combate estándar sin contexto relevante.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El vídeo muestra a un streamer jugando a Fortnite y no a GTA 6, por lo que no cumple con la temática requerida.
-[pipbot] IA: rubius usable=False nota=4 · El clip consiste casi íntegramente en la navegación por un menú de teléfono (interfaz de BuckMe) y una entrega de vehículo estándar, lo cual se considera contenido de menú/pantalla de carga según los criterios de descarte.
-[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6, incumpliendo el requisito principal del filtro.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es un momento de Just Chatting donde el streamer interactúa con un chat de IA, no contiene gameplay, mecánicas ni contenido relacionado con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=8 · El clip muestra una física de impacto muy cómica y realista con el tráfico, algo que los fans de GTA disfrutan ver.
-[pipbot] Montado: pip_3800794524.mp4 | CUIDADO CON EL TRÁFICO DE LEONIDA
+[pipbot] IA: rubius usable=True nota=7 · Muestra una mecánica de juego realista y útil que permite pedir coches a domicilio en GTA VI.
+[pipbot] Montado: pip_1730951217.mp4 | CÓMO PEDIR COCHES EN GTA VI
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=False nota=0 · El clip es contenido de 'Just Chatting' y no muestra ningún gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de Fortnite, no de GTA 6.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
