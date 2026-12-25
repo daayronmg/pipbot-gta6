@@ -1,21 +1,29 @@
 [pipbot] 19 clips válidos (modo sin claves)
+[pipbot] IA: ibai usable=False nota=0 · No es gameplay de GTA 6; es una escena de 'Just Chatting' con los streamers hablando a cámara.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=9 · Es un detalle curioso y divertido de la IA de GTA 6 que sorprende al jugador.
-[pipbot] Montado: pip_1527114755.mp4 | PERRO CONDUCIENDO UNA MOTO ACUÁTICA
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es de un directo de Minecraft (Ringcraft) y no contiene imágenes de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip solo muestra a streamers hablando y reaccionando sin que ocurra nada relevante dentro del juego.
+[pipbot] IA: elmariana usable=True nota=8 · El nivel de detalle en la IA de la cafetería y la variedad de comida interactiva es un detalle técnico impresionante de GTA 6.
+[pipbot] Montado: pip_2884404630.mp4 | LA COMIDA MÁS REALISTA DE GTA
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=8 · Muestra un nivel de detalle en la IA de los NPCs de GTA 6 que la mayoría de los jugadores pasan por alto.
-[pipbot] Montado: pip_2884404630.mp4 | LA IA DE GTA 6 ES REAL
+[pipbot] IA: auronplay usable=False nota=0 · El vídeo muestra a un streamer jugando a Fortnite y no a GTA 6, por lo que no cumple con la temática requerida.
+[pipbot] IA: rubius usable=False nota=4 · El clip consiste casi íntegramente en la navegación por un menú de teléfono (interfaz de BuckMe) y una entrega de vehículo estándar, lo cual se considera contenido de menú/pantalla de carga según los criterios de descarte.
+[pipbot] IA: illojuan usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6, incumpliendo el requisito principal del filtro.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=True nota=8 · El clip muestra una física de impacto muy cómica y realista con el tráfico, algo que los fans de GTA disfrutan ver.
+[pipbot] Montado: pip_3800794524.mp4 | CUIDADO CON EL TRÁFICO DE LEONIDA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
