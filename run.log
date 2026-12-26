@@ -1,12 +1,12 @@
-[pipbot] 16 clips válidos (modo sin claves)
-[pipbot] IA: ibai usable=False nota=0 · El clip no contiene gameplay de GTA 6, es una escena de Just Chatting con streamers en un evento presencial.
-[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado es It Takes Two, no es GTA 6.
-[pipbot] IA: illojuan usable=False nota=1 · El clip no pertenece a GTA 6; se trata de un juego de plataformas o minijuegos con una estética y mecánicas totalmente ajenas a la saga de Rockstar.
-[pipbot] IA: thegrefg usable=False nota=0 · No es GTA 6, el clip muestra Call of Duty: WWII Zombies de 2017.
-[pipbot] IA: illojuan usable=True nota=9 · Un perro pilotando una moto de agua es un momento de IA o easter egg extremadamente viral y curioso.
-[pipbot] Montado: pip_3589433902.mp4 | UN PERRO CONDUCE UNA MOTO
-[pipbot] IA: rubius usable=True nota=8 · Físicas de colisión locas e inesperadas que resultan en un momento muy divertido.
-[pipbot] Montado: pip_3800794524.mp4 | CUIDADO AL RECOGER DINERO AQUÍ
+[pipbot] 17 clips válidos (modo sin claves)
+[pipbot] IA: ibai usable=False nota=0 · El clip es una escena de Just Chatting en un evento presencial; no muestra gameplay directo de GTA 6 ni ocurre nada relevante dentro del juego.
+[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado no es GTA 6; se trata de It Takes Two, un juego cooperativo de plataformas que no coincide con la temática ni los personajes de la saga de Rockstar.
+[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado no es GTA 6, sino It Takes Two, lo cual incumple el requisito principal del filtro.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip no es de GTA 6, se trata de una partida de Call of Duty: WWII Zombies de 2017.
+[pipbot] IA: illojuan usable=True nota=9 · Se ve una interacción única e hilarante de la IA donde un perro conduce una moto de agua y el jugador se sube de paquete.
+[pipbot] Montado: pip_3589433902.mp4 | UN PERRO CONDUCE MOTOS AGUÁTICAS
+[pipbot] IA: rubius usable=True nota=9 · Es un momento de gameplay muy divertido y caótico que muestra un bug de físicas o evento aleatorio sorprendente con un streamer top.
+[pipbot] Montado: pip_3800794524.mp4 | UN CAMIÓN HA CAÍDO DEL CIELO
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
