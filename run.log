@@ -1,31 +1,20 @@
-[pipbot] 18 clips válidos (modo sin claves)
+[pipbot] 16 clips válidos (modo sin claves)
+[pipbot] IA: ibai usable=False nota=0 · No es gameplay de GTA 6, se trata de una escena de 'Just Chatting' o un evento presencial con streamers hablando.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip muestra a 4 streamers en 'Just Chatting' reaccionando a un vídeo, no muestra gameplay de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip muestra a los streamers jugando a un minijuego de un juego que no es GTA 6, por lo que no cumple con el contexto solicitado.
+[pipbot] IA: illojuan usable=False nota=0 · El vídeo no es de GTA 6; se trata de un minijuego de esquivar láseres de un juego tipo party (posiblemente Mario Party) que no guarda relación con la estética o personajes de Leonida.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip no es de GTA 6, se trata de Call of Duty: WWII Zombies.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=4 · El clip muestra una secuencia de juego genérica, probablemente un minijuego, sin ninguna curiosidad, bug o detalle relevante que aporte valor al espectador.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=7 · Muestra una mecánica de juego de sigilo/plataformas dentro de una misión de GTA 6 que parece un desafío de habilidad.
-[pipbot] Montado: pip_4255193941.mp4 | NIVELES DE PLATAFORMEO EN GTA 6
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Call of Duty: World War II Zombies, no es GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=8 · El clip muestra una física cómica y realista de los vehículos en GTA 6 que es muy compartible.
-[pipbot] Montado: pip_3800794524.mp4 | LA FÍSICA MÁS TROLL DE GTA 6
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de interacción con animales muy detallada y poco conocida en el juego.
+[pipbot] Montado: pip_3589433902.mp4 | PUEDES ROBARLE LA MOTO A ESTO
+[pipbot] IA: rubius usable=True nota=8 · Es un momento de gameplay muy divertido con una física inesperada que acaba en la muerte del personaje del streamer.
+[pipbot] Montado: pip_3800794524.mp4 | CUIDADO CON EL CIELO EN LEONIDA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
