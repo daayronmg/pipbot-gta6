@@ -1,25 +1,20 @@
-[pipbot] 26 clips válidos (modo sin claves)
+[pipbot] 28 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' y no muestra gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es una conversación de Just Chatting sobre un streamer, no aparece contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es únicamente la streamer reaccionando al chat y opinando sobre otros streamers (Just Chatting), no contiene gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es solo una streamer charlando en la categoría Just Chatting, no muestra gameplay de GTA 6 ni ningún evento dentro del juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción única y poco común con un perro NPC en el juego.
-[pipbot] Montado: pip_3589433902.mp4 | ¿PERROS PILOTANDO JET SKIS?
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de interacción con animales muy específica y detallada en GTA 6 que los jugadores pueden desconocer.
+[pipbot] Montado: pip_3589433902.mp4 | PUEDES SUBIRTE A ESTA MOTO
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -29,9 +24,24 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=7 · Muestra una mecánica de juego inmersiva y cotidiana que resalta el nivel de detalle de GTA 6.
-[pipbot] Montado: pip_3410378494.mp4 | CORTAR EL CÉSPED EN GTA 6
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@14c8a90b46ef27eeff4fc47b3c470ca5cb4d083c/pip_3410378494.mp4
+[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es únicamente el streamer hablando de sus regalos personales y no muestra ningún contenido de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=True nota=7 · Muestra una interacción interactiva y realista con el cortacésped en el entorno de GTA 6.
+[pipbot] Montado: pip_3410378494.mp4 | NO SABÍAS QUE PODÍAS CORTAR CÉSPED
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@f58037aa2777f52aed4f435677f775b830ebcd49/pip_3410378494.mp4
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
