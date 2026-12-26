@@ -1,27 +1,32 @@
-[pipbot] 16 clips válidos (modo sin claves)
+[pipbot] 15 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip muestra a streamers reaccionando en una mesa de debate y no contiene gameplay de GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip muestra a streamers hablando y reaccionando, no hay jugabilidad ni nada concreto ocurriendo dentro de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · Es un clip de un juego de plataformas que no es GTA 6.
+[pipbot] IA: illojuan usable=False nota=3 · El clip muestra una secuencia de juego genérica sin nada especial, bug o detalle relevante que aporte valor.
+[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6; el juego que aparece en el clip es Stellar Blade.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · El clip muestra una mecánica de juego específica y poco común en la cárcel de GTA 6 que resulta curiosa para los espectadores.
-[pipbot] Montado: pip_4255193941.mp4 | NO TE QUEDES QUIETO EN LA CÁRCEL
-[pipbot] IA: thegrefg usable=False nota=0 · El vídeo no es de GTA 6, se trata de Call of Duty: WWII Zombies de 2017.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Call of Duty WWII, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=7 · El clip muestra una física de atropello muy cómica y característica de GTA 6 que resulta entretenida para el espectador.
-[pipbot] Montado: pip_3800794524.mp4 | LA FÍSICA MÁS TROLL DE GTA 6
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de interacción animal única y divertida en el mundo abierto de GTA 6.
+[pipbot] Montado: pip_3589433902.mp4 | ¿PERROS PILOTANDO MOTOS DE AGUA?
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=True nota=8 · El clip muestra una física de atropello cómica y violenta muy característica de GTA 6 que genera engagement.
+[pipbot] Montado: pip_3800794524.mp4 | NO TE QUEDES EN EL MEDIO
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
