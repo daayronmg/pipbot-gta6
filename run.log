@@ -1,12 +1,15 @@
 [pipbot] 17 clips válidos (modo sin claves)
-[pipbot] IA: ibai usable=False nota=0 · El clip es una escena de Just Chatting en un evento presencial; no muestra gameplay directo de GTA 6 ni ocurre nada relevante dentro del juego.
-[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado no es GTA 6; se trata de It Takes Two, un juego cooperativo de plataformas que no coincide con la temática ni los personajes de la saga de Rockstar.
-[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado no es GTA 6, sino It Takes Two, lo cual incumple el requisito principal del filtro.
-[pipbot] IA: thegrefg usable=False nota=0 · El clip no es de GTA 6, se trata de una partida de Call of Duty: WWII Zombies de 2017.
-[pipbot] IA: illojuan usable=True nota=9 · Se ve una interacción única e hilarante de la IA donde un perro conduce una moto de agua y el jugador se sube de paquete.
-[pipbot] Montado: pip_3589433902.mp4 | UN PERRO CONDUCE MOTOS AGUÁTICAS
-[pipbot] IA: rubius usable=True nota=9 · Es un momento de gameplay muy divertido y caótico que muestra un bug de físicas o evento aleatorio sorprendente con un streamer top.
-[pipbot] Montado: pip_3800794524.mp4 | UN CAMIÓN HA CAÍDO DEL CIELO
+[pipbot] IA: ibai usable=False nota=0 · El clip no contiene gameplay de GTA 6; se trata de una escena de Just Chatting/evento con streamers conversando.
+[pipbot] IA: illojuan usable=False nota=0 · El clip no es de GTA 6; se trata del juego cooperativo It Takes Two.
+[pipbot] IA: thegrefg usable=False nota=0 · No es GTA 6, se trata de una partida de Call of Duty: WWII Zombies del año 2017.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: illojuan usable=True nota=7 · El clip muestra una mecánica de juego específica de un desafío de agilidad en GTA 6 que requiere habilidad, útil para la comunidad.
+[pipbot] Montado: pip_4255193941.mp4 | SUPERA ESTE RETO EN LEONIDA
+[pipbot] IA: rubius usable=True nota=8 · Un camión cae del cielo y aplasta al streamer justo después de recoger un botín de 10.000 dólares.
+[pipbot] Montado: pip_3800794524.mp4 | CUIDADO CON EL CIELO EN LEONIDA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
