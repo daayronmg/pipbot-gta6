@@ -3,30 +3,29 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip muestra a 4 personas sentadas frente a una cámara en un evento (Just Chatting), no hay contenido del juego GTA 6.
+[pipbot] IA: ibai usable=False nota=0 · El clip muestra a 4 streamers hablando en un set de grabación, no hay gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip no contiene contenido de GTA 6, es un vídeo de un streamer hablando y mostrando una animación ajena al juego.
+[pipbot] IA: illojuan usable=False nota=3 · El clip muestra una secuencia de juego genérica sin un evento, bug o detalle oculto significativo que justifique un short educativo o curioso.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=3 · El clip muestra una secuencia de juego genérica sin un detalle, bug o mecánica específica que aporte valor más allá de la reacción del streamer.
+[pipbot] IA: illojuan usable=False nota=0 · El clip es una charla de los streamers con ChatGPT, no ocurre nada relevante dentro del juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es una charla del streamer con un chatbot y no muestra ninguna mecánica, detalle o jugabilidad real de GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de juego de precisión dentro de la cárcel de GTA 6 que parece un minijuego de agilidad.
+[pipbot] Montado: pip_4255193941.mp4 | EL MINIJUEGO SECRETO DE LA CÁRCEL
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de juego de plataformas/puzle dentro de GTA 6 que es poco conocida.
-[pipbot] Montado: pip_4255193941.mp4 | NIVEL SECRETO EN GTA 6
-[pipbot] IA: elmariana usable=True nota=8 · Muestra el impresionante nivel de detalle y variedad de interacciones en el comedor de la prisión de Leonida.
-[pipbot] Montado: pip_2884404630.mp4 | EL MENÚ REAL DE LA CÁRCEL
+[pipbot] IA: elmariana usable=True nota=8 · Muestra un nivel de detalle inmersivo en la IA y mecánicas de GTA 6 que los jugadores suelen pasar por alto.
+[pipbot] Montado: pip_2884404630.mp4 | LA COMIDA DE GTA 6 ES REAL
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
