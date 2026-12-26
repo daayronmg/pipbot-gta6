@@ -3,45 +3,24 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es una conversación de Just Chatting sobre un streamer, no aparece contenido de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es una conversación sobre un streamer en la sección de Just Chatting y no muestra contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es solo una streamer charlando en la categoría Just Chatting, no muestra gameplay de GTA 6 ni ningún evento dentro del juego.
+[pipbot] IA: knekro usable=True nota=8 · El clip muestra una física interactiva y graciosa con un objeto del juego que los jugadores suelen ignorar, lo cual es muy compartible.
+[pipbot] Montado: pip_2667446295.mp4 | NO PATEES A ESTE ENANO
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de interacción con animales muy específica y detallada en GTA 6 que los jugadores pueden desconocer.
-[pipbot] Montado: pip_3589433902.mp4 | PUEDES SUBIRTE A ESTA MOTO
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' y no muestra ningún gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=False nota=0 · El clip es únicamente el streamer hablando de sus regalos personales y no muestra ningún contenido de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=7 · Muestra una interacción interactiva y realista con el cortacésped en el entorno de GTA 6.
-[pipbot] Montado: pip_3410378494.mp4 | NO SABÍAS QUE PODÍAS CORTAR CÉSPED
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@f58037aa2777f52aed4f435677f775b830ebcd49/pip_3410378494.mp4
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica interactiva curiosa y poco conocida entre NPCs y animales en GTA 6.
+[pipbot] Montado: pip_3589433902.mp4 | PUEDES MONTARTE EN MOTO CON PERROS
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
