@@ -1,32 +1,31 @@
-[pipbot] 18 clips válidos (modo sin claves)
-[pipbot] IA: ibai usable=False nota=0 · No es GTA 6, es una escena de Just Chatting en un estudio donde solo se ve a los streamers hablando.
+[pipbot] 19 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=3 · El clip es un momento de jugabilidad estándar (parkour/plataformas) sin nada destacable, bug, detalle oculto o interacción única que aporte valor.
+[pipbot] IA: ibai usable=False nota=0 · El clip muestra a streamers reaccionando y hablando en 'Just Chatting' sin gameplay real de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=0 · El clip es una charla en Just Chatting sobre inteligencia artificial y no muestra ningún contenido de GTA 6.
+[pipbot] IA: illojuan usable=False nota=4 · El clip muestra una secuencia de juego genérica sin un detalle, bug o mecánica específica que aporte valor más allá de la reacción del streamer.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de juego de sigilo y plataformas dentro de GTA 6 que es poco conocida.
-[pipbot] Montado: pip_4255193941.mp4 | NIVEL SECRETO EN GTA 6
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de juego de plataformas/puzle dentro de GTA 6 que parece un minijuego de realidad virtual, algo inesperado en el título.
+[pipbot] Montado: pip_4255193941.mp4 | MINIJUEGO SECRETO EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de un juego antiguo (Call of Duty: WWII Zombies) y no tiene relación con GTA 6.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es de un juego antiguo (Call of Duty: WWII) y no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=7 · Muestra una mecánica funcional de entrega de vehículos a domicilio en el juego, algo que los fans de la saga valoran.
-[pipbot] Montado: pip_1730951217.mp4 | ENTREGA DE COCHES EN TIEMPO REAL
+[pipbot] IA: rubius usable=True nota=8 · El clip muestra una física de impacto realista y graciosa de la IA en GTA 6, algo muy buscado por la comunidad.
+[pipbot] Montado: pip_3800794524.mp4 | LA IA NO TIENE PIEDAD
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
