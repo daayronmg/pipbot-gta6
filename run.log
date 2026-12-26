@@ -1,24 +1,35 @@
-[pipbot] 16 clips válidos (modo sin claves)
-[pipbot] IA: ibai usable=False nota=0 · No es gameplay de GTA 6, es una escena de Just Chatting/evento con streamers hablando.
+[pipbot] 20 clips válidos (modo sin claves)
+[pipbot] IA: ibai usable=False nota=0 · El clip muestra a varios streamers en un evento presencial de charla y no contiene gameplay de GTA 6.
+[pipbot] IA: illojuan usable=False nota=0 · El clip no pertenece a GTA 6; se trata de un juego cooperativo de puzles con estética de ciencia ficción que no coincide con la ambientación de Leonida.
+[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado no es GTA 6; se trata de un minijuego con estética estilizada y personajes que no corresponden a Jason, Lucía ni al motor gráfico de Rockstar.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=3 · El clip muestra una secuencia de juego genérica sin un detalle, bug o mecánica específica que justifique un short educativo o de curiosidad.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es de un juego antiguo (Call of Duty: WWII Zombies de 2017), no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de un juego de Call of Duty Zombies, no es GTA 6.
-[pipbot] IA: illojuan usable=False nota=0 · El clip no pertenece a GTA 6; se trata de un juego de plataformas/puzles cooperativo con estética de neón que no encaja con la ambientación de Leonida.
-[pipbot] IA: illojuan usable=True nota=9 · Es un momento de juego emergente muy gracioso y sorprendente con la IA de los animales que se volverá viral rápidamente.
+[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] IA: illojuan usable=True nota=9 · Un perro conduciendo una moto de agua es un momento de IA o easter egg extremadamente viral y curioso.
 [pipbot] Montado: pip_3589433902.mp4 | UN PERRO CONDUCE ESTA MOTO
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=7 · Muestra una mecánica funcional de entrega de vehículos a través del smartphone en GTA 6, lo cual es un detalle de jugabilidad interesante.
-[pipbot] Montado: pip_1730951217.mp4 | CÓMO PEDIR COCHES EN GTA 6
+[pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting', la streamer está navegando por Google Imágenes y no hay gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6; consiste únicamente en la streamer hablando a cámara sobre otros creadores de contenido.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elmariana usable=False nota=0 · El clip es solo el streamer cantando un villancico en 'Just Chatting' y no muestra nada relacionado con el gameplay de GTA 6.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
