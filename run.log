@@ -1,27 +1,28 @@
-[pipbot] 15 clips válidos (modo sin claves)
+[pipbot] 16 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip es un plano estático de cuatro personas hablando en una mesa de retransmisión y no muestra gameplay de GTA 6.
-[pipbot] IA: illojuan usable=False nota=0 · No es GTA 6, el clip pertenece al juego 'It Takes Two'.
+[pipbot] IA: ibai usable=False nota=0 · El clip muestra a 4 personas hablando en un set de Twitch y no se ve gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de juego de sigilo/plataformas en una misión de GTA 6 que parece ser un minijuego de infiltración.
-[pipbot] Montado: pip_4255193941.mp4 | NIVEL SECRETO EN GTA 6
+[pipbot] IA: illojuan usable=False nota=3 · El clip es solo una cinemática de una misión de historia sin ningún detalle, bug o mecánica especial que destaque.
+[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado no es GTA 6; se trata de un juego de puzles/plataformas con estética futurista que no coincide con la ambientación de Leonida ni con los protagonistas Jason y Lucía.
+[pipbot] IA: thegrefg usable=False nota=0 · El vídeo no es de GTA 6, es de Call of Duty: WWII Zombies, por lo que no cumple el requisito principal.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de un juego de zombies de Call of Duty, no de GTA 6.
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de interacción con animales muy específica y poco conocida en el juego.
+[pipbot] Montado: pip_3589433902.mp4 | PUEDES ROBARLE LA MOTO A ESTE PERRO
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=7 · El clip muestra una física cómica y realista de un NPC atropellando al jugador de forma inesperada, algo que los fans de GTA disfrutan.
-[pipbot] Montado: pip_3800794524.mp4 | LA IA TE VA A ATROPELLAR
+[pipbot] IA: rubius usable=True nota=8 · El clip muestra una física de atropello muy realista y agresiva en GTA 6 que resulta impactante.
+[pipbot] Montado: pip_3800794524.mp4 | LA FÍSICA DE GTA 6 ASUSTA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
