@@ -1,28 +1,12 @@
 [pipbot] 16 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: ibai usable=False nota=0 · El clip muestra a 4 personas hablando en un set de Twitch y no se ve gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=3 · El clip es solo una cinemática de una misión de historia sin ningún detalle, bug o mecánica especial que destaque.
-[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado no es GTA 6; se trata de un juego de puzles/plataformas con estética futurista que no coincide con la ambientación de Leonida ni con los protagonistas Jason y Lucía.
-[pipbot] IA: thegrefg usable=False nota=0 · El vídeo no es de GTA 6, es de Call of Duty: WWII Zombies, por lo que no cumple el requisito principal.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de interacción con animales muy específica y poco conocida en el juego.
-[pipbot] Montado: pip_3589433902.mp4 | PUEDES ROBARLE LA MOTO A ESTE PERRO
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=8 · El clip muestra una física de atropello muy realista y agresiva en GTA 6 que resulta impactante.
-[pipbot] Montado: pip_3800794524.mp4 | LA FÍSICA DE GTA 6 ASUSTA
+[pipbot] IA: ibai usable=False nota=0 · El clip no contiene gameplay de GTA 6, se trata de una escena de Just Chatting con Ibai y otros streamers conversando en un estudio.
+[pipbot] IA: illojuan usable=False nota=0 · El clip no es de GTA 6, sino del juego It Takes Two.
+[pipbot] IA: illojuan usable=False nota=0 · El juego mostrado no es GTA 6; se trata de un juego con estética futurista y mecánicas de plataformas que no coinciden con la ambientación de Leonida.
+[pipbot] IA: thegrefg usable=False nota=0 · El vídeo no es de GTA 6, se trata de una partida de Call of Duty: WWII Zombies del año 2017.
+[pipbot] IA: illojuan usable=True nota=9 · Encuentro aleatorio surrealista con un perro conduciendo una moto de agua que rescata al jugador.
+[pipbot] Montado: pip_3589433902.mp4 | ESTE PERRO TE RESCATA
+[pipbot] IA: rubius usable=True nota=8 · Muestra una interacción física caótica e inesperada con un vehículo de gran tamaño que resulta en una muerte cómica del personaje.
+[pipbot] Montado: pip_3800794524.mp4 | LA FÍSICA MÁS LOCA DE LEONIDA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
