@@ -3,23 +3,18 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es una conversación de la streamer en Just Chatting sobre otra persona y no contiene gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' y no muestra ningún gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es únicamente la streamer reaccionando al chat y opinando sobre otros streamers (Just Chatting), no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=False nota=3 · El clip muestra una secuencia de juego genérica sin un acontecimiento, bug o detalle único de GTA 6 que sea interesante para el espectador.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de interacción con animales muy realista y poco conocida en GTA 6.
-[pipbot] Montado: pip_3589433902.mp4 | PUEDES MONTARTE EN MOTO CON PERROS
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una interacción única y poco común con un perro NPC en el juego.
+[pipbot] Montado: pip_3589433902.mp4 | ¿PERROS PILOTANDO JET SKIS?
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -34,17 +29,9 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es una persona haciendo karaoke, no muestra contenido del juego GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip es de Fortnite (2018), no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=1 · El clip es solo el streamer hablando de tatuarse, no muestra gameplay de GTA 6.
+[pipbot] IA: knekro usable=True nota=7 · Muestra una mecánica de juego inmersiva y cotidiana que resalta el nivel de detalle de GTA 6.
+[pipbot] Montado: pip_3410378494.mp4 | CORTAR EL CÉSPED EN GTA 6
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@14c8a90b46ef27eeff4fc47b3c470ca5cb4d083c/pip_3410378494.mp4
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
