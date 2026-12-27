@@ -1,29 +1,28 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, se trata de un simulador de quitar nieve (Snow Plowing Simulator).
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip no es de GTA 6; se trata de un juego con estética de bloques (Minecraft o similar), lo cual incumple los requisitos de filtrado.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es solo la streamer hablando sobre otro streamer (El Xokas) mientras navega por Google, no contiene gameplay de GTA 6.
+[pipbot] IA: knekro usable=True nota=7 · El streamer reacciona a una canción inesperada en el juego, lo que muestra el nivel de detalle y humor en la radio de GTA 6.
+[pipbot] Montado: pip_3014532888.mp4 | GTA 6 TIENE ESTA CANCIÓN
+[pipbot] IA: vegetta777 usable=False nota=0 · El vídeo no es de GTA 6, se trata de Minecraft o un juego de estética voxel similar.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=7 · Muestra una interacción física única y divertida con un objeto interactivo en el entorno de GTA 6.
-[pipbot] Montado: pip_2667446295.mp4 | NO GOLPEES A ESTE OBJETO
-[pipbot] IA: zeling usable=False nota=0 · El clip es una sección de Just Chatting de la streamer y no contiene gameplay ni contenido relacionado con GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es de la streamer Zeling hablando en Just Chatting sobre otra persona y no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=False nota=0 · El clip es un streamer hablando a cámara sobre regalos personales y no muestra gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido 'Just Chatting' y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer navegando por una web de juegos retro y no contiene ninguna secuencia de juego de GTA 6.
-[pipbot] IA: perxitaa usable=False nota=0 · No es GTA 6, el clip es de Minecraft.
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es un streamer hablando en 'Just Chatting' y no muestra nada relacionado con el juego GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El contenido no es GTA 6; se trata de la streamer reaccionando a una web de juegos retro en la categoría de Just Chatting.
+[pipbot] IA: perxitaa usable=False nota=0 · El clip no es de GTA 6, sino de Minecraft, por lo que no cumple el requisito principal.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
