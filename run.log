@@ -1,15 +1,45 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. Se trata de un simulador de temática navideña (posiblemente Snow Plowing Simulator) con una interfaz y ambientación que no corresponden a Leonida.
-[pipbot] IA: vegetta777 usable=False nota=0 · El vídeo no es de GTA 6, se trata de un juego con estética voxel similar a Minecraft que no cumple con los requisitos del canal.
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es contenido de 'Just Chatting' donde la streamer opina sobre El Xokas mientras navega por internet.
-[pipbot] IA: knekro usable=False nota=0 · El juego mostrado no es GTA 6, sino un simulador de cortar el césped (Lawn Mowing Simulator).
-[pipbot] IA: zeling usable=False nota=0 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6.
-[pipbot] IA: perxitaa usable=False nota=0 · El contenido es de la categoría Just Chatting; el streamer aparece en cámara mostrando regalos personales y no hay rastro de gameplay de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, es el juego Loop Hero.
-[pipbot] IA: zeling usable=False nota=0 · El clip no es de GTA 6, es contenido de Just Chatting donde la streamer reacciona a juegos retro.
-[pipbot] IA: perxitaa usable=False nota=0 · El vídeo no es de GTA 6, se trata de una partida de Minecraft.
+[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, se trata de un simulador de quitar nieve (Snow Plowing Simulator).
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip no es de GTA 6; se trata de un juego con estética de bloques (Minecraft o similar), lo cual incumple los requisitos de filtrado.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip es solo la streamer hablando sobre otro streamer (El Xokas) mientras navega por Google, no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=True nota=7 · Muestra una interacción física única y divertida con un objeto interactivo en el entorno de GTA 6.
+[pipbot] Montado: pip_2667446295.mp4 | NO GOLPEES A ESTE OBJETO
+[pipbot] IA: zeling usable=False nota=0 · El clip es una sección de Just Chatting de la streamer y no contiene gameplay ni contenido relacionado con GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es un streamer hablando a cámara sobre regalos personales y no muestra gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer navegando por una web de juegos retro y no contiene ninguna secuencia de juego de GTA 6.
+[pipbot] IA: perxitaa usable=False nota=0 · No es GTA 6, el clip es de Minecraft.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+Traceback (most recent call last):
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
+    main()
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 636, in main
+    chans = buffer_channels()
+            ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 501, in buffer_channels
+    orgs = buffer("query { account { organizations { id name } } }")["account"]["organizations"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 495, in buffer
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.buffer.com/
