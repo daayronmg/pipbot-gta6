@@ -3,25 +3,33 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=8 · El clip muestra una interacción inusual y cómica de un NPC en GTA 6 que reacciona de forma inesperada, lo cual es muy compartible.
-[pipbot] Montado: pip_3014532888.mp4 | NO ESPERABAS ESTA REACCIÓN
-[pipbot] IA: vegetta777 usable=False nota=0 · No es GTA 6, se trata de un juego con estética voxel similar a Minecraft.
-[pipbot] IA: zeling usable=False nota=0 · El clip es de la categoría Just Chatting, no muestra gameplay de GTA 6 y se centra en la opinión de la streamer.
+[pipbot] IA: knekro usable=True nota=8 · El clip muestra una interacción de audio inesperada y graciosa en GTA 6 que el streamer no esperaba, lo cual es contenido muy compartible.
+[pipbot] Montado: pip_3014532888.mp4 | NO ESPERABAS ESTO EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' y no muestra gameplay de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip no pertenece a GTA 6, es gameplay de Minecraft.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=False nota=0 · El clip es solo el streamer hablando de sus regalos personales en la vida real, no ocurre nada dentro del juego GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' y no muestra ningún gameplay o contenido relacionado con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer navegando por un sitio web de juegos retro (NES) y no contiene ninguna secuencia de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' y no muestra ningún tipo de gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es únicamente el streamer hablando a cámara sobre regalos personales, no ocurre nada relacionado con GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer navegando por una web de juegos retro, no es contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -31,7 +39,7 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip muestra a Vegetta777 en el menú principal de Minecraft, no es GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip muestra a Vegetta777 en el menú principal de Minecraft, no es contenido de GTA 6.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
