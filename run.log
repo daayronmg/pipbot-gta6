@@ -3,35 +3,43 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=8 · El clip muestra una interacción inesperada y cómica de un NPC en GTA 6 que reacciona con un audio peculiar.
-[pipbot] Montado: pip_3014532888.mp4 | ESTE NPC TIENE UN AUDIO OCULTO
-[pipbot] IA: zeling usable=False nota=0 · No es GTA 6; es un clip de Just Chatting de la streamer navegando por internet y opinando sobre otro creador.
-[pipbot] IA: zeling usable=False nota=0 · El clip es de la categoría Just Chatting y no muestra gameplay de GTA 6.
+[pipbot] IA: knekro usable=True nota=8 · El streamer reacciona a un NPC cantando algo inesperado mientras limpia nieve, un detalle curioso de la IA de GTA 6.
+[pipbot] Montado: pip_3014532888.mp4 | CANTAN CANCIONES ARGENTINAS EN GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un juego de Minecraft, no de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es una conversación de Just Chatting sobre un streamer, no aparece el juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=False nota=0 · El clip es solo el streamer hablando de sus regalos personales y no muestra ningún contenido de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un juego de Minecraft, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip muestra a la streamer navegando por una lista de juegos retro en YouTube, no es contenido de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip es contenido de 'Just Chatting' y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es un streamer hablando a cámara sobre regalos personales y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip muestra el menú principal de Minecraft, no es contenido de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El contenido del video es una streamer navegando por un sitio web de juegos retro y no tiene relación con GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: perxitaa usable=False nota=0 · El clip es de Minecraft y el usuario solicita contenido de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip muestra el menú principal de Minecraft y no contenido de GTA 6.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
