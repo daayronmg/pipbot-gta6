@@ -1,51 +1,51 @@
-[pipbot] 26 clips válidos (modo sin claves)
+[pipbot] 31 clips válidos (modo sin claves)
+[pipbot] IA: auronplay usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es un streamer hablando a cámara, no muestra gameplay de GTA 6.
+[pipbot] Gemini gemini-3.1-flash-lite-preview: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip no muestra gameplay de GTA 6, es solo el streamer hablando a cámara.
+[pipbot] Análisis IA falló: gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+[pipbot] IA: thegrefg usable=False nota=0 · El clip es de un streamer jugando Clash Royale, no es contenido de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · No es GTA 6; el clip muestra al streamer en la categoría Just Chatting sin gameplay del juego.
+[pipbot] IA: perxitaa usable=True nota=7 · Muestra las nuevas mecánicas y físicas realistas de la pesca en GTA 6.
+[pipbot] Montado: pip_2701382204.mp4 | LA PESCA TIENE TRUCO
+[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6. Muestra al streamer knekro navegando por la página de Steam de un juego indie llamado 'Adopt Me Please' mientras discute con su chat sobre el uso de IA.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip muestra exclusivamente menús de un juego de Minecraft (CubeCraft) y al streamer hablando, no contiene gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip solo muestra al streamer reaccionando sin enseñar nada relevante o concreto del juego.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: thegrefg usable=False nota=0 · El clip muestra al streamer hablando de Clash Royale, no contiene contenido de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6, es un videojuego de terror genérico.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: willyrex usable=False nota=0 · El contenido es un clip de Minecraft, no de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip muestra a una streamer jugando a un juego de terror independiente llamado 'Backrooms', no es GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip no es de GTA 6, se trata de Minecraft.
+Traceback (most recent call last):
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
+    main()
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 636, in main
+    chans = buffer_channels()
+            ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 501, in buffer_channels
+    orgs = buffer("query { account { organizations { id name } } }")["account"]["organizations"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 495, in buffer
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.buffer.com/
