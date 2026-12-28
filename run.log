@@ -1,40 +1,40 @@
-[pipbot] 31 clips válidos (modo sin claves)
+[pipbot] 30 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de un juego de móvil (Clash Royale) y no tiene ninguna relación con GTA 6.
+[pipbot] IA: knekro usable=False nota=3 · El clip muestra una pantalla de juego que no parece ser GTA 6, sino un nivel de parkour o mapa personalizado, y el streamer muere inmediatamente sin mostrar ninguna mecánica relevante del juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=3 · El clip muestra un juego que no es GTA 6, parece un mapa de pruebas o un mod de otro juego.
+[pipbot] IA: perxitaa usable=True nota=7 · Muestra la complejidad de la nueva mecánica de pesca en GTA 6, un detalle que muchos jugadores aún no dominan.
+[pipbot] Montado: pip_2701382204.mp4 | LA PESCA ES MÁS DIFÍCIL
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=True nota=7 · Muestra una mecánica de pesca realista en GTA 6 que muchos jugadores aún no dominan.
-[pipbot] Montado: pip_2701382204.mp4 | PESCAR EN GTA 6 ES DIFÍCIL
+[pipbot] IA: auronplay usable=False nota=0 · El clip es únicamente un streamer leyendo mensajes de sus seguidores en una sección de Just Chatting, no ocurre nada relacionado con el juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es un momento de interacción con el chat (Just Chatting) y no contiene gameplay de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip muestra al streamer navegando por la interfaz de Steam y comentando un juego que no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es el streamer hablando sobre un juego que no es GTA 6, no hay gameplay relevante.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de un juego llamado Clash Royale, no tiene ninguna relación con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de un juego de Clash Royale, no de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es un streamer hablando en 'Just Chatting' y no muestra ningún contenido de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip es el streamer hablando sobre Roblox mientras juega a un juego que no es GTA 6.
+[pipbot] IA: knekro usable=False nota=1 · El clip muestra al streamer hablando de juegos externos y no ocurre nada relevante dentro del juego (GTA 6).
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
