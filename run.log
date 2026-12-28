@@ -3,24 +3,28 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de Clash Royale, no de GTA 6.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es de un juego de móvil (Clash Royale) y no tiene ninguna relación con GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: perxitaa usable=True nota=7 · Muestra la dificultad realista de la mecánica de pesca en GTA 6, algo que los fans de la saga no habían visto con este nivel de detalle.
-[pipbot] Montado: pip_2701382204.mp4 | LA PESCA MÁS DIFÍCIL DE LEONIDA
-[pipbot] IA: auronplay usable=False nota=0 · El clip es una sección de Just Chatting sin gameplay de GTA 6; el streamer solo está reaccionando a un mensaje de un seguidor.
+[pipbot] IA: knekro usable=False nota=3 · El clip muestra un juego que no es GTA 6, parece un mapa de pruebas o un mod de otro juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=2 · El clip es de un juego de plataformas o puzzle genérico, no es GTA VI.
+[pipbot] IA: perxitaa usable=True nota=7 · Muestra una mecánica de pesca realista en GTA 6 que muchos jugadores aún no dominan.
+[pipbot] Montado: pip_2701382204.mp4 | PESCAR EN GTA 6 ES DIFÍCIL
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=False nota=0 · El clip muestra al streamer navegando por la interfaz de Steam y la tienda de un juego que no es GTA 6, además de una pantalla de carga; no hay jugabilidad real.
+[pipbot] IA: auronplay usable=False nota=0 · El clip es un momento de interacción con el chat (Just Chatting) y no contiene gameplay de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip es el streamer hablando sobre un juego que no es GTA 6, no hay gameplay relevante.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -30,12 +34,12 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: zeling usable=False nota=0 · El clip muestra un juego de terror independiente (Backrooms) y no tiene relación con GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · El clip es el streamer hablando sobre Roblox mientras juega a un juego que no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip muestra un juego de terror independiente (Backrooms) y no tiene relación alguna con GTA 6.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
