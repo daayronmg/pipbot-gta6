@@ -1,11 +1,31 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. Se trata de un juego de puzles en primera persona con portales y estética abstracta, no coincide con la ambientación de Leonida.
-[pipbot] IA: elmariana usable=False nota=0 · El clip no contiene gameplay de GTA 6; se trata de una sección de 'Just Chatting' donde el streamer habla a cámara.
-[pipbot] IA: knekro usable=False nota=0 · El clip no muestra gameplay de GTA 6, sino un fallo técnico de la tarjeta gráfica del streamer que llena la pantalla de verde.
-[pipbot] IA: elxokas usable=False nota=0 · El juego que aparece en el clip es Project Zomboid, no es GTA 6.
-[pipbot] IA: elmariana usable=False nota=0 · Es contenido de Just Chatting, no hay gameplay de GTA 6.
-[pipbot] IA: zeling usable=False nota=0 · El clip no contiene gameplay de GTA 6; se trata de una escena de Just Chatting donde la streamer opina sobre otro creador de contenido.
-[pipbot] IA: knekro usable=False nota=0 · El vídeo no muestra GTA 6, sino un juego de minería con estética voxel (estilo Minecraft) mientras el streamer habla de Roblox.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, el juego es Project Zomboid.
-[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, es un segmento de Just Chatting donde el streamer habla sobre regalos de Navidad.
-[pipbot] IA: elxokas usable=False nota=0 · El clip es contenido de Just Chatting donde el streamer solo está opinando a cámara, sin presencia de gameplay de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, se trata de otro juego (posiblemente Superliminal o un juego de puzles similar).
+[pipbot] IA: elmariana usable=False nota=0 · El clip es contenido de Just Chatting y no muestra gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es Project Zomboid.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=2 · El clip solo muestra al streamer hablando y no contiene ninguna jugabilidad real de GTA 6, solo una pantalla estática.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando de sus experiencias personales y no muestra gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · No es GTA 6, es contenido de la categoría Just Chatting donde la streamer opina sobre otro creador de contenido.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip es solo el streamer hablando de Roblox y otros temas mientras juega a un juego que no es GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip muestra al streamer hablando de un bug de Project Zomboid y no es GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando sobre regalos de Navidad, no contiene ninguna interacción o contenido relacionado con GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, es el streamer opinando frente a la cámara en una sección de Just Chatting.
