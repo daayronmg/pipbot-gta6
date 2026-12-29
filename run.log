@@ -1,19 +1,27 @@
 [pipbot] 29 clips válidos (modo sin claves)
-[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6; se trata de una sección de Just Chatting donde solo aparece el streamer hablando a cámara.
-[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, es contenido de Just Chatting donde el streamer está hablando a cámara.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=True nota=8 · El clip muestra una interacción inesperada y tensa con un NPC en un entorno cerrado, destacando el realismo de la IA.
-[pipbot] Montado: pip_412371807.mp4 | NO TE FÍES DE ESTOS NPC
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. El clip muestra el juego Path of Titans, donde el streamer juega como un dinosaurio, lo cual no cumple con el requisito temático.
+[pipbot] IA: elmariana usable=False nota=0 · El clip consiste exclusivamente en el streamer hablando de temas personales y salud, sin mostrar ninguna escena de juego de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no muestra gameplay de GTA 6, centrándose únicamente en el streamer hablando.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una mecánica de juego específica de GTA 6 para obtener multiplicadores de puntos, algo útil para los jugadores.
-[pipbot] Montado: pip_1338378920.mp4 | TRUCO PARA MULTIPLICAR TUS PUNTOS
+[pipbot] IA: elxokas usable=True nota=8 · Muestra una mecánica de sigilo y susto inesperado que es muy común en la experiencia de juego de GTA 6.
+[pipbot] Montado: pip_412371807.mp4 | NO TE FÍES DE LOS NPC
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip es de un juego llamado 'Path of Titans' (dinosaurios), no es GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una mecánica de juego específica de GTA 6 sobre el sistema de multiplicadores en carreras.
+[pipbot] Montado: pip_1338378920.mp4 | TRUCO PARA GANAR CARRERAS
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
