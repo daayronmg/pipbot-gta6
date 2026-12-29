@@ -1,51 +1,11 @@
-[pipbot] 23 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: knekro usable=False nota=2 · El clip muestra al streamer fallando un salto en un juego que no es GTA 6, carece de valor informativo o entretenimiento relevante.
-[pipbot] IA: elmariana usable=False nota=0 · Es un clip de Just Chatting donde el streamer solo está hablando a cámara, sin contenido de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · El clip muestra un fallo técnico de la tarjeta gráfica del streamer y no contenido real o mecánicas del juego.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: elxokas usable=False nota=0 · El clip muestra Project Zomboid, no GTA 6, por lo que no cumple con el contexto solicitado.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: zeling usable=False nota=0 · El clip es un momento de 'Just Chatting' donde la streamer habla sobre su relación con otro creador de contenido, no muestra gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: elmariana usable=False nota=0 · El clip es solo el streamer hablando de regalos personales, no ocurre nada dentro del juego GTA 6.
-[pipbot] IA: auronplay usable=False nota=0 · El clip es de la categoría Just Chatting, no contiene gameplay de GTA 6. Auronplay está hablando sobre su tablet antigua.
-[pipbot] IA: knekro usable=False nota=0 · El clip no muestra GTA 6; se trata de un juego de minería tipo clicker y el streamer está hablando sobre descargar Roblox.
-[pipbot] IA: elxokas usable=False nota=0 · El juego que aparece en el clip no es GTA 6, sino Project Zomboid.
-[pipbot] Gemini gemini-3-flash-preview: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando sobre regalos de Navidad, no hay gameplay de GTA 6.
+[pipbot] 27 clips válidos (modo sin claves)
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. Se trata de un juego de puzles en primera persona con portales y estética abstracta, no coincide con la ambientación de Leonida.
+[pipbot] IA: elmariana usable=False nota=0 · El clip no contiene gameplay de GTA 6; se trata de una sección de 'Just Chatting' donde el streamer habla a cámara.
+[pipbot] IA: knekro usable=False nota=0 · El clip no muestra gameplay de GTA 6, sino un fallo técnico de la tarjeta gráfica del streamer que llena la pantalla de verde.
+[pipbot] IA: elxokas usable=False nota=0 · El juego que aparece en el clip es Project Zomboid, no es GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · Es contenido de Just Chatting, no hay gameplay de GTA 6.
+[pipbot] IA: zeling usable=False nota=0 · El clip no contiene gameplay de GTA 6; se trata de una escena de Just Chatting donde la streamer opina sobre otro creador de contenido.
+[pipbot] IA: knekro usable=False nota=0 · El vídeo no muestra GTA 6, sino un juego de minería con estética voxel (estilo Minecraft) mientras el streamer habla de Roblox.
+[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6, el juego es Project Zomboid.
+[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, es un segmento de Just Chatting donde el streamer habla sobre regalos de Navidad.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es contenido de Just Chatting donde el streamer solo está opinando a cámara, sin presencia de gameplay de GTA 6.
