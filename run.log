@@ -1,4 +1,9 @@
-[pipbot] 26 clips válidos (modo sin claves)
+[pipbot] 25 clips válidos (modo sin claves)
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=False nota=0 · El clip corresponde al videojuego World of Warcraft y no a GTA 6, por lo que no cumple con el requisito temático.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -8,40 +13,36 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer hablando sobre política y opinión personal, no hay contenido de juego ni de GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elmariana usable=False nota=2 · El clip muestra principalmente al streamer hablando en un menú de ajustes en lugar de una acción relevante en el juego.
+[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, se trata de un juego con estética low-poly que no corresponde al universo de Rockstar.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: willyrex usable=False nota=0 · El clip es willyrex jugando Minecraft y hablando sobre el entrenador del Barça, no es GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip no es de GTA 6; se trata de un juego de simulación diferente sobre comer un pastel gigante.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es de World of Warcraft y no tiene ninguna relación con GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una física de juego inusual y divertida en una carrera de motos que muchos jugadores querrán probar.
+[pipbot] Montado: pip_2482580657.mp4 | LA FÍSICA DE GTA 6 ES RARA
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] IA: knekro usable=False nota=0 · El clip es de World of Warcraft, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es un monólogo de opinión política del streamer sin ninguna interacción con el juego GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip no pertenece a GTA 6; es un juego de simulación de comida (Eatventure o similar) y no tiene relación con el contenido solicitado.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=7 · El clip muestra una interacción inusual con la física de los objetos en un entorno de GTA 6, algo que los jugadores querrán probar.
-[pipbot] Montado: pip_3212980484.mp4 | LA FÍSICA MÁS RARA DE GTA 6
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: willyrex usable=False nota=0 · El clip es solo el streamer reaccionando a una noticia fuera del juego; no hay gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es sobre World of Warcraft y no sobre GTA 6, por lo que no cumple con la temática requerida.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=True nota=7 · El clip muestra una física de conducción realista y caótica, propia del nuevo motor de GTA 6.
-[pipbot] Montado: pip_2482580657.mp4 | LA FÍSICA MÁS REALISTA DE GTA 6
-[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@ff00f066587eafe8d8658c49df73be3c00d25c6e/pip_2482580657.mp4
+[pipbot] AVISO: jsDelivr no sirve todavía https://cdn.jsdelivr.net/gh/daayronmg/pipbot-gta6@b5d3ccc8012a4fb08fee0d17d882c16039106505/pip_2482580657.mp4
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
