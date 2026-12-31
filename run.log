@@ -3,7 +3,7 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es solo el streamer hablando en su set de streaming, no hay gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es un segmento de 'Just Chatting' donde el streamer muestra productos de belleza y alcohol, sin ninguna relación con el juego GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -13,12 +13,12 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es principalmente el streamer hablando frente a su cámara (Just Chatting) y no muestra gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es puramente 'Just Chatting' y no muestra gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en la sección Just Chatting, no muestra gameplay de GTA 6.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es solo el streamer hablando en la categoría Just Chatting sin mostrar nada del juego.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -38,29 +38,14 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un streamer jugando a Minecraft, no a GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip muestra al streamer hablando sobre su servidor de Minecraft y una pantalla de carga, no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El contenido es un streamer hablando sobre su carrera personal y reflexiones de vida, no contiene gameplay de GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es únicamente el streamer hablando a cámara sobre su carrera y reflexiones personales, sin ningún contenido relacionado con el gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: illojuan usable=True nota=7 · Muestra una interacción curiosa y graciosa de la IA de Lucía en el juego.
-[pipbot] Montado: pip_1148501863.mp4 | LA IA DE LUCÍA NO PIENSA
-Traceback (most recent call last):
-  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
-    main()
-  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 636, in main
-    chans = buffer_channels()
-            ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 501, in buffer_channels
-    orgs = buffer("query { account { organizations { id name } } }")["account"]["organizations"]
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 495, in buffer
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.buffer.com/
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft y no de GTA 6, por lo tanto no cumple con los requisitos temáticos.
