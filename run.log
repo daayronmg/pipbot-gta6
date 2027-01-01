@@ -1,11 +1,23 @@
 [pipbot] 22 clips válidos (modo sin claves)
-[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, se trata de contenido de Just Chatting centrado exclusivamente en la cámara del streamer.
-[pipbot] IA: elmariana usable=False nota=0 · Es un clip de Just Chatting donde el streamer habla a cámara; no contiene gameplay de GTA 6.
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft y no de GTA 6, por lo que no cumple con el requisito principal del canal.
-[pipbot] IA: elmariana usable=False nota=0 · Es una escena de Just Chatting, no hay gameplay de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · El clip pertenece a la categoría Just Chatting; el streamer está reaccionando a clips antiguos y no hay contenido de GTA 6.
-[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, es el streamer navegando por una web de premios personales.
-[pipbot] IA: knekro usable=False nota=2 · El clip no pertenece a GTA 6; se trata de un juego de supervivencia o terror con una interfaz y estética que no corresponden al juego de Rockstar.
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft (Diosesmon Network), no de GTA 6.
-[pipbot] IA: vegetta777 usable=False nota=0 · No es GTA 6, se trata de Minecraft y el contenido es principalmente el streamer hablando a cámara.
-[pipbot] IA: elxokas usable=False nota=0 · No es GTA 6; se trata de un clip del streamer hablando a cámara en categoría Just Chatting sobre su carrera personal.
+[pipbot] IA: elmariana usable=False nota=0 · El clip no contiene gameplay de GTA 6; es una escena de Just Chatting donde el streamer habla con alguien fuera de cámara.
+[pipbot] IA: elmariana usable=False nota=0 · Es un clip de Just Chatting sin gameplay de GTA 6, centrado exclusivamente en el streamer hablando.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es del juego Minecraft y no de GTA 6, incumpliendo el requisito principal de contenido.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando en su sección de Just Chatting y no contiene ningún gameplay de GTA 6.
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6. El streamer está en la categoría de Just Chatting reaccionando a clips antiguos de otros juegos (como Lost Ark) y navegando por una web de premios.
+[pipbot] IA: knekro usable=False nota=0 · No es GTA 6, el clip muestra al streamer navegando por una web de premios personales (Knekrer Awards).
+[pipbot] IA: knekro usable=False nota=0 · El juego mostrado no es GTA 6; se trata de un título indie (posiblemente de la saga Fears to Fathom) con una interfaz y estética que no corresponden a Rockstar Games.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es sobre Minecraft, no es GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6. Se trata de una felicitación de año nuevo del streamer y no muestra contenido del juego requerido.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un monólogo del streamer hablando de su vida personal y proyectos, no hay gameplay de GTA 6.
