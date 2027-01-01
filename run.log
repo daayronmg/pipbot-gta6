@@ -3,24 +3,28 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es sobre Minecraft y no sobre GTA 6, por lo que no cumple con el requisito temático del canal.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip muestra a un streamer jugando Minecraft y leyendo un mensaje de un suscriptor, no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=8 · El clip muestra una mecánica de personalización de personajes en GTA 6 que resulta curiosa para la audiencia.
-[pipbot] Montado: pip_4287344487.mp4 | NIVEL DE DETALLE EN GTA 6
-[pipbot] IA: elmariana usable=False nota=0 · El clip no es de GTA 6; se trata de un juego indie de construcción con estética de bloques y personajes tipo salchicha.
+[pipbot] IA: knekro usable=True nota=7 · Muestra una interacción física y un comportamiento de NPC inusual en el juego que genera curiosidad.
+[pipbot] Montado: pip_4287344487.mp4 | LA IA DE GTA 6 ES RARA
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=1 · El clip no pertenece a GTA 6, es un juego de construcción tipo sandbox diferente.
+[pipbot] IA: elmariana usable=False nota=0 · El clip no pertenece a GTA 6, es un juego diferente (posiblemente un juego de gestión o simulación de construcción de pirámides) y no contiene contenido relevante para el universo de Grand Theft Auto.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es de un juego llamado 'How They Built the Pyramids', no es GTA 6.
+[pipbot] IA: elmariana usable=False nota=1 · El contenido no es GTA 6, es un juego diferente de construcción tipo sandbox.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elmariana usable=False nota=0 · El clip muestra al streamer en un menú de configuración de un juego que no es GTA 6, además de ser contenido de charla sin acción relevante.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -30,12 +34,12 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de un juego de Minecraft, no de GTA 6.
+[pipbot] IA: vegetta777 usable=False nota=0 · El clip es de Minecraft, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elxokas usable=False nota=0 · El clip es un monólogo del streamer hablando de su vida y su canal, sin mostrar nada relacionado con el juego GTA 6.
+[pipbot] IA: elxokas usable=False nota=0 · El clip es un monólogo del streamer hablando sobre su carrera y reflexiones personales, no contiene gameplay de GTA 6.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
