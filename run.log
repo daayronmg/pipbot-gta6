@@ -3,20 +3,24 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: werlyb usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
+[pipbot] IA: werlyb usable=False nota=0 · El clip corresponde a un streamer jugando League of Legends, no es GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=8 · El clip muestra una mecánica de interacción con NPCs en la cárcel que resulta curiosa y poco conocida.
-[pipbot] Montado: pip_1193060702.mp4 | NO COMPRES ESTO EN LA CÁRCEL
-[pipbot] IA: alexby11 usable=False nota=0 · El clip no es de GTA 6; es una escena de Just Chatting donde el streamer muestra miniaturas de El Señor de los Anillos.
+[pipbot] IA: elmariana usable=True nota=8 · Muestra una mecánica de simulación de tienda muy detallada y curiosa dentro de GTA 6.
+[pipbot] Montado: pip_1193060702.mp4 | TRABAJAR EN LA CÁRCEL DE GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=8 · El clip muestra una reacción inesperada y humorística ante un elemento ambiental en el juego, ideal para formato corto.
-[pipbot] Montado: pip_798314611.mp4 | NO TE FÍES DE LOS CUADROS
+[pipbot] IA: alexby11 usable=False nota=0 · El clip es de un streamer manipulando una figura de colección (miniaturas) y no contiene contenido relacionado con GTA 6.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=True nota=8 · El clip muestra una reacción inesperada y cómica de un NPC/entidad en un entorno de terror dentro del juego que resulta muy viral.
+[pipbot] Montado: pip_798314611.mp4 | NO ESPERABAS ESTO EN LA CASA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
