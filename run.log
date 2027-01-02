@@ -1,30 +1,22 @@
-[pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: werlyb usable=False nota=0 · El clip no es de GTA 6, sino de League of Legends.
-[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, se trata de un simulador de quiosco o tienda de bajo presupuesto.
-[pipbot] IA: elmariana usable=False nota=1 · El clip es de la categoría Just Chatting y no contiene gameplay de GTA 6.
+[pipbot] 29 clips válidos (modo sin claves)
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: alexby11 usable=False nota=0 · El clip no contiene gameplay de GTA 6, es el streamer hablando sobre configurar cámaras para grabar miniaturas de figuras.
-[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6, se trata de un juego de terror en primera persona (Phasmophobia).
+[pipbot] IA: werlyb usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=8 · Muestra un bug de físicas en el juego que es gracioso y curioso.
-[pipbot] Montado: pip_1523409970.mp4 | LA FÍSICA DE ESTE BAÑO ROTA
+[pipbot] IA: elmariana usable=True nota=8 · El clip muestra una mecánica de interacción con NPCs en la cárcel que resulta curiosa y poco conocida.
+[pipbot] Montado: pip_1193060702.mp4 | NO COMPRES ESTO EN LA CÁRCEL
+[pipbot] IA: alexby11 usable=False nota=0 · El clip no es de GTA 6; es una escena de Just Chatting donde el streamer muestra miniaturas de El Señor de los Anillos.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: alexby11 usable=False nota=0 · El clip se centra exclusivamente en el streamer hablando sobre una mascota en su vida real, no muestra gameplay de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=7 · El clip muestra una física de choque realista y poco común en GTA, donde el personaje sale volando de forma creíble tras una colisión.
-[pipbot] Montado: pip_2770173787.mp4 | LA FÍSICA MÁS REALISTA DE GTA
+[pipbot] IA: knekro usable=True nota=8 · El clip muestra una reacción inesperada y humorística ante un elemento ambiental en el juego, ideal para formato corto.
+[pipbot] Montado: pip_798314611.mp4 | NO TE FÍES DE LOS CUADROS
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
