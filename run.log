@@ -1,26 +1,15 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
 [pipbot] IA: werlyb usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=7 · El clip muestra una mecánica de juego de rol como tendero en un entorno urbano que parece ser parte de la vida cotidiana en Leonida.
-[pipbot] Montado: pip_1193060702.mp4 | TRABAJO SECRETO EN GTA 6
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: alexby11 usable=False nota=0 · El clip no contiene contenido relacionado con GTA 6, se trata de un streamer pintando una miniatura.
-[pipbot] Gemini gemini-3-flash-preview: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=8 · El clip muestra una interacción inesperada e inusual con un NPC dentro de una casa en GTA 6, algo que sorprende al streamer y al espectador.
-[pipbot] Montado: pip_798314611.mp4 | NO ENTRES EN ESTA CASA
+[pipbot] IA: elmariana usable=False nota=0 · El juego mostrado no es GTA 6, sino un simulador de quiosco con estética de juego independiente.
+[pipbot] IA: elmariana usable=False nota=0 · El clip es contenido de Just Chatting / IRL y no muestra gameplay de GTA 6.
+[pipbot] IA: alexby11 usable=False nota=0 · No es GTA 6. El clip muestra al streamer manipulando una miniatura física en un entorno de la vida real (Just Chatting).
+[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6, es un juego de terror (posiblemente Phasmophobia).
+[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, es un clip de la vida real (IRL) con la reacción del streamer.
+[pipbot] IA: alexby11 usable=False nota=0 · Es contenido de Just Chatting, no es gameplay de GTA 6.
+[pipbot] IA: rubius usable=False nota=0 · El clip solo muestra conducción básica y un cambio de cámara cinemática sin ningún evento, detalle especial, física sorprendente o reacción destacable.
+[pipbot] IA: illojuan usable=True nota=8 · Se muestra un easter egg o referencia clara a la mítica escena de los láseres de Resident Evil dentro de una misión o minijuego de GTA 6.
+[pipbot] Montado: pip_3252347371.mp4 | EL SECRETO DE LOS LÁSERES
+[pipbot] IA: werlyb usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
