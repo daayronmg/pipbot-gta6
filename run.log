@@ -1,15 +1,16 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: werlyb usable=False nota=0 · El clip no es de GTA 6, sino de League of Legends.
-[pipbot] IA: elmariana usable=False nota=0 · El juego mostrado no es GTA 6, sino un simulador de quiosco/cárcel con temática argentina.
-[pipbot] IA: elmariana usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no contiene gameplay de GTA 6.
-[pipbot] IA: alexby11 usable=False nota=0 · El clip no es de GTA 6; es un vídeo de Just Chatting donde el streamer muestra miniaturas en la vida real.
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, se trata de un juego de terror (posiblemente Phasmophobia) con mecánicas e interfaz totalmente distintas.
-[pipbot] IA: elmariana usable=False nota=0 · El clip no es de GTA 6; se trata de una reacción del streamer a un vídeo de terror o un suceso real en un baño.
-[pipbot] IA: alexby11 usable=False nota=0 · El clip es contenido de Just Chatting donde el streamer solo habla a cámara sobre su perro, no hay gameplay de GTA 6.
-[pipbot] IA: rubius usable=True nota=7 · Muestra la fluidez de la cámara cinematográfica dinámica y las físicas de conducción en un entorno urbano detallado.
-[pipbot] Montado: pip_2770173787.mp4 | ESTA CÁMARA TE VA A FLIPAR
-[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de infiltración con láseres muy pulida y la reacción del streamer al completarla.
-[pipbot] Montado: pip_3252347371.mp4 | ¿CÓMO SE PASA ESTO?
+[pipbot] IA: werlyb usable=False nota=0 · El clip no es de GTA 6, se trata de una partida de League of Legends.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: elmariana usable=True nota=7 · El clip muestra una mecánica curiosa de gestión de tienda en GTA 6 que resulta graciosa y poco conocida.
+[pipbot] Montado: pip_1193060702.mp4 | TRABAJANDO EN LA TIENDA DE GTA 6
+[pipbot] IA: alexby11 usable=False nota=0 · No es GTA 6; el vídeo muestra al streamer manipulando miniaturas reales en una categoría de Just Chatting o Hobbies.
+[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6; se trata de un juego de terror en primera persona (Phasmophobia).
+[pipbot] IA: alexby11 usable=False nota=0 · No es gameplay de GTA 6, es el streamer hablando a cámara en Just Chatting sobre su perro.
+[pipbot] IA: rubius usable=True nota=7 · El clip muestra una funcionalidad de la cámara que rinde homenaje a los orígenes de la saga.
+[pipbot] Montado: pip_2770173787.mp4 | VUELVE LA VISTA DE PÁJARO
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
