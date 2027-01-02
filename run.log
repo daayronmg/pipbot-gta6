@@ -1,24 +1,26 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: werlyb usable=False nota=0 · El vídeo es de League of Legends y no de GTA 6.
-[pipbot] IA: elmariana usable=False nota=0 · El juego mostrado no es GTA 6, se trata de un simulador de tienda con gráficos indie que no corresponde a la estética ni personajes del juego de Rockstar.
-[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, es contenido de Just Chatting sin relación con el juego.
-[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, se trata de un juego de terror (Phasmophobia o similar).
-[pipbot] IA: rubius usable=False nota=0 · Es una imagen estática con una cuenta atrás, no contiene gameplay ni momentos de un streamer.
-[pipbot] IA: alexby11 usable=False nota=0 · No es GTA 6, es el streamer manipulando una miniatura en la vida real (Just Chatting).
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=8 · Muestra una física destructible única y un detalle curioso en un baño público de GTA 6.
-[pipbot] Montado: pip_1523409970.mp4 | EL BAÑO MÁS FRÁGIL DE LEONIDA
-[pipbot] IA: alexby11 usable=False nota=0 · El clip pertenece a la categoría Just Chatting y consiste únicamente en el streamer hablando sobre su perro, sin presencia de gameplay de GTA 6.
-[pipbot] IA: illojuan usable=False nota=6 · El clip no pertenece a GTA 6, sino al juego 'It Takes Two'. No cumple con los requisitos de estética de Vice City ni aparecen los protagonistas Jason o Lucía.
+[pipbot] IA: werlyb usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=True nota=8 · El clip muestra una física de impacto realista y divertida con una moto, lo cual destaca una mecánica de juego específica de GTA 6.
-[pipbot] Montado: pip_2770173787.mp4 | LA FÍSICA MÁS REALISTA DE GTA 6
+[pipbot] IA: elmariana usable=True nota=7 · El clip muestra una interacción única y humorística con un NPC en el juego que los jugadores no suelen notar.
+[pipbot] Montado: pip_1193060702.mp4 | EL ALFAJOR SECRETO DE GTA 6
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: rubius usable=False nota=1 · El clip es solo una pantalla de carga o un menú estático con un temporizador, no muestra gameplay real ni ninguna mecánica o detalle del juego.
+[pipbot] Gemini gemini-3-flash-preview: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+[pipbot] IA: knekro usable=True nota=8 · El clip muestra una reacción genuina y cómica a un susto inesperado en una casa embrujada de GTA 6, lo cual es muy compartible.
+[pipbot] Montado: pip_798314611.mp4 | NO ENTRES EN ESTA CASA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
