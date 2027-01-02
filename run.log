@@ -1,15 +1,15 @@
 [pipbot] 27 clips válidos (modo sin claves)
-[pipbot] IA: werlyb usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
-[pipbot] IA: elmariana usable=False nota=0 · El juego mostrado no es GTA 6, sino un simulador de quiosco con estética de juego independiente.
-[pipbot] IA: elmariana usable=False nota=0 · El clip es contenido de Just Chatting / IRL y no muestra gameplay de GTA 6.
-[pipbot] IA: alexby11 usable=False nota=0 · No es GTA 6. El clip muestra al streamer manipulando una miniatura física en un entorno de la vida real (Just Chatting).
-[pipbot] IA: knekro usable=False nota=0 · El clip no pertenece a GTA 6, es un juego de terror (posiblemente Phasmophobia).
-[pipbot] IA: elmariana usable=False nota=0 · No es GTA 6, es un clip de la vida real (IRL) con la reacción del streamer.
-[pipbot] IA: alexby11 usable=False nota=0 · Es contenido de Just Chatting, no es gameplay de GTA 6.
-[pipbot] IA: rubius usable=False nota=0 · El clip solo muestra conducción básica y un cambio de cámara cinemática sin ningún evento, detalle especial, física sorprendente o reacción destacable.
-[pipbot] IA: illojuan usable=True nota=8 · Se muestra un easter egg o referencia clara a la mítica escena de los láseres de Resident Evil dentro de una misión o minijuego de GTA 6.
-[pipbot] Montado: pip_3252347371.mp4 | EL SECRETO DE LOS LÁSERES
-[pipbot] IA: werlyb usable=False nota=0 · El clip es de League of Legends, no de GTA 6.
+[pipbot] IA: werlyb usable=False nota=0 · El clip no es de GTA 6, sino de League of Legends.
+[pipbot] IA: elmariana usable=False nota=0 · El juego mostrado no es GTA 6, sino un simulador de quiosco/cárcel con temática argentina.
+[pipbot] IA: elmariana usable=False nota=0 · El clip pertenece a la categoría Just Chatting y no contiene gameplay de GTA 6.
+[pipbot] IA: alexby11 usable=False nota=0 · El clip no es de GTA 6; es un vídeo de Just Chatting donde el streamer muestra miniaturas en la vida real.
+[pipbot] IA: knekro usable=False nota=0 · El clip no es de GTA 6, se trata de un juego de terror (posiblemente Phasmophobia) con mecánicas e interfaz totalmente distintas.
+[pipbot] IA: elmariana usable=False nota=0 · El clip no es de GTA 6; se trata de una reacción del streamer a un vídeo de terror o un suceso real en un baño.
+[pipbot] IA: alexby11 usable=False nota=0 · El clip es contenido de Just Chatting donde el streamer solo habla a cámara sobre su perro, no hay gameplay de GTA 6.
+[pipbot] IA: rubius usable=True nota=7 · Muestra la fluidez de la cámara cinematográfica dinámica y las físicas de conducción en un entorno urbano detallado.
+[pipbot] Montado: pip_2770173787.mp4 | ESTA CÁMARA TE VA A FLIPAR
+[pipbot] IA: illojuan usable=True nota=8 · Muestra una mecánica de infiltración con láseres muy pulida y la reacción del streamer al completarla.
+[pipbot] Montado: pip_3252347371.mp4 | ¿CÓMO SE PASA ESTO?
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
