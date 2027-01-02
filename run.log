@@ -8,19 +8,20 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=7 · El clip muestra una interacción única y humorística con un NPC en el juego que los jugadores no suelen notar.
-[pipbot] Montado: pip_1193060702.mp4 | EL ALFAJOR SECRETO DE GTA 6
+[pipbot] IA: elmariana usable=True nota=7 · El clip muestra una interacción específica en la tienda del juego que resulta graciosa y curiosa.
+[pipbot] Montado: pip_1193060702.mp4 | EL ALFAJOR PROHIBIDO DE GTA 6
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: rubius usable=False nota=1 · El clip es solo una pantalla de carga o un menú estático con un temporizador, no muestra gameplay real ni ninguna mecánica o detalle del juego.
+[pipbot] IA: rubius usable=False nota=0 · El clip es solo una pantalla estática de cuenta regresiva con un personaje de fondo, no hay gameplay ni ninguna acción ocurriendo.
+[pipbot] IA: alexby11 usable=False nota=0 · El vídeo no es de GTA 6; se trata del streamer alexby11 en una categoría de Just Chatting o hobbies manipulando miniaturas de El Señor de los Anillos.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=8 · El clip muestra una reacción genuina y cómica a un susto inesperado en una casa embrujada de GTA 6, lo cual es muy compartible.
-[pipbot] Montado: pip_798314611.mp4 | NO ENTRES EN ESTA CASA
+[pipbot] IA: knekro usable=True nota=8 · El clip muestra una interacción inesperada y cómica con un elemento del juego que sorprende al streamer.
+[pipbot] Montado: pip_798314611.mp4 | NO ENTRES EN ESTA HABITACIÓN
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
