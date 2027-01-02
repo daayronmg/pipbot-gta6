@@ -3,7 +3,7 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=False nota=0 · El clip es únicamente el streamer hablando a cámara en una sesión de Just Chatting, no muestra contenido de juego (GTA 6).
+[pipbot] IA: elmariana usable=False nota=0 · El clip es solo el streamer hablando, no contiene gameplay de GTA 6.
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
@@ -13,14 +13,14 @@
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: elmariana usable=True nota=7 · Muestra una mecánica de interacción con NPCs dentro de una tienda en el juego que resulta curiosa para los fans.
+[pipbot] IA: elmariana usable=True nota=7 · Muestra una interacción única y específica de NPC en GTA 6 que es curiosa y divertida.
 [pipbot] Montado: pip_1193060702.mp4 | LA TIENDA MÁS RARA DE LEONIDA
 [pipbot] Gemini gemini-3-flash-preview: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-[pipbot] IA: knekro usable=True nota=8 · El clip muestra una interacción inesperada y graciosa con un NPC en un entorno de terror dentro del juego.
-[pipbot] Montado: pip_798314611.mp4 | NO ESPERABAS ESTO EN LA CASA
+[pipbot] IA: knekro usable=True nota=8 · El clip muestra una interacción inesperada y cómica con un elemento del entorno en un entorno de terror dentro del juego.
+[pipbot] Montado: pip_798314611.mp4 | NO TE FÍES DE ESTA CASA
 Traceback (most recent call last):
   File "/home/runner/work/pipbot-gta6/pipbot-gta6/bot.py", line 653, in <module>
     main()
